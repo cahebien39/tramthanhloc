@@ -3275,6 +3275,15 @@ html[data-theme="night"] .herb-btn b{color:#e8ebf8}html[data-theme="night"] .her
 html[data-theme="night"] .herb-btn.selected,html[data-theme="night"] .target-chip.selected,html[data-theme="night"] .oil-chip.selected{background:linear-gradient(135deg,#3d3119,#2a2414);border-color:#e3bd78;color:#f0cf8f}
 html[data-theme="night"] .herb-btn.selected b{color:#f0cf8f}html[data-theme="night"] .herb-btn.selected span{color:#d9cba6}
 html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{background-image:radial-gradient(at 50% 18%,rgba(32,43,88,.92),rgba(13,19,46,.94) 72%);border-color:rgba(214,196,150,.3)}
+
+/* hiệu ứng pha tinh dầu */
+.oil-fx{position:absolute;left:7%;right:7%;top:-82px;height:132px;pointer-events:none;z-index:9}
+.oil-drop{position:absolute;width:9px;height:13px;margin-left:-4px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.95) 0 14%,transparent 16%),var(--oc);box-shadow:inset -1px -2px 3px rgba(0,0,0,.22),0 0 7px var(--oc)}
+.oil-mini{position:absolute;top:116px;width:3.5px;height:3.5px;border-radius:50%;background:var(--oc)}
+.oil-tint{position:absolute;inset:0;background:var(--tint,#bfe0c4);opacity:0;mix-blend-mode:multiply;transition:opacity 3s ease,background 3s ease;pointer-events:none}
+.oil-ring{position:absolute;width:10px;height:4px;margin:-2px 0 0 -5px;border-radius:50%;border:1px solid rgba(255,255,255,.95);box-shadow:0 0 4px rgba(255,255,255,.6);opacity:0}
+.oil-sheen{position:absolute;width:46px;height:17px;margin:-8px 0 0 -23px;border-radius:50%;opacity:0;background:radial-gradient(ellipse at 38% 38%,rgba(255,255,255,.8) 0,transparent 34%),radial-gradient(ellipse at 68% 62%,rgba(255,170,225,.4),transparent 52%),radial-gradient(ellipse,var(--oc) 0,transparent 72%)}
+@media (max-width:360px){.top{gap:3px}.top .sigil{display:none}.top .theme-btn,.top .sound,.top .reopen-realm-btn{padding:7px 8px;font-size:9px;letter-spacing:.02em}}
 .theme-btn{border:1px solid var(--border-strong);border-radius:30px;padding:9px 14px;background:var(--surface-strong);color:var(--ink);font-size:10px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
 .theme-btn:hover{border-color:var(--gold)}
 .realm-actions .theme-btn{border-radius:6px;padding:13px 18px;font-size:11px}
@@ -3286,7 +3295,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 <meta name="apple-mobile-web-app-title" content="Trạm Thanh Lọc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Patrick+Hand&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Patrick+Hand&amp;family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" class="no-tint"><filter id="nightTint" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.36 0 0 0 0  0 0.44 0 0 0  0 0 0.72 0 0.03  0 0 0 1 0"/></filter></svg>
@@ -3618,7 +3627,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
           <button type="button" class="target-chip" data-target="khí độc">Khí độc</button>
         </div>
 
-        <span class="purify-label" style="margin-top:16px">Thảo mộc &amp; nhựa thơm</span>
+        <span class="purify-label" style="margin-top:16px">Thảo mộc &amp; nhựa thơm <small style="font-weight:400;letter-spacing:.04em;text-transform:none">(chọn nhiều loại)</small></span>
         <div class="herb-grid" id="herbChoices">
           <button type="button" class="herb-btn selected" data-herb="Xô thơm trắng" data-color="#cfd8c2">
             <svg class="herb-ico" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="19" fill="#eef2e6" stroke="#b9c6a8"/><path d="M20 33 V14" stroke="#7d8f6a" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="12" cy="26" rx="3" ry="6.5" transform="rotate(-58 12 26)" fill="#cfd8c2" stroke="#8da07a" stroke-width=".8"/><ellipse cx="28" cy="26" rx="3" ry="6.5" transform="rotate(58 28 26)" fill="#cfd8c2" stroke="#8da07a" stroke-width=".8"/><ellipse cx="14" cy="17" rx="3.2" ry="7" transform="rotate(-30 14 17)" fill="#dbe3cf" stroke="#8da07a" stroke-width=".8"/><ellipse cx="26" cy="17" rx="3.2" ry="7" transform="rotate(30 26 17)" fill="#dbe3cf" stroke="#8da07a" stroke-width=".8"/><ellipse cx="20" cy="12" rx="3.2" ry="7.5" fill="#e6ecda" stroke="#8da07a" stroke-width=".8"/><rect x="16.8" y="28" width="6.4" height="3.4" rx="1.4" fill="#b07a3a"/></svg>
@@ -3771,7 +3780,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
           <div class="tub-foot-l"></div>
           <div class="tub-foot-r"></div>
           <div class="tub-body"></div>
-          <div class="tub-water" id="tubWater"></div>
+          <div class="tub-water" id="tubWater"><div class="oil-tint" id="oilTint"></div></div>
+          <div class="oil-fx" id="oilFx"></div>
           <div class="tub-rim"></div>
         </div>
 
@@ -4185,6 +4195,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   }
 
   function playPooledSfx(key, playbackRate = 1.0) {
+    if (key === 'click') return; // bỏ tiếng click nút/tab cho yên tĩnh
     if (!soundOn) return;
     buildEmbeddedSoundBank();
     const entry = sfxPool[key];
@@ -4274,6 +4285,135 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       noise(0.055 + Math.random() * 0.06, 0.022 + Math.random() * 0.018, 1100 + Math.random() * 700);
       setTimeout(k, 110 + Math.random() * 170);
     })();
+  }
+
+  /* ===== NHẠC TÂM LINH CHILL (tự sáng tác, phát liên tục) ===== */
+  let chill = null;
+  const CHILL_CHORDS = [
+    { root: 73.42, notes: [146.83, 174.61, 220.0, 261.63, 329.63] },   // Dm9
+    { root: 58.27, notes: [116.54, 146.83, 174.61, 220.0, 293.66] },   // Bbmaj9
+    { root: 98.0, notes: [196.0, 233.08, 293.66, 349.23] },            // Gm7
+    { root: 55.0, notes: [110.0, 164.81, 196.0, 261.63, 329.63] }      // Am7
+  ];
+  const CHILL_SCALE = [293.66, 349.23, 392.0, 440.0, 523.25, 587.33, 698.46, 784.0];
+  const CHILL_BEAT = 0.92;
+
+  function makeReverbIR(ctx, sec) {
+    const len = Math.floor(ctx.sampleRate * sec), ir = ctx.createBuffer(2, len, ctx.sampleRate);
+    for (let c = 0; c < 2; c++) {
+      const d = ir.getChannelData(c);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.2);
+    }
+    return ir;
+  }
+
+  function chillChord(c, t) {
+    const ctx = audioCtx, dur = CHILL_BEAT * 8;
+    const lp = ctx.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 1100; lp.Q.value = 0.4;
+    const vg = ctx.createGain();
+    vg.gain.setValueAtTime(0.0001, t);
+    vg.gain.linearRampToValueAtTime(1, t + 2.4);
+    vg.gain.setValueAtTime(1, t + dur - 0.2);
+    vg.gain.linearRampToValueAtTime(0.0001, t + dur + 2.2);
+    lp.connect(vg); vg.connect(chill.music);
+    const mk = (type, f, det, gain, t0, t1) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = type; o.frequency.value = f; o.detune.value = det; g.gain.value = gain;
+      o.connect(g); g.connect(lp); o.start(t0); o.stop(t1);
+    };
+    c.notes.forEach(n => {
+      mk('sine', n, -6, 0.016, t, t + dur + 2.4);
+      mk('triangle', n, 7, 0.008, t, t + dur + 2.4);
+    });
+    mk('sine', c.root, 0, 0.055, t, t + dur + 2.4);
+    // chuông xoay (singing bowl) nhẹ lúc đổi hợp âm
+    [1, 1.005].forEach(r => {
+      const o = ctx.createOscillator(), g = ctx.createGain(), f = c.notes[0] * 2 * r;
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.02, t + 0.05);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 7);
+      o.connect(g); g.connect(chill.music); o.start(t); o.stop(t + 7.2);
+    });
+  }
+
+  function chillPluck(f, t) {
+    const ctx = audioCtx;
+    const lp = ctx.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 2600;
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(0.055, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 2.4);
+    const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g2 = ctx.createGain();
+    o1.type = 'triangle'; o1.frequency.value = f;
+    o2.type = 'sine'; o2.frequency.value = f * 2; g2.gain.value = 0.25;
+    o1.connect(lp); o2.connect(g2); g2.connect(lp); lp.connect(g);
+    let dest = g;
+    if (ctx.createStereoPanner) {
+      const p = ctx.createStereoPanner(); p.pan.value = (Math.random() - 0.5) * 1.0;
+      g.connect(p); dest = p;
+    }
+    dest.connect(chill.music);
+    o1.start(t); o2.start(t); o1.stop(t + 2.6); o2.stop(t + 2.6);
+  }
+
+  function chillTick() {
+    if (!chill || !audioCtx) return;
+    const now = audioCtx.currentTime;
+    if (chill.nextChord < now - 1) chill.nextChord = now + 0.2;
+    if (chill.nextNote < now - 1) chill.nextNote = now + 0.5;
+    while (chill.nextChord < now + 1.5) {
+      chillChord(CHILL_CHORDS[chill.ci % CHILL_CHORDS.length], chill.nextChord);
+      chill.ci++; chill.nextChord += CHILL_BEAT * 8;
+    }
+    while (chill.nextNote < now + 1.5) {
+      if (Math.random() > 0.35) {
+        chill.si = Math.max(0, Math.min(CHILL_SCALE.length - 1, chill.si + [-2, -1, -1, 0, 1, 1, 2][Math.floor(Math.random() * 7)]));
+        chillPluck(CHILL_SCALE[chill.si], chill.nextNote);
+      }
+      chill.nextNote += CHILL_BEAT * [1, 1, 2, 2, 3][Math.floor(Math.random() * 5)];
+    }
+  }
+
+  function startChill() {
+    if (chill || !audioCtx || !bus || audioCtx.state !== 'running') return;
+    try {
+      const ctx = audioCtx, now = ctx.currentTime;
+      const out = ctx.createGain();
+      out.gain.setValueAtTime(0.0001, now);
+      out.gain.exponentialRampToValueAtTime(1, now + 4);
+      const music = ctx.createGain();
+      const dry = ctx.createGain(); dry.gain.value = 0.8;
+      const conv = ctx.createConvolver(); conv.buffer = makeReverbIR(ctx, 3.2);
+      const wet = ctx.createGain(); wet.gain.value = 0.5;
+      const echo = ctx.createDelay(2); echo.delayTime.value = 0.84;
+      const send = ctx.createGain(); send.gain.value = 0.45;
+      const fb = ctx.createGain(); fb.gain.value = 0.34;
+      const elp = ctx.createBiquadFilter(); elp.type = 'lowpass'; elp.frequency.value = 1800;
+      const eout = ctx.createGain(); eout.gain.value = 0.6;
+      music.connect(dry); music.connect(conv); music.connect(send);
+      send.connect(echo); echo.connect(elp); elp.connect(fb); fb.connect(echo);
+      elp.connect(eout); eout.connect(out); elp.connect(conv);
+      conv.connect(wet); wet.connect(out); dry.connect(out); out.connect(bus);
+      chill = { out, music, ci: 0, si: 3, nextChord: now + 0.3, nextNote: now + 3, timer: null };
+      chillTick();
+      chill.timer = setInterval(chillTick, 300);
+    } catch (e) { chill = null; }
+  }
+
+  function stopChill() {
+    if (!chill) return;
+    const c = chill; chill = null;
+    clearInterval(c.timer);
+    try {
+      const t = audioCtx.currentTime;
+      c.out.gain.cancelScheduledValues(t);
+      c.out.gain.setValueAtTime(Math.max(0.0001, c.out.gain.value), t);
+      c.out.gain.exponentialRampToValueAtTime(0.0001, t + 0.8);
+      setTimeout(() => { try { c.out.disconnect(); c.music.disconnect(); } catch (e) {} }, 1000);
+    } catch (e) {}
   }
 
   function startMysticAmbience() {
@@ -4395,12 +4535,14 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       }, 5800);
 
       ambNodes = { master, oscs, lfo, windSrc };
+      startChill();
     } catch (e) {
       if (ambientHtmlAudio) ambientHtmlAudio.play().catch(() => {});
     }
   }
 
   function stopMysticAmbience() {
+    stopChill();
     activeCrackleEnds = [];
     if (ambInterval) {
       clearInterval(ambInterval);
@@ -4516,18 +4658,20 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     }
   }
 
-  async function toggleSoundState(forceState) {
+  async function toggleSoundState(forceState, silent = true) {
     soundOn = typeof forceState === 'boolean' ? forceState : !soundOn;
     syncSoundButtons();
     if (soundOn) {
       buildEmbeddedSoundBank();
       await unlockAudio();
-      playPooledSfx('chime', 1.0);
+      if (!silent) playPooledSfx('chime', 1.0);
       if (!coolMusicOn) {
         startMysticAmbience();
       }
-      tone(293.66, 0.35, 'sine', 0.06);
-      later(() => tone(440, 0.45, 'sine', 0.045), 160);
+      if (!silent) {
+        tone(293.66, 0.35, 'sine', 0.06);
+        later(() => tone(440, 0.45, 'sine', 0.045), 160);
+      }
     } else {
       stopMysticAmbience();
       stopCoolMusic();
@@ -4556,20 +4700,17 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 
   function openRealmScreen() {
     $('#titleScreen').classList.remove('hidden-screen');
-    playPooledSfx('click', 0.95);
-    tone(220, 0.2, 'sine', 0.04);
+    
   }
 
   $('#enterRealmBtn').addEventListener('click', async () => {
     $('#titleScreen').classList.add('hidden-screen');
     window.scrollTo({ top: 0, behavior: 'smooth' });
     if (!soundOn) {
-      await toggleSoundState(true);
+      await toggleSoundState(true, true);
     } else {
       await unlockAudio();
       if (!coolMusicOn) startMysticAmbience();
-      playPooledSfx('chime', 1.05);
-      tone(329.63, 0.38, 'triangle', 0.055);
     }
   });
 
@@ -4597,8 +4738,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-' + b.dataset.view));
       $$('.tab').forEach(x => x.setAttribute('aria-selected', String(x === b)));
       window.scrollTo({ top: 0 });
-      playPooledSfx('click', 0.98);
-      tone(220, 0.22, 'triangle', 0.04);
+      
     };
   });
 
@@ -4648,8 +4788,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       letter: 'Thư ngả màu · Điều chưa gửi',
       torn: 'Giấy rách sờn · Mảnh ký ức'
     })[paperType];
-    playPooledSfx('click', 1.02);
-    tone(260, 0.14, 'sine', 0.035);
+    
   };
 
   $('#releaseText').addEventListener('input', e => {
@@ -4857,8 +4996,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       place = b.dataset.place;
       $$('.place').forEach(x => x.classList.toggle('selected', x === b));
       $('#enterScene').disabled = false;
-      playPooledSfx('click', 1.0);
-      tone(246.94, 0.18, 'sine', 0.04);
+      
     };
   });
 
@@ -5142,8 +5280,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
         $$('#mailPaperOptions button').forEach(x => x.classList.toggle('selected', x === btn));
         setPaper($('#mailPaper'), mailPaperType);
         setPaper($('#sealedLetterCard'), mailPaperType);
-        playPooledSfx('click', 1.02);
-        tone(250, 0.14, 'sine', 0.035);
+        
       };
       wrap.appendChild(btn);
     });
@@ -5185,8 +5322,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   $$('.subtab').forEach(b => {
     b.onclick = () => {
       setSub(b.dataset.sub);
-      playPooledSfx('click', 0.98);
-      tone(220, 0.18, 'sine', 0.035);
+      
     };
   });
 
@@ -5200,8 +5336,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     $('#recipientName').textContent = recipientLabels[recipient];
     renderMailPaperOptions();
     mStep(1);
-    playPooledSfx('click', 1.0);
-    tone(246.94, 0.16, 'sine', 0.04);
+    
   };
 
   $('#mailText').addEventListener('input', e => {
@@ -5391,8 +5526,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   $('#editMail').onclick = () => {
     mShow('mailCompose');
     mStep(1);
-    playPooledSfx('click', 0.95);
-    tone(220, 0.16, 'sine', 0.035);
+    
   };
 
   $('#sendMail').onclick = async () => {
@@ -5411,8 +5545,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     }, 80);
     later(() => {
       $('#envelope').classList.add('closed');
-      playPooledSfx('click', 1.05);
-      tone(196, 0.25, 'sine', 0.04);
+      
     }, 1550);
     later(() => {
       $('#envTitle').textContent = 'Niêm phong mực đỏ';
@@ -5538,8 +5671,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     resetEnvelopeVisuals();
     mShow('mailSeal');
     mStep(2);
-    playPooledSfx('click', 0.95);
-    tone(220, 0.16, 'sine', 0.035);
+    
   };
 
   $('#newMail').onclick = () => {
@@ -5551,8 +5683,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     mCheck();
     mShow('mailCompose');
     mStep(0);
-    playPooledSfx('click', 1.0);
-    tone(246.94, 0.2, 'sine', 0.04);
+    
   };
 
   /* =========================================================================
@@ -5561,6 +5692,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   let purifyTarget = 'năng lượng tiêu cực';
   let purifyHerb = 'Xô thơm trắng';
   let purifyHerbColor = '#cfd8c2';
+  let purifyHerbs = [{ name: 'Xô thơm trắng', color: '#cfd8c2' }];
   let bathWaterAdded = false;
   let epsomSaltAdded = false;
   let batherInTub = false;
@@ -5592,9 +5724,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       'Copal': ['#e8c482', '#d7ae64', '#f2d49a', '#c49648'],
       'Bách xù': ['#567f70', '#699384', '#466b5e', '#7da697']
     };
-    const shades = palettes[herbName] || [colorHex, '#c8d2bc', '#9eb08d'];
-
-    const count = 15;
+    const lists = purifyHerbs.map(x => palettes[x.name] || [x.color, '#c8d2bc', '#9eb08d']);
+    const count = 15 + Math.min(8, (purifyHerbs.length - 1) * 3);
     for (let i = 0; i < count; i++) {
       const twig = document.createElement('i');
       twig.className = 'herb-twig';
@@ -5605,7 +5736,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       const ty = ((Math.random() - 0.5) * 18).toFixed(1) + 'px';
       twig.style.width = w.toFixed(1) + 'px';
       twig.style.height = h.toFixed(1) + 'px';
-      twig.style.background = shades[i % shades.length];
+      const sh = lists[i % lists.length];
+      twig.style.background = sh[Math.floor(i / lists.length) % sh.length];
       twig.style.transform = `translate(${tx}, ${ty}) rotate(${angle})`;
       pile.appendChild(twig);
     }
@@ -5614,7 +5746,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   function updateHerbSummary() {
     const bar = $('#herbSummary');
     if (bar) {
-      bar.textContent = `Đĩa sứ: ${purifyHerb}`;
+      bar.textContent = `Đĩa sứ: ${purifyHerb}${purifyHerbs.length > 1 ? ' (' + purifyHerbs.length + ' loại)' : ''}`;
     }
   }
 
@@ -5623,20 +5755,20 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       purifyTarget = btn.dataset.target;
       $$('#purifyTargets .target-chip').forEach(b => b.classList.toggle('selected', b === btn));
       updateHerbSummary();
-      playPooledSfx('click', 1.0);
-      tone(246.94, 0.16, 'sine', 0.035);
+      
     };
   });
 
   $$('#herbChoices .herb-btn').forEach(btn => {
     btn.onclick = () => {
-      purifyHerb = btn.dataset.herb;
-      purifyHerbColor = btn.dataset.color || '#cfd8c2';
-      $$('#herbChoices .herb-btn').forEach(b => b.classList.toggle('selected', b === btn));
+      btn.classList.toggle('selected');
+      if (!$$('#herbChoices .herb-btn.selected').length) btn.classList.add('selected');
+      purifyHerbs = $$('#herbChoices .herb-btn.selected').map(b => ({ name: b.dataset.herb, color: b.dataset.color || '#cfd8c2' }));
+      purifyHerb = purifyHerbs.map(x => x.name).join(', ');
+      purifyHerbColor = purifyHerbs[0].color;
       updateHerbSummary();
       renderHerbPile(purifyHerb, purifyHerbColor);
-      playPooledSfx('click', 1.04);
-      tone(261.63, 0.18, 'sine', 0.04);
+      
     };
   });
 
@@ -5773,8 +5905,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     buildBathSteam();
     buildCoolSparkles();
     $('#bathStatus').textContent = 'Xả nước, pha muối Epsom và chọn tinh dầu.';
-    playPooledSfx('click', 1.0);
-    tone(293.66, 0.3, 'sine', 0.045);
+    
   };
 
   function buildBathSteam() {
@@ -5914,6 +6045,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     later(() => {
       $('#bathPourStream').classList.remove('pouring');
       $('#bathStatus').textContent = 'Nước ấm đã đầy bồn. Có thể pha muối Epsom và chọn tinh dầu.';
+      selectedOils.forEach((o, i) => later(() => infuseOil(o), 500 + i * 1700));
     }, 1500);
   };
 
@@ -5946,6 +6078,56 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     later(() => sparkles.classList.remove('show'), 1400);
   };
 
+  const OIL_COLORS = { 'Hương thảo': [127, 184, 138], 'Sả chanh': [226, 222, 110], 'Khuynh diệp': [143, 208, 196], 'Sage': [185, 201, 160], 'Lavender': [183, 155, 224] };
+  function updateOilTint() {
+    const t = $('#oilTint');
+    if (!t) return;
+    const cols = selectedOils.map(o => OIL_COLORS[o]).filter(Boolean);
+    if (!cols.length || !bathWaterAdded) { t.style.opacity = 0; return; }
+    const avg = [0, 1, 2].map(i => Math.round(cols.reduce((s, c) => s + c[i], 0) / cols.length * 0.55 + 255 * 0.45));
+    t.style.setProperty('--tint', `rgb(${avg.join(',')})`);
+    t.style.opacity = Math.min(0.55, 0.22 + 0.09 * cols.length);
+  }
+  function oilSplash(x, c) {
+    const fx = $('#oilFx'), water = $('#tubWater');
+    const col = `rgb(${c.join(',')})`;
+    tone(1180 + Math.random() * 220, 0.09, 'sine', 0.035, -600);
+    later(() => tone(620, 0.2, 'sine', 0.02, -180), 60);
+    noise(0.12, 0.012, 2200);
+    for (let k = 0; k < 4; k++) {
+      const m = document.createElement('i');
+      m.className = 'oil-mini'; m.style.setProperty('--oc', col); m.style.left = (x + (Math.random() - 0.5) * 3) + '%';
+      fx.appendChild(m);
+      const dx = (Math.random() - 0.5) * 34;
+      m.animate([{ transform: 'translate(0,0)', opacity: 1 }, { transform: `translate(${dx}px,${-14 - Math.random() * 12}px)`, opacity: 1, offset: 0.45 }, { transform: `translate(${dx * 1.5}px,4px)`, opacity: 0 }], { duration: 430, easing: 'ease-out' }).onfinish = () => m.remove();
+    }
+    for (let k = 0; k < 3; k++) {
+      const r = document.createElement('i');
+      r.className = 'oil-ring'; r.style.left = x + '%'; r.style.top = '52%';
+      water.appendChild(r);
+      r.animate([{ transform: 'scale(1)', opacity: 0.95 }, { transform: 'scale(15)', opacity: 0 }], { duration: 1900, delay: k * 280, easing: 'ease-out', fill: 'backwards' }).onfinish = () => r.remove();
+    }
+    const s = document.createElement('i');
+    s.className = 'oil-sheen'; s.style.setProperty('--oc', col); s.style.left = x + '%'; s.style.top = '52%';
+    water.appendChild(s);
+    s.animate([{ transform: 'scale(.15)', opacity: 0.95 }, { transform: 'scale(1.1) rotate(10deg)', opacity: 0.85, offset: 0.4 }, { transform: 'scale(2.8) rotate(-8deg)', opacity: 0 }], { duration: 4600, easing: 'ease-out' }).onfinish = () => s.remove();
+  }
+  function dropOil(oil) {
+    const fx = $('#oilFx');
+    if (!fx || !$('#tubWater')) return;
+    const c = OIL_COLORS[oil] || [200, 220, 200];
+    const x = 32 + Math.random() * 36;
+    const d = document.createElement('i');
+    d.className = 'oil-drop'; d.style.setProperty('--oc', `rgb(${c.join(',')})`); d.style.left = x + '%'; d.style.top = '0px';
+    fx.appendChild(d);
+    d.animate([{ transform: 'translateY(0) scaleY(1.1)', opacity: 0 }, { opacity: 1, offset: 0.12 }, { transform: 'translateY(108px) scaleY(1.45)', opacity: 1 }], { duration: 600, easing: 'cubic-bezier(.45,0,.95,.55)' }).onfinish = () => { d.remove(); oilSplash(x, c); };
+  }
+  function infuseOil(oil) {
+    $('#bathStatus').textContent = `Nhỏ tinh dầu ${oil} vào nước ấm…`;
+    for (let k = 0; k < 3; k++) later(() => dropOil(oil), k * 420);
+    later(() => { updateOilTint(); $('#bathStatus').textContent = `Tinh dầu ${oil} đang lan tỏa trong làn nước…`; }, 1700);
+  }
+
   $$('#oilChoices .oil-chip').forEach(chip => {
     chip.onclick = async () => {
       await unlockAudio();
@@ -5956,13 +6138,12 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       } else {
         selectedOils = selectedOils.filter(x => x !== oil);
       }
-      if (bathWaterAdded) {
-        $('#tubWater').classList.add('infused');
-      }
       const oilText = selectedOils.length ? selectedOils.join(', ') : 'chưa chọn tinh dầu';
       $('#bathStatus').textContent = `Tinh dầu đang dùng: ${oilText}.`;
-      playPooledSfx('click', 1.06);
-      tone(293.66, 0.2, 'sine', 0.038);
+      
+      if (chip.classList.contains('selected') && bathWaterAdded) infuseOil(oil);
+      else if (chip.classList.contains('selected')) $('#bathStatus').textContent = `Xả nước vào bồn trước, rồi tinh dầu ${oil} sẽ được nhỏ vào.`;
+      else updateOilTint();
     };
   });
 
@@ -6025,8 +6206,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     if (soundOn) startMysticAmbience();
     setPurifyStep(1);
     showPurifyStage('pStageIncense');
-    playPooledSfx('click', 0.96);
-    tone(220, 0.18, 'sine', 0.035);
+    
   };
 
   $('#restartPurifyBtn').onclick = () => {
@@ -6044,6 +6224,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     epsomSaltAdded = false;
     batherInTub = false;
     $('#tubWater').classList.remove('filled', 'infused');
+    $('#oilTint').style.opacity = 0;
+    $$('#tubWater .oil-ring, #tubWater .oil-sheen, #oilFx i').forEach(n => n.remove());
     $('#bathPourStream').classList.remove('pouring');
     $('#bathSaltSparkles').classList.remove('show');
     $('#bathSteamLayer').classList.remove('active');
@@ -6060,8 +6242,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     renderHerbPile(purifyHerb, purifyHerbColor);
     setPurifyStep(0);
     showPurifyStage('pStageIncense');
-    playPooledSfx('click', 1.0);
-    tone(246.94, 0.2, 'sine', 0.04);
+    
   };
 
   renderHerbPile(purifyHerb, purifyHerbColor);
@@ -6108,7 +6289,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     $$('#cutMoonChips button').forEach(b => b.onclick = () => {
       $$('#cutMoonChips button').forEach(x => x.classList.toggle('sel', x === b));
       $('#cutMoon').setAttribute('fill', b.dataset.c);
-      $('#cutToRitual').disabled = false; playPooledSfx('click', 1.05); tone(293.66, 0.3, 'sine', 0.04);
+      $('#cutToRitual').disabled = false; 
     });
     $('#cutToRitual').onclick = async () => { await unlockAudio(); playPooledSfx('click', 1); show('cutP2'); };
     $('#cutBack').onclick = () => { playPooledSfx('click', 1); show('cutP1'); };
