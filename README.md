@@ -16,7 +16,7 @@
 ### 4. Cắt dây năng lượng (Cord-Cutting Visualization): 
 - Sử dụng hình ảnh trực quan hóa hai ngọn nến trắng – đen nối bằng sợi chỉ đỏ dưới ánh trăng Bọ Cạp hoặc Song Ngư, hỗ trợ tâm trí buông bỏ các ràng buộc cảm xúc tiêu cực.
 
-### 5. Trải nghiệm thị giác & Âm thanh chữa lành
+### 5. Trải nghiệm thị giác & Âm thanh chữa lành:
 - Giao diện thích ứng nhịp sinh học: 
 + Chuyển đổi linh hoạt giữa chế độ Ban Ngày (sắc giấy ấm áp như nắng mai) và Đêm Trăng (tông xanh thẫm dịu mắt cùng ánh sao đêm).
 
