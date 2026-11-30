@@ -1,4 +1,4 @@
-## "Trạm Thanh Lọc" là một không gian tương tác kỹ thuật số được thiết kế dựa trên nhau cầu: 
+## "Trạm Thanh Lọc" là một không gian tương tác kỹ thuật số được thiết kế dựa trên nhu cầu: 
 - Giải tỏa cảm xúc qua hành vi biểu tượng (symbolic catharsis).
 - Liệu pháp đa giác quan (multisensory therapy). 
 - Một nơi giúp người dùng gột rửa căng thẳng và tái tạo sự cân bằng nội tâm.
