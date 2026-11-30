@@ -1,26 +1,21 @@
-# Trạm Thanh Lọc (PWA)
+## - Trạm Thanh Lọc là một không gian tương tác kỹ thuật số được thiết kế dựa trên cơ chế giải tỏa cảm xúc qua hành vi biểu tượng (symbolic catharsis) và liệu pháp đa giác quan (multisensory therapy), giúp người dùng gột rửa căng thẳng và tái tạo sự cân bằng nội tâm.
 
-Web tĩnh, chạy offline, cài được lên màn hình chính.
+### 1. Cơ chế hoạt động & Giá trị trị liệu:
+- Nghi thức xả bỏ (Expressive Writing & Extinction):
++ Ứng dụng tâm lý học viết biểu cảm; cho phép ghi chép những muộn phiền lên các chất liệu giấy cổ điển, sau đó thực hiện quy trình gạch xóa, niêm phong bằng ký tự Rune, thiêu rụi và dội nước làm mát để não bộ thiết lập tín hiệu kết thúc cho những ký ức nặng nề.
 
-## Cấu trúc
-- `index.html` – ứng dụng
-- `manifest.webmanifest` – cấu hình PWA
-- `sw.js` – service worker (offline + cache font)
-- `icons/` – icon 192/512, maskable, apple-touch, favicon
-- `.nojekyll`, `404.html` – tương thích GitHub Pages
-- `.github/workflows/pages.yml` – tự động deploy (tuỳ chọn)
+### 2. Gửi thư tâm linh (Unsent Letter Therapy): 
+- Cung cấp không gian đối thoại an toàn với bản thể, quá khứ hoặc vũ trụ qua bốn đối tượng biểu tượng và mẫu đơn ẩn danh, hoàn tất bằng nghi thức đóng dấu sáp đỏ và hóa tro nhẹ nhàng.
 
-## Xuất bản
-1. Tạo repo trên GitHub, upload **toàn bộ** nội dung thư mục này vào nhánh `main` (nhớ cả file ẩn `.nojekyll` và `.github`).
-2. **Settings → Pages → Build and deployment → Source**:
-   - Cách A (đơn giản): *Deploy from a branch* → `main` / `/ (root)`.
-   - Cách B: *GitHub Actions* (dùng workflow có sẵn).
-3. Chờ 1–2 phút, mở `https://<tên-user>.github.io/<tên-repo>/`.
+### 3. Thanh tẩy đa giác quan (Olfactory & Hydrotherapy Simulation): 
+- Mô phỏng quy trình xông thảo mộc (xô thơm trắng, hương thảo, nguyệt quế, nhựa Copal, bách xù) kết hợp ngâm bồn muối Epsom và tinh dầu thiên nhiên, giúp điều hòa nhịp thở và làm dịu hệ thần kinh.
 
-## Cập nhật nội dung
-Sửa `index.html`, rồi **tăng `VERSION` trong `sw.js`** (vd `v1.0.1`) để máy người dùng nhận bản mới.
+### 4. Cắt dây năng lượng (Cord-Cutting Visualization): 
+- Sử dụng hình ảnh trực quan hóa hai ngọn nến trắng – đen nối bằng sợi chỉ đỏ dưới ánh trăng Bọ Cạp hoặc Song Ngư, hỗ trợ tâm trí buông bỏ các ràng buộc cảm xúc tiêu cực.
 
-## Cài đặt
-- Android/Chrome: menu ⋮ → *Cài đặt ứng dụng*.
-- iPhone/Safari: Chia sẻ → *Thêm vào MH chính*.
-- PWA yêu cầu HTTPS (GitHub Pages đã có sẵn).
+### 5. Trải nghiệm thị giác & Âm thanh chữa lành
+- Giao diện thích ứng nhịp sinh học: 
++ Chuyển đổi linh hoạt giữa chế độ Ban Ngày (sắc giấy ấm áp như nắng mai) và Đêm Trăng (tông xanh thẫm dịu mắt cùng ánh sao đêm).
+
+### 6. Âm thanh tần số thư giãn (Web Audio Synthesis): 
+Tích hợp âm thanh tổng hợp thời gian thực mô phỏng tiếng gió nhẹ, tiếng lửa cháy tí tách, dòng suối chảy và chuông thủy tinh ngân vang, đưa tâm trí về trạng thái tĩnh tại và an yên.
