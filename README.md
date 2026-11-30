@@ -18,4 +18,4 @@
 + Chuyển đổi linh hoạt giữa chế độ Ban Ngày (sắc giấy ấm áp như nắng mai) và Đêm Trăng (tông xanh thẫm dịu mắt cùng ánh sao đêm).
 
 ### 6. Âm thanh tần số thư giãn (Web Audio Synthesis): 
-Tích hợp âm thanh tổng hợp thời gian thực mô phỏng tiếng gió nhẹ, tiếng lửa cháy tí tách, dòng suối chảy và chuông thủy tinh ngân vang, đưa tâm trí về trạng thái tĩnh tại và an yên.
+- Tích hợp âm thanh tổng hợp thời gian thực mô phỏng tiếng gió nhẹ, tiếng lửa cháy tí tách, dòng suối chảy và chuông thủy tinh ngân vang, đưa tâm trí về trạng thái tĩnh tại và an yên.
