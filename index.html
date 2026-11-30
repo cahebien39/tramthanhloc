@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-theme="night">
 <head>
+<script>try{if(localStorage.getItem("ttl-theme")==="day")document.documentElement.removeAttribute("data-theme")}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7efe0">
+<meta name="theme-color" content="#0b1020">
 <title>Trạm Thanh Lọc</title>
 
 <style>
@@ -228,7 +229,7 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
 
 .realm-pills {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   max-width: 560px;
   margin: 0 auto 18px;
@@ -3163,14 +3164,123 @@ button {
   .top .sigil { font-size: 16px; letter-spacing: 0.14em; white-space: nowrap; }
   .top .reopen-realm-btn, .top .sound { white-space: nowrap; padding: 8px 9px; letter-spacing: 0.04em; font-size: 9.5px; }
 }
+html[data-theme="night"] #amb{background:radial-gradient(circle at 50% 14%, rgba(255, 252, 244, 0.98), rgba(248, 236, 211, 0.9) 48%, rgba(35,43,72,0.96) 100%);}
+html[data-theme="night"] .sound.on{border-color:#d8a964;}
+html[data-theme="night"] .title-screen{background:radial-gradient(circle at 50% 24%, rgba(255, 252, 243, 0.96), rgba(28,34,57,0.94) 62%, rgba(41,49,83,0.97) 100%);}
+html[data-theme="night"] .realm-card{border:1px solid rgba(207,162,110,0.42);color:#ddb99c;background:radial-gradient(ellipse at 18% 12%, #fffefa, #f6e8cc 58%, #272f4f 100%),
+    repeating-linear-gradient(14deg, transparent 0 24px, rgba(122, 82, 38, 0.05) 24px 25px);}
+html[data-theme="night"] .realm-inner{border:1px dashed rgba(209,160,108,0.34);}
+html[data-theme="night"] .realm-runes{color:#e8c091;}
+html[data-theme="night"] .realm-title{color:#e4b895;}
+html[data-theme="night"] .realm-sub{color:#e1bd98;}
+html[data-theme="night"] .realm-art{border:1px solid rgba(207,160,110,0.3);}
+html[data-theme="night"] .realm-pill{border:1px solid rgba(207,160,110,0.24);}
+html[data-theme="night"] .realm-pill b{color:#e1b998;}
+html[data-theme="night"] .realm-pill span{color:#dfbd9a;}
+html[data-theme="night"] .enter-realm-btn{border:1px solid #d8a564;}
+html[data-theme="night"] .realm-sound-btn{border:1px solid rgba(207,160,110,0.38);color:#e5bb94;}
+html[data-theme="night"] .realm-sound-btn.on{border-color:#b3bbdb;}
+html[data-theme="night"] .mast h1{color:#e1b998;}
+html[data-theme="night"] .tab.active{border-color:#d8a864;}
+html[data-theme="night"] .paper-frame{background:linear-gradient(135deg, #2d365b, #414f84);border:1px solid rgba(205,161,111,0.38);}
+html[data-theme="night"] .paper-options button.selected, html[data-theme="night"] .choice.selected{border-color:#d8a864;}
+html[data-theme="night"] .primary, html[data-theme="night"] .secondary{border:1px solid #d8a964;}
+html[data-theme="night"] .stage-title{color:#e1b998;}
+html[data-theme="night"] #sealedLetterCard:not(.collective-obsidian) .sealed-ink-text{color:#e0b899;}
+html[data-theme="night"] .scene{border:1px solid rgba(205,161,111,0.42);}
+html[data-theme="night"] .end-title{color:#e1b998;}
+html[data-theme="night"] .recipient.selected{border-color:#d8a864;}
+html[data-theme="night"] #view-letter{background:radial-gradient(ellipse at 50% 18%, rgba(255, 252, 244, 0.92), rgba(246, 229, 196, 0.78) 65%, rgba(39,47,79,0.88)),
+    repeating-linear-gradient(90deg, rgba(132, 92, 46, 0.03) 0 2px, transparent 2px 11px);}
+html[data-theme="night"] .subtab.active{border-color:#b3bbdb;}
+html[data-theme="night"] .pform h3{color:#b9bfd9;}
+html[data-theme="night"] .pform small{color:rgba(227,186,151,0.78);}
+html[data-theme="night"] .pform input, html[data-theme="night"] .pform textarea{border-bottom:1px dashed rgba(212,156,104,0.5);color:#e2b797;}
+html[data-theme="night"] .env-stage{background:radial-gradient(circle at 50% 55%, rgba(255, 252, 245, 0.72), rgba(35,42,71,0.48) 75%, transparent);}
+html[data-theme="night"] .fire-btn{border-color:#b3bbdb !important;}
+html[data-theme="night"] #view-purify{background:radial-gradient(ellipse at 50% 18%, rgba(255, 252, 244, 0.94), rgba(246, 229, 196, 0.78) 65%, rgba(39,47,79,0.88)),
+    repeating-linear-gradient(90deg, rgba(132, 92, 46, 0.03) 0 2px, transparent 2px 11px);}
+html[data-theme="night"] .target-chip.selected{border-color:#d8a864;}
+html[data-theme="night"] .herb-btn.selected{background:linear-gradient(135deg, #f9efd8, #1d233a);border-color:#d8a964;}
+html[data-theme="night"] .herb-btn b{color:#e4b895;}
+html[data-theme="night"] .incense-stage{border:1px solid rgba(205,161,111,0.38);background:radial-gradient(circle at 50% 28%, rgba(255, 253, 248, 0.96), rgba(22,26,45,0.9) 55%, rgba(39,47,79,0.95) 100%);}
+html[data-theme="night"] .incense-table{background:linear-gradient(180deg, #222a46 0%, #384371 68%, #b08750 100%);border-top:1px solid rgba(209,161,107,0.35);}
+html[data-theme="night"] .oil-chip.selected{border-color:#d8a864;}
+html[data-theme="night"] .cool-player{border:1px solid rgba(179,187,219,0.4);background:linear-gradient(135deg, #0c0f19, #121625);}
+html[data-theme="night"] .cool-toggle{border:1px solid rgba(179,187,219,0.55);background:#080a11;color:#b7bed8;}
+html[data-theme="night"] .cool-toggle.on{border-color:#b3bbdb;}
+html[data-theme="night"] .cool-vol{color:#b7bed8;}
+html[data-theme="night"] .cool-note{color:#b5bcd7;}
+html[data-theme="night"] .bath-stage{background:linear-gradient(180deg, #101320 0%, #181d31 55%, #212742 100%);border:1px solid rgba(179,187,219,0.55);box-shadow:0 18px 40px rgba(36, 104, 128, 0.22), inset 0 0 0 1px rgba(8,10,17,0.5);}
+html[data-theme="night"] .bath-stage.soaking-cool:before{background:radial-gradient(circle at 50% 62%, rgba(132, 232, 244, 0.34), rgba(62,75,126,0.14) 55%, transparent 80%);}
+html[data-theme="night"] .bath-tile-wall{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='44'%3E%3Crect width='80' height='22' fill='rgba(255,255,255,.10)'/%3E%3Crect y='22' width='80' height='22' fill='rgba(30,110,140,.05)'/%3E%3Cpath d='M0 1.5H80M0 23.5H80M40.5 1.5V22.5M.5 23.5V44' fill='none' stroke='rgba(8,10,17,0.6)'/%3E%3Cpath d='M0 .5H80M0 22.5H80M40.5 .5V22.5M.5 22.5V44' fill='none' stroke='rgba(44,112,136,.34)'/%3E%3C/svg%3E"), linear-gradient(180deg, #161b2d 0%, #1d233b 70%, #262e4d 100%);}
+html[data-theme="night"] .bath-tile-wall:after{background:radial-gradient(ellipse at 22% 18%, rgba(8,10,17,0.55), transparent 55%);}
+html[data-theme="night"] .bath-lightbeam{background:linear-gradient(165deg, rgba(8,10,17,0.7), rgba(8,10,17,0.0) 75%);}
+html[data-theme="night"] .bath-window{border:5px solid #0a0c15;background:radial-gradient(ellipse 34% 16% at 28% 34%, rgba(8,10,17,0.95), transparent 72%),
+    radial-gradient(ellipse 30% 14% at 72% 24%, rgba(8,10,17,0.9), transparent 72%),
+    radial-gradient(ellipse 36% 15% at 60% 66%, rgba(8,10,17,0.8), transparent 72%),
+    linear-gradient(180deg, #a9ddf0 0%, #d3f0f8 62%, #effafd 100%);}
+html[data-theme="night"] .bath-floor{background:repeating-linear-gradient(90deg, transparent 0 79px, rgba(8,10,17,0.4) 79px 80px),
+    linear-gradient(180deg, #191e33 0%, #262e4d 100%);border-top:1px solid rgba(8,10,17,0.7);box-shadow:inset 0 8px 14px rgba(8,10,17,0.35);}
+html[data-theme="night"] .bath-floor:before{background:linear-gradient(180deg, rgba(8,10,17,0.45), transparent 55%);}
+html[data-theme="night"] .bath-pour-stream{background:linear-gradient(180deg, rgba(8,10,17,0.95), rgba(140, 214, 236, 0.78));box-shadow:0 0 8px rgba(160, 226, 244, 0.7), inset 1px 0 2px rgba(8,10,17,0.8);}
+html[data-theme="night"] .purify-complete-box{background:linear-gradient(165deg, #fffefa, #14192a);border:1px solid rgba(205,161,111,0.42);}
+html[data-theme="night"] .purify-complete-title{color:#e4b895;}
+
+/* ===== IV · CẮT DÂY NĂNG LƯỢNG ===== */
+.cut-panel{display:none;padding:6px 2px 24px}.cut-panel.on{display:block;animation:appear .5s ease both}
+.cut-intro,.cut-end p{font:italic 17px/1.6 var(--serif);color:var(--ink-muted);text-align:center;margin:6px auto 14px;max-width:640px}
+.cut-list{list-style:none;margin:0 auto 16px;padding:0;max-width:640px;display:grid;gap:9px;counter-reset:c}
+.cut-list li{counter-increment:c;position:relative;padding:11px 14px 11px 48px;border:1px solid var(--border);border-radius:10px;background:var(--surface-strong);color:var(--ink);font-size:14px;line-height:1.5}
+.cut-list li:before{content:counter(c,upper-roman);position:absolute;left:12px;top:9px;font:700 18px var(--serif);color:var(--gold)}
+.cut-scene{width:100%;max-width:520px;display:block;margin:0 auto 12px;border-radius:12px;border:1px solid var(--border-strong);box-shadow:var(--shadow-card)}
+.cut-vow{width:100%;max-width:560px;display:block;margin:0 auto 12px;min-height:96px;padding:12px 14px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-strong);color:var(--ink);font:italic 16px/1.6 var(--serif);resize:vertical}
+.cut-chips{display:flex;gap:8px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+.cut-chips button{padding:8px 14px;border-radius:20px;border:1px solid var(--border-strong);background:var(--surface-strong);color:var(--ink);font-size:12px}
+.cut-chips button.sel{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}
+.cut-status{text-align:center;min-height:22px;margin:4px 0 12px;font:italic 15px var(--serif);color:var(--ink-muted)}
+.cut-flame{opacity:0;transition:opacity .6s}.cut-flame.on{opacity:1}
+.cut-flame ellipse{transform-box:fill-box;transform-origin:50% 100%}
+.cut-flame.on ellipse{animation:cutFlick .18s ease-in-out infinite alternate}
+@keyframes cutFlick{from{transform:scale(1,1)}to{transform:scale(.88,1.14)}}
+.cut-candle{transform-box:fill-box;transform-origin:50% 100%}
+.cut-scene.burn .cut-candle{animation:cutMelt 14s linear forwards}
+.cut-scene.burn .cut-drop{animation:cutDrop 14s linear forwards}
+@keyframes cutMelt{to{transform:scaleY(.25)}}@keyframes cutDrop{to{transform:translateY(70px)}}
+#cutBurn{stroke-dasharray:100;stroke-dashoffset:100}
+.cut-scene.burn #cutBurn{animation:cutBurn 5s linear forwards}
+@keyframes cutBurn{to{stroke-dashoffset:0}}
+#cutCord,#cutBurn{transition:opacity 1.2s}.cut-scene.cut #cutCord,.cut-scene.cut #cutBurn{opacity:0}
+.cut-puff{fill:rgba(225,228,240,.38);transform-box:fill-box;transform-origin:center;animation:cutRise 4.2s ease-out infinite}
+@keyframes cutRise{from{transform:translate(0,0) scale(.4);opacity:.55}to{transform:translate(var(--dx),-130px) scale(2.6);opacity:0}}
+/* ===== THEME "ĐÊM TRĂNG" — ánh trăng, nến vàng, sương đêm ===== */
+html[data-theme="night"]{color-scheme:dark;
+--bg-top:#0b1020;--bg-mid:#10172e;--bg-low:#182244;--surface:rgba(20,28,56,.9);--surface-strong:#161f3f;--surface-soft:#1a2548;
+--ink:#e8ebf8;--ink-muted:#b3bbd9;--ink-faint:#8e98bf;--gold:#e3bd78;--gold-bright:#f0cf8f;--gold-soft:rgba(227,189,120,.16);
+--border:rgba(190,200,240,.22);--border-strong:rgba(214,196,150,.42);--shadow-soft:0 12px 30px rgba(0,0,0,.45);--shadow-card:0 18px 44px rgba(0,0,0,.55)}
+html[data-theme="night"] #amb{background:radial-gradient(circle at 78% 10%,rgba(214,224,255,.16) 0,rgba(214,224,255,0) 14%),radial-gradient(circle at 50% 0%,#1b2650,#0d1330 55%,#070a18 100%)}
+html[data-theme="night"] #amb:after{opacity:.55;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 33% 62%,#dfe6ff,transparent),radial-gradient(1.4px 1.4px at 58% 28%,#fff,transparent),radial-gradient(1px 1px at 81% 52%,#dfe6ff,transparent),radial-gradient(1.2px 1.2px at 90% 84%,#fff,transparent),radial-gradient(1px 1px at 22% 88%,#dfe6ff,transparent),radial-gradient(1px 1px at 68% 74%,#fff,transparent);background-size:340px 340px}
+html[data-theme="night"] svg:not(.no-tint){filter:url(#nightTint)}
+html[data-theme="night"] .title-screen{background:radial-gradient(circle at 50% 24%,rgba(30,40,82,.96),rgba(12,17,40,.97) 62%,rgba(6,9,22,.98))}
+html[data-theme="night"] ::placeholder{color:rgba(190,200,240,.5)}
+
+/* sửa hiển thị theme Đêm Trăng */
+html[data-theme="night"] .realm-card{background:radial-gradient(ellipse at 18% 12%,#1f2a55,#131b3d 58%,#0a0f27 100%);color:#e8ebf8;border-color:rgba(214,196,150,.4)}
+html[data-theme="night"] .realm-inner{border-color:rgba(214,196,150,.3)}
+html[data-theme="night"] .realm-title,html[data-theme="night"] .realm-sub,html[data-theme="night"] .realm-pill b{color:#e8ebf8}html[data-theme="night"] .realm-pill span{color:#b3bbd9}html[data-theme="night"] .realm-runes{color:#e3bd78}
+html[data-theme="night"] .realm-pill{background:rgba(24,33,68,.85);border-color:rgba(190,200,240,.22)}
+html[data-theme="night"] .realm-sound-btn{background:#161f3f;color:#e8ebf8;border-color:rgba(214,196,150,.42)}
+html[data-theme="night"] .herb-btn,html[data-theme="night"] .target-chip,html[data-theme="night"] .oil-chip{background:#161f3f;color:#e8ebf8;border-color:rgba(214,196,150,.3)}
+html[data-theme="night"] .herb-btn b{color:#e8ebf8}html[data-theme="night"] .herb-btn span{color:#b3bbd9}
+html[data-theme="night"] .herb-btn.selected,html[data-theme="night"] .target-chip.selected,html[data-theme="night"] .oil-chip.selected{background:linear-gradient(135deg,#3d3119,#2a2414);border-color:#e3bd78;color:#f0cf8f}
+html[data-theme="night"] .herb-btn.selected b{color:#f0cf8f}html[data-theme="night"] .herb-btn.selected span{color:#d9cba6}
+html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{background-image:radial-gradient(at 50% 18%,rgba(32,43,88,.92),rgba(13,19,46,.94) 72%);border-color:rgba(214,196,150,.3)}
+.theme-btn{border:1px solid var(--border-strong);border-radius:30px;padding:9px 14px;background:var(--surface-strong);color:var(--ink);font-size:10px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
+.theme-btn:hover{border-color:var(--gold)}
+.realm-actions .theme-btn{border-radius:6px;padding:13px 18px;font-size:11px}
+@media (max-width:440px){.top .theme-btn{padding:8px 9px;font-size:9.5px;letter-spacing:.04em}}
 </style>
 
-<meta name="application-name" content="Trạm Thanh Lọc">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="description" content="Trạm Thanh Lọc – không gian thanh tẩy, rũ bỏ những mỏi mệt đường xa.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Trạm Thanh Lọc">
@@ -3179,6 +3289,7 @@ button {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Patrick+Hand&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" class="no-tint"><filter id="nightTint" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.36 0 0 0 0  0 0.44 0 0 0  0 0 0.72 0 0.03  0 0 0 1 0"/></filter></svg>
 <div id="amb"></div>
 
 <!-- Màn hình giới thiệu Trạm Thanh Lọc -->
@@ -3215,23 +3326,11 @@ button {
         <path d="M242 190 L318 190 L300 158 L260 158 Z" fill="#fff7d8" opacity="0.8"/>
       </svg>
 
-      <div class="realm-pills">
-        <div class="realm-pill">
-          <b>I · Xả Bỏ</b>
-          <span>Viết ra, gạch đen và hóa giải điều nặng lòng.</span>
-        </div>
-        <div class="realm-pill">
-          <b>II · Thư Tâm Linh</b>
-          <span>Chọn nơi gửi, niêm phong và đốt thư.</span>
-        </div>
-        <div class="realm-pill">
-          <b>III · Thanh Tẩy</b>
-          <span>Đốt thảo mộc và tắm muối Epsom, tinh dầu.</span>
-        </div>
-      </div>
+      <p class="realm-sub" style="margin-bottom:18px">Nơi thư giãn, tìm lại bình yên.</p>
 
       <div class="realm-actions">
         <button class="enter-realm-btn" id="enterRealmBtn" type="button">✦ VÀO TRẠM</button>
+        <button class="theme-btn themeToggle" type="button" aria-pressed="false">☾ ĐÊM TRĂNG</button>
         <button class="realm-sound-btn" id="realmSoundBtn" type="button" aria-pressed="false">♫ BẬT ÂM THANH</button>
       </div>
     </div>
@@ -3242,6 +3341,7 @@ button {
   <div class="top">
     <button class="reopen-realm-btn" id="reopenRealmBtn" type="button" title="Quay về màn hình giới thiệu">◈ RA VỀ</button>
     <button class="sigil sigil-btn" id="logoHomeBtn" type="button" title="Về trang chủ">ᚦ · ᛉ · ᚱ</button>
+    <button class="theme-btn themeToggle" type="button" aria-pressed="false">☾ ĐÊM TRĂNG</button>
     <button class="sound" id="soundBtn" type="button" aria-pressed="false">♫ ÂM THANH: TẮT</button>
   </div>
 
@@ -3254,6 +3354,7 @@ button {
     <button class="tab active" type="button" data-view="release">I · Nghi thức xả bỏ</button>
     <button class="tab" type="button" data-view="letter">II · Gửi thư Tâm Linh</button>
     <button class="tab" type="button" data-view="purify">III · Thanh Tẩy</button>
+    <button class="tab" type="button" data-view="cut">IV · Cắt dây năng lượng</button>
   </nav>
 
   <!-- Chế độ I: Nghi thức xả bỏ -->
@@ -3696,6 +3797,56 @@ button {
       </div>
     </div>
   </section>
+  <section class="view" id="view-cut">
+    <h2 class="stage-title">IV · Cắt dây năng lượng</h2>
+    <div class="cut-panel on" id="cutP1">
+      <p class="cut-intro">Cắt bỏ năng lượng tiêu cực, cảm xúc nặng nề và những mối quan hệ nghiệp đang trói buộc bạn.</p>
+      <ol class="cut-list">
+        <li>Đêm trăng tàn, nơi yên tĩnh (trăng liềm Bọ Cạp hoặc Song Ngư).</li>
+        <li>Bàn gỗ ngoài hiên: nến trắng bên trái, nến đen bên phải.</li>
+        <li>Buộc hai nến bằng dây đen hoặc đỏ.</li>
+        <li>Phủ chân nến bằng muối, sage, juniper, đinh hương, đá núi lửa đen.</li>
+        <li>Đặt nến trên mâm bạc khắc Rune Thurisaz (ᚦ) xếp tròn.</li>
+      </ol>
+      <h3 class="stage-title" style="font-size:18px;margin:10px 0 8px">Chọn trăng</h3>
+      <div class="cut-chips" id="cutMoonChips"><button type="button" data-m="scorpio" data-c="#e7b9a8">☾ Trăng Bọ Cạp</button><button type="button" data-m="pisces" data-c="#c9d8f2">☾ Trăng Song Ngư</button></div>
+      <div class="actions"><button type="button" class="primary" id="cutToRitual" disabled>TIẾP TỤC</button></div>
+    </div>
+    <div class="cut-panel" id="cutP2">
+      <svg class="cut-scene no-tint" id="cutScene" viewBox="0 0 400 270" role="img" aria-label="Hai cây nến buộc dây trên mâm bạc">
+        <defs><linearGradient id="cutSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1230"/><stop offset="1" stop-color="#232b57"/></linearGradient>
+        <path id="cutRing" d="M 96 207 a104 17 0 1 1 208 0 a104 17 0 1 1 -208 0"/></defs>
+        <rect width="400" height="270" fill="url(#cutSky)"/>
+        <circle id="cutMoon" cx="332" cy="46" r="20" fill="#ece6cf"/><circle cx="341" cy="40" r="18" fill="#10163a"/>
+        <rect y="212" width="400" height="58" fill="#4f351d"/><path d="M0 232H400M0 252H400" stroke="#3a2614" stroke-width="2"/>
+        <ellipse cx="200" cy="208" rx="148" ry="27" fill="#c9ced9" stroke="#8b93a5" stroke-width="2"/>
+        <ellipse cx="200" cy="208" rx="116" ry="19" fill="#aeb5c4"/>
+        <text font-size="12" fill="#4a5163" letter-spacing="3"><textPath href="#cutRing">ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ</textPath></text>
+        <g><ellipse cx="140" cy="205" rx="48" ry="10" fill="#f3f1ea"/><ellipse cx="260" cy="205" rx="48" ry="10" fill="#f3f1ea"/>
+        <g fill="#5c8a52"><circle cx="118" cy="203" r="3"/><circle cx="132" cy="207" r="3"/><circle cx="152" cy="204" r="3"/><circle cx="246" cy="203" r="3"/><circle cx="268" cy="207" r="3"/><circle cx="282" cy="204" r="3"/></g>
+        <g fill="#6b3b1e"><circle cx="124" cy="206" r="2.4"/><circle cx="160" cy="207" r="2.4"/><circle cx="240" cy="207" r="2.4"/><circle cx="276" cy="203" r="2.4"/></g>
+        <g fill="#18181c"><circle cx="108" cy="206" r="4"/><circle cx="172" cy="205" r="4"/><circle cx="228" cy="206" r="4"/><circle cx="292" cy="206" r="4"/></g></g>
+        <rect class="cut-candle" x="130" y="110" width="20" height="96" rx="2" fill="#f7f3e6"/>
+        <rect class="cut-candle" x="250" y="110" width="20" height="96" rx="2" fill="#1b1b20" stroke="#4a4a55"/>
+        <path id="cutCord" d="M150 152 Q200 178 250 152" fill="none" stroke="#9a1c24" stroke-width="3.5" stroke-linecap="round"/>
+        <path id="cutBurn" d="M150 152 Q200 178 250 152" fill="none" stroke="#17100c" stroke-width="4" stroke-linecap="round" pathLength="100"/>
+        <g class="cut-drop"><g class="cut-flame" id="cutFlameW" transform="translate(140,108)"><ellipse cy="-11" rx="7" ry="13" fill="#ffc94d"/><ellipse cy="-8" rx="3.4" ry="7.5" fill="#fff6d2"/></g></g>
+        <g class="cut-drop"><g class="cut-flame" id="cutFlameB" transform="translate(260,108)"><ellipse cy="-11" rx="7" ry="13" fill="#ff9a3c"/><ellipse cy="-8" rx="3.4" ry="7.5" fill="#ffe9a8"/></g></g>
+        <g id="cutSmoke"></g>
+      </svg>
+      <div class="cut-chips" id="cutCordChips"><button type="button" class="sel" data-c="#9a1c24">Dây đỏ</button><button type="button" data-c="#17100c">Dây đen</button></div>
+      <textarea class="cut-vow" id="cutVow" placeholder="Viết lời nguyện của bạn…"></textarea>
+      <div class="cut-status" id="cutStatus">Thắp nến và đọc lời nguyện.</div>
+      <div class="actions"><button type="button" class="secondary" id="cutBack">QUAY LẠI</button><button type="button" class="primary" id="cutIgnite">THẮP NẾN &amp; ĐỌC LỜI NGUYỆN</button><button type="button" class="secondary hidden" id="cutSkip">BỎ QUA HOẠT ẢNH</button></div>
+    </div>
+    <div class="cut-panel cut-end" id="cutP3">
+      <h2 class="stage-title">Sợi dây đã được cắt</h2>
+      <p>Cảm ơn Vũ Trụ đã lắng nghe. Mọi tiêu cực đã được rũ bỏ.</p>
+      <p style="font-style:normal;font-size:14px">Tiếp theo, thanh tẩy bản thân:</p>
+      <div class="actions"><button type="button" class="primary" id="cutToSmoke">THANH TẨY BẰNG KHÓI</button><button type="button" class="primary" id="cutToBath">TẮM MUỐI</button><button type="button" class="secondary" id="cutAgain">LÀM LẠI NGHI THỨC</button></div>
+    </div>
+  </section>
+
 </main>
 
 <script>
@@ -3753,6 +3904,8 @@ button {
   let ambientHtmlAudio = null;
   let coolHtmlAudio = null;
   let silentKeepAlive = null;
+  let coolNode = null;
+  let coolUrlStr = null;
   const sfxPool = {};
   let audioBuilt = false;
 
@@ -3768,11 +3921,58 @@ button {
     const rc = 1 / (2 * Math.PI * cutoffHz);
     const dt = 1 / sampleRate;
     const alpha = dt / (rc + dt);
-    let y = 0;
+    let y1 = 0, y2 = 0;
     return x => {
-      y += alpha * (x - y);
-      return y;
+      y1 += alpha * (x - y1);
+      y2 += alpha * (y1 - y2);
+      return y2;
     };
+  }
+
+  const wavData = {};
+  const bufCache = new Map();
+  function getBuf(url) {
+    const wd = wavData[url];
+    if (!wd || !audioCtx) return null;
+    let b = bufCache.get(url);
+    if (!b || b._ctx !== audioCtx) {
+      b = audioCtx.createBuffer(1, wd.f32.length, wd.sr);
+      b.copyToChannel(wd.f32, 0);
+      b._ctx = audioCtx;
+      bufCache.set(url, b);
+    }
+    return b;
+  }
+  function playBuf(url, vol, rate, loop) {
+    try {
+      const b = getBuf(url);
+      if (!b) return null;
+      const src = audioCtx.createBufferSource(), g = audioCtx.createGain();
+      src.buffer = b; src.loop = !!loop;
+      src.playbackRate.value = Math.max(0.9, Math.min(1.1, rate || 1));
+      g.gain.value = vol;
+      src.connect(g); g.connect(bus); src.start();
+      return { src, g };
+    } catch (e) { return null; }
+  }
+  const Q = (f, d) => Math.round(f * d) / d; // cao độ khớp vòng lặp -> loop không bị click
+  function cancelFade(a) {
+    if (a && a._fade) { clearInterval(a._fade); a._fade = null; try { a.volume = a._v0; } catch (e) {} }
+  }
+  function fadeStop(a, ms = 250) {
+    if (!a || a.paused) return;
+    cancelFade(a);
+    const v0 = a.volume, steps = 8;
+    let n = 0;
+    a._v0 = v0;
+    a._fade = setInterval(() => {
+      n++;
+      try { a.volume = Math.max(0, v0 * (1 - n / steps)); } catch (e) {}
+      if (n >= steps) {
+        clearInterval(a._fade); a._fade = null;
+        try { a.pause(); a.currentTime = 0; a.volume = v0; } catch (e) {}
+      }
+    }, ms / steps);
   }
 
   function renderWavUrl(durationSec, sampleFn, sampleRate = 22050) {
@@ -3803,20 +4003,28 @@ button {
       return (seed - 1) / 1073741823.5 - 1;
     };
 
+    const f32 = new Float32Array(numSamples);
     for (let i = 0; i < numSamples; i++) {
       const t = i / sampleRate;
       const p = i / numSamples;
       let s = sampleFn(t, p, i, rand);
-      s = Math.tanh(s * 1.15);
-      view.setInt16(44 + i * 2, s * 28000, true);
+      s = Math.tanh(s * 1.1) * Math.min(1, i / 64, (numSamples - 1 - i) / 64);
+      view.setInt16(44 + i * 2, s * 26000, true);
+      f32[i] = s * 0.8;
     }
 
+    let url = null;
+    try { url = URL.createObjectURL(new Blob([bytes], { type: 'audio/wav' })); } catch (e) {}
+    if (!url) {
     let binary = '';
     const chunk = 0x8000;
     for (let i = 0; i < bytes.length; i += chunk) {
       binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
     }
-    return 'data:audio/wav;base64,' + btoa(binary);
+    url = 'data:audio/wav;base64,' + btoa(binary);
+    }
+    wavData[url] = { f32, sr: sampleRate };
+    return url;
   }
 
   function buildEmbeddedSoundBank() {
@@ -3833,13 +4041,13 @@ button {
       let b0 = 0, b1 = 0, b2 = 0;
       const ambUrl = renderWavUrl(12.0, (t, p, i, rand) => {
         if (i === 0) { b0 = 0; b1 = 0; b2 = 0; }
-        const env = smoothEnvelope(p, 0.08, 0.12);
+        const env = smoothEnvelope(p, 0.03, 0.03);
         const swell = 0.78 + 0.22 * Math.sin(2 * Math.PI * t / 6.0);
-        const d2 = Math.sin(2 * Math.PI * 73.42 * t) * 0.22;
-        const a2 = Math.sin(2 * Math.PI * 110.0 * t + 0.4) * 0.15;
-        const d3 = Math.sin(2 * Math.PI * 146.83 * t + 1.1) * 0.11;
-        const f3 = Math.sin(2 * Math.PI * 174.61 * t) * 0.07 * (0.5 + 0.5 * Math.sin(2 * Math.PI * t / 4.0));
-        const e3 = Math.sin(2 * Math.PI * 164.81 * t) * 0.06 * (0.5 - 0.5 * Math.sin(2 * Math.PI * t / 4.0));
+        const d2 = Math.sin(2 * Math.PI * Q(73.42, 12) * t) * 0.22;
+        const a2 = Math.sin(2 * Math.PI * Q(110.0, 12) * t + 0.4) * 0.15;
+        const d3 = Math.sin(2 * Math.PI * Q(146.83, 12) * t + 1.1) * 0.11;
+        const f3 = Math.sin(2 * Math.PI * Q(174.61, 12) * t) * 0.07 * (0.5 + 0.5 * Math.sin(2 * Math.PI * t / 4.0));
+        const e3 = Math.sin(2 * Math.PI * Q(164.81, 12) * t) * 0.06 * (0.5 - 0.5 * Math.sin(2 * Math.PI * t / 4.0));
         const w = rand();
         b0 = 0.997 * b0 + w * 0.029;
         b1 = 0.985 * b1 + w * 0.032;
@@ -3855,17 +4063,22 @@ button {
 
       const coolLp = createOnePoleLowpass(1450, sr);
       const coolUrl = renderWavUrl(10.0, (t, p, _i, rand) => {
-        const env = smoothEnvelope(p, 0.08, 0.12);
-        const chordSet = p < 0.25 ? [146.83, 220.0, 277.18] :
-                         p < 0.50 ? [123.47, 185.0, 246.94] :
-                         p < 0.75 ? [196.0, 246.94, 293.66] : [110.0, 220.0, 329.63];
-        const padTone = chordSet.reduce((acc, f, idx) => acc + Math.sin(2 * Math.PI * f * t + idx) * (0.11 / (idx + 1)), 0);
+        const env = smoothEnvelope(p, 0.03, 0.03);
+        const chords = [[146.83, 220.0, 277.18], [123.47, 185.0, 246.94], [196.0, 246.94, 293.66], [110.0, 220.0, 329.63]];
+        let padTone = 0;
+        chords.forEach((cs, k) => {
+          const d = ((p - (k + 0.5) / 4 + 0.5) % 1 + 1) % 1 - 0.5;
+          const w = Math.abs(d) < 0.25 ? Math.pow(Math.cos(Math.PI * d / 0.5), 2) : 0;
+          if (!w) return;
+          cs.forEach((f, idx) => { padTone += w * Math.sin(2 * Math.PI * Q(f, 10) * t + idx) * (0.11 / (idx + 1)); });
+        });
         const stream = coolLp(rand() * 0.24) * (0.55 + 0.45 * Math.sin(2 * Math.PI * t / 2.5));
-        const bellPhase = (t * 0.65) % 1;
-        const bellFreq = [587.33, 659.25, 739.99, 880.0][Math.floor((t * 0.65) % 4)];
-        const bell = Math.sin(2 * Math.PI * bellFreq * t) * Math.exp(-bellPhase * 5.2) * 0.12;
+        const tb = t % 2.5;
+        const bellFreq = Q([587.33, 659.25, 739.99, 880.0][Math.floor(t / 2.5) % 4], 10);
+        const bell = Math.sin(2 * Math.PI * bellFreq * tb) * Math.exp(-tb * 2.1) * (1 - Math.exp(-tb * 90)) * 0.12;
         return (padTone + stream + bell) * env;
       }, sr);
+      coolUrlStr = coolUrl;
       coolHtmlAudio = new Audio(coolUrl);
       coolHtmlAudio.loop = true;
       coolHtmlAudio.volume = 0.45;
@@ -3873,11 +4086,14 @@ button {
 
       const makePool = (key, url, count = 4, vol = 0.72) => {
         sfxPool[key] = {
-          idx: 0,
+          idx: 0, url, vol,
           items: Array.from({ length: count }, () => {
             const a = new Audio(url);
             a.volume = vol;
             a.preload = 'auto';
+            a.preservesPitch = false;
+            a.mozPreservesPitch = false;
+            a.webkitPreservesPitch = false;
             return a;
           })
         };
@@ -3930,7 +4146,7 @@ button {
       makePool('fire', renderWavUrl(5.2, (t, p, _i, rand) => {
         const env = smoothEnvelope(p, 0.08, 0.28);
         const rumble = fireLp(rand() * 0.48) * (0.72 + 0.28 * Math.sin(2 * Math.PI * 4.2 * t));
-        const softPop = rand() > 0.986 ? fireEmberLp(rand() * 0.28) : 0;
+        const softPop = fireEmberLp(rand() > 0.992 ? rand() * 1.4 : 0);
         const lowHeat = Math.sin(2 * Math.PI * 72 * t) * 0.16;
         return (rumble + softPop + lowHeat) * env;
       }, sr), 2, 0.66);
@@ -3973,12 +4189,18 @@ button {
     buildEmbeddedSoundBank();
     const entry = sfxPool[key];
     if (!entry || !entry.items.length) return;
-    const item = entry.items[entry.idx % entry.items.length];
-    entry.idx++;
+    if (audioCtx && audioCtx.state === 'running' && bus && playBuf(entry.url, entry.vol, playbackRate, false)) return;
+    const n = entry.items.length;
+    let item = null;
+    for (let k = 0; k < n; k++) {
+      const c = entry.items[(entry.idx + k) % n];
+      if (c.paused || c.ended) { item = c; entry.idx = (entry.idx + k + 1) % n; break; }
+    }
+    if (!item) { item = entry.items[entry.idx % n]; entry.idx++; }
     try {
-      item.pause();
+      if (!item.paused) item.pause();
       item.currentTime = 0;
-      item.playbackRate = Math.max(0.75, Math.min(1.25, playbackRate));
+      item.playbackRate = Math.max(0.9, Math.min(1.1, playbackRate));
       item.play().catch(() => {});
     } catch (e) {}
   }
@@ -4001,9 +4223,9 @@ button {
       if (!audioCtx) {
         audioCtx = new AC();
         masterComp = audioCtx.createDynamicsCompressor();
-        masterComp.threshold.value = -18;
+        masterComp.threshold.value = -14;
         masterComp.knee.value = 24;
-        masterComp.ratio.value = 4;
+        masterComp.ratio.value = 3;
         masterComp.attack.value = 0.015;
         masterComp.release.value = 0.28;
 
@@ -4049,7 +4271,7 @@ button {
       if (!soundOn || !live()) return;
       activeCrackleEnds = activeCrackleEnds.filter(t => t > performance.now());
       if (!activeCrackleEnds.length) return;
-      noise(0.055 + Math.random() * 0.06, 0.022 + Math.random() * 0.018, 1650 + Math.random() * 900);
+      noise(0.055 + Math.random() * 0.06, 0.022 + Math.random() * 0.018, 1100 + Math.random() * 700);
       setTimeout(k, 110 + Math.random() * 170);
     })();
   }
@@ -4063,16 +4285,14 @@ button {
     }
 
     if (!audioCtx || audioCtx.state !== 'running') {
+      cancelFade(ambientHtmlAudio);
       if (ambientHtmlAudio && ambientHtmlAudio.paused) {
         ambientHtmlAudio.play().catch(() => {});
       }
       return;
     }
 
-    if (ambientHtmlAudio && !ambientHtmlAudio.paused) {
-      ambientHtmlAudio.pause();
-      ambientHtmlAudio.currentTime = 0;
-    }
+    fadeStop(ambientHtmlAudio, 300);
 
     if (ambNodes) return;
     try {
@@ -4108,16 +4328,24 @@ button {
         return osc;
       });
 
-      const bufLen = audioCtx.sampleRate * 3;
-      const nBuf = audioCtx.createBuffer(1, bufLen, audioCtx.sampleRate);
-      const ch = nBuf.getChannelData(0);
+      const XF = Math.floor(audioCtx.sampleRate * 0.3);
+      const bufLen = Math.floor(audioCtx.sampleRate * 3);
+      const raw = new Float32Array(bufLen + XF);
       let b0 = 0, b1 = 0, b2 = 0;
-      for (let i = 0; i < bufLen; i++) {
+      for (let i = 0; i < raw.length; i++) {
         const w = Math.random() * 2 - 1;
         b0 = 0.997 * b0 + w * 0.029;
         b1 = 0.985 * b1 + w * 0.032;
         b2 = 0.950 * b2 + w * 0.048;
-        ch[i] = (b0 + b1 + b2 + w * 0.05) * 0.45;
+        raw[i] = (b0 + b1 + b2 + w * 0.05) * 0.45;
+      }
+      const nBuf = audioCtx.createBuffer(1, bufLen, audioCtx.sampleRate);
+      const ch = nBuf.getChannelData(0);
+      for (let i = 0; i < bufLen; i++) {
+        if (i < XF) {
+          const x = i / XF;
+          ch[i] = raw[i] * Math.sin(x * Math.PI / 2) + raw[bufLen + i] * Math.cos(x * Math.PI / 2);
+        } else ch[i] = raw[i];
       }
 
       const windSrc = audioCtx.createBufferSource();
@@ -4178,12 +4406,7 @@ button {
       clearInterval(ambInterval);
       ambInterval = null;
     }
-    if (ambientHtmlAudio) {
-      try {
-        ambientHtmlAudio.pause();
-        ambientHtmlAudio.currentTime = 0;
-      } catch (e) {}
-    }
+    fadeStop(ambientHtmlAudio, 250);
     if (silentKeepAlive && !coolMusicOn) {
       try {
         silentKeepAlive.pause();
@@ -4261,7 +4484,7 @@ button {
         const p = i / n;
         const env = smoothEnvelope(p, 0.12, 0.35);
         const rawSample = Math.random() * 2 - 1;
-        prev = 0.35 * prev + 0.65 * rawSample;
+        prev = 0.6 * prev + 0.4 * rawSample;
         d[i] = prev * env;
       }
       const src = audioCtx.createBufferSource();
@@ -4269,6 +4492,7 @@ button {
       const g = audioCtx.createGain();
       src.buffer = buf;
       f.type = 'lowpass';
+      f.Q.setValueAtTime(0.5, now);
       f.frequency.setValueAtTime(Math.min(2800, Math.max(220, filter)), now);
       g.gain.setValueAtTime(Math.min(0.08, vol), now);
       src.connect(f);
@@ -4297,8 +4521,8 @@ button {
     syncSoundButtons();
     if (soundOn) {
       buildEmbeddedSoundBank();
-      playPooledSfx('chime', 1.0);
       await unlockAudio();
+      playPooledSfx('chime', 1.0);
       if (!coolMusicOn) {
         startMysticAmbience();
       }
@@ -4309,6 +4533,20 @@ button {
       stopCoolMusic();
     }
   }
+
+  document.addEventListener('pointerdown', () => { if (!audioCtx || audioCtx.state !== 'running') unlockAudio(); }, { passive: true });
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      [ambientHtmlAudio, coolHtmlAudio, silentKeepAlive].forEach(a => { try { a && a.pause(); } catch (e) {} });
+      if (audioCtx && audioCtx.state === 'running') audioCtx.suspend().catch(() => {});
+    } else if (soundOn) {
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+      if (silentKeepAlive) silentKeepAlive.play().catch(() => {});
+      if (coolMusicOn && coolHtmlAudio) coolHtmlAudio.play().catch(() => {});
+      else startMysticAmbience();
+    }
+  });
 
   $('#soundBtn').addEventListener('click', () => toggleSoundState());
 
@@ -5595,44 +5833,27 @@ button {
 
   function startCoolMusic() {
     coolUserOff = false;
+    const already = coolMusicOn;
     coolMusicOn = true;
     syncCoolPlayerUi();
+    if (already && (coolNode || (coolHtmlAudio && !coolHtmlAudio.paused))) return;
     stopMysticAmbience();
     buildEmbeddedSoundBank();
-
-    if (silentKeepAlive) {
-      silentKeepAlive.play().catch(() => {});
+    if (silentKeepAlive) silentKeepAlive.play().catch(() => {});
+    if (audioCtx && audioCtx.state === 'running' && bus && coolUrlStr && !coolNode) {
+      const n = playBuf(coolUrlStr, 0.0001, 1, true);
+      if (n) {
+        coolNode = n;
+        const t0 = audioCtx.currentTime;
+        n.g.gain.setValueAtTime(0.0001, t0);
+        n.g.gain.linearRampToValueAtTime(Math.max(0.0001, getCoolVolFactor() * 0.6), t0 + 0.5);
+      }
     }
-
-    if (coolHtmlAudio) {
+    if (!coolNode && coolHtmlAudio) {
       try {
-        coolHtmlAudio.volume = Math.max(0.05, getCoolVolFactor() * 0.65);
+        cancelFade(coolHtmlAudio);
+        coolHtmlAudio.volume = getCoolVolFactor() * 0.65;
         coolHtmlAudio.play().catch(() => {});
-      } catch (e) {}
-    }
-
-    if (audioCtx && audioCtx.state === 'running') {
-      try {
-        const now = audioCtx.currentTime;
-        const g = audioCtx.createGain();
-        const f = audioCtx.createBiquadFilter();
-        f.type = 'lowpass';
-        f.frequency.setValueAtTime(1250, now);
-        g.gain.setValueAtTime(0.0001, now);
-        g.gain.exponentialRampToValueAtTime(Math.max(0.015, getCoolVolFactor() * 0.14), now + 0.8);
-
-        const o1 = audioCtx.createOscillator();
-        const o2 = audioCtx.createOscillator();
-        o1.type = 'sine';
-        o2.type = 'triangle';
-        o1.frequency.setValueAtTime(220, now);
-        o2.frequency.setValueAtTime(329.63, now);
-        o1.connect(f);
-        o2.connect(f);
-        f.connect(g);
-        g.connect(bus);
-        o1.start(now);
-        o2.start(now);
       } catch (e) {}
     }
   }
@@ -5641,12 +5862,17 @@ button {
     if (byUser) coolUserOff = true;
     coolMusicOn = false;
     syncCoolPlayerUi();
-    if (coolHtmlAudio) {
+    if (coolNode && audioCtx) {
+      const n = coolNode; coolNode = null;
       try {
-        coolHtmlAudio.pause();
-        coolHtmlAudio.currentTime = 0;
+        const t = audioCtx.currentTime;
+        n.g.gain.cancelScheduledValues(t);
+        n.g.gain.setValueAtTime(Math.max(0.0001, n.g.gain.value), t);
+        n.g.gain.linearRampToValueAtTime(0.0001, t + 0.3);
+        setTimeout(() => { try { n.src.stop(); n.src.disconnect(); n.g.disconnect(); } catch (e) {} }, 350);
       } catch (e) {}
     }
+    fadeStop(coolHtmlAudio, 300);
   }
 
   $('#coolMusicBtn').onclick = async () => {
@@ -5664,7 +5890,8 @@ button {
   $('#coolVol').addEventListener('input', () => {
     const factor = getCoolVolFactor();
     if (coolHtmlAudio) {
-      coolHtmlAudio.volume = Math.max(0.02, factor * 0.65);
+      coolHtmlAudio.volume = factor * 0.65;
+      if (coolNode) coolNode.g.gain.value = Math.max(0.0001, factor * 0.6);
     }
     if (!coolMusicOn && factor > 0 && !coolUserOff) {
       soundOn = true;
@@ -5840,21 +6067,90 @@ button {
   renderHerbPile(purifyHerb, purifyHerbColor);
   setPurifyStep(0);
   showPurifyStage('pStageIncense');
+
+  /* ===== IV · Cắt dây năng lượng ===== */
+  (function () {
+    const P = ['cutP1', 'cutP2', 'cutP3'];
+    let ct = [], busy = false;
+    const lat = (fn, ms) => ct.push(later(fn, ms));
+    const show = id => { P.forEach(p => $('#' + p).classList.toggle('on', p === id)); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    const status = t => { $('#cutStatus').textContent = t; };
+    function reset() {
+      ct.forEach(clearTimeout); ct = []; busy = false;
+      $('#cutScene').classList.remove('burn', 'cut');
+      ['cutFlameW', 'cutFlameB'].forEach(i => $('#' + i).classList.remove('on'));
+      $('#cutSmoke').innerHTML = '';
+      $('#cutIgnite').classList.remove('hidden'); $('#cutIgnite').disabled = false;
+      $('#cutSkip').classList.add('hidden'); $('#cutBack').classList.remove('hidden');
+      activeCrackleEnds = [];
+      if (sfxPool.fire) sfxPool.fire.items.forEach(x => { try { x.pause(); x.currentTime = 0; } catch (e) {} });
+      status('Thắp nến và đọc lời nguyện.');
+    }
+    function smoke() {
+      const g = $('#cutSmoke'); g.innerHTML = '';
+      for (let i = 0; i < 22; i++) {
+        const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        c.setAttribute('class', 'cut-puff'); c.setAttribute('r', (6 + Math.random() * 6).toFixed(1));
+        c.setAttribute('cx', (110 + Math.random() * 180).toFixed(0)); c.setAttribute('cy', (196 + Math.random() * 8).toFixed(0));
+        c.style.setProperty('--dx', ((Math.random() - 0.5) * 70).toFixed(0) + 'px');
+        c.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        c.style.animationDuration = (3.4 + Math.random() * 2).toFixed(2) + 's';
+        g.appendChild(c);
+      }
+    }
+    function finish() {
+      ct.forEach(clearTimeout); ct = []; busy = false;
+      ['cutFlameW', 'cutFlameB'].forEach(i => $('#' + i).classList.remove('on'));
+      $('#cutSmoke').innerHTML = '';
+      playPooledSfx('quench', 1.0); playPooledSfx('chime', 0.98); tone(293.66, 1.0, 'sine', 0.045);
+      show('cutP3');
+    }
+    $$('#cutMoonChips button').forEach(b => b.onclick = () => {
+      $$('#cutMoonChips button').forEach(x => x.classList.toggle('sel', x === b));
+      $('#cutMoon').setAttribute('fill', b.dataset.c);
+      $('#cutToRitual').disabled = false; playPooledSfx('click', 1.05); tone(293.66, 0.3, 'sine', 0.04);
+    });
+    $('#cutToRitual').onclick = async () => { await unlockAudio(); playPooledSfx('click', 1); show('cutP2'); };
+    $('#cutBack').onclick = () => { playPooledSfx('click', 1); show('cutP1'); };
+    $$('#cutCordChips button').forEach(b => b.onclick = () => {
+      $$('#cutCordChips button').forEach(x => x.classList.toggle('sel', x === b));
+      $('#cutCord').setAttribute('stroke', b.dataset.c); playPooledSfx('click', 1.05);
+    });
+    $('#cutIgnite').onclick = async () => {
+      if (busy) return; busy = true;
+      await unlockAudio();
+      $('#cutIgnite').disabled = true; $('#cutBack').classList.add('hidden'); $('#cutSkip').classList.remove('hidden');
+      playPooledSfx('lighter', 1); status('Nến trắng đã thắp. Hãy đọc lời nguyện…');
+      $('#cutFlameW').classList.add('on');
+      lat(() => { $('#cutFlameB').classList.add('on'); playPooledSfx('lighter', 0.95); status('Nến đen đã được thắp.'); }, 1600);
+      lat(() => {
+        $('#cutScene').classList.add('burn'); smoke(); playPooledSfx('fire', 1); crackle(9000);
+        status('Lửa lan từ nến trắng sang nến đen, thiêu sợi dây…');
+      }, 3200);
+      lat(() => { $('#cutScene').classList.add('cut'); playPooledSfx('stamp', 1); tone(130, 0.5, 'sine', 0.05); status('Dây đã đứt. Đợi nến cháy hết…'); }, 8600);
+      lat(finish, 16500);
+    };
+    $('#cutSkip').onclick = finish;
+    $$('.tab').forEach(t => t.addEventListener('click', () => { if (t.dataset.view !== 'cut' && busy) { reset(); show('cutP1'); } }));
+    $('#cutAgain').onclick = () => { reset(); playPooledSfx('click', 1); show('cutP1'); };
+    $('#cutToSmoke').onclick = async () => { await $('.tab[data-view="purify"]').onclick(); setPurifyStep(0); showPurifyStage('pStageIncense'); reset(); show('cutP1'); };
+    $('#cutToBath').onclick = async () => { await $('.tab[data-view="purify"]').onclick(); await $('#toBathStepBtn').onclick(); reset(); show('cutP1'); };
+  })();
 })();
 </script>
 <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js', { scope: './' }).then(function (reg) {
-      reg.addEventListener('updatefound', function () {
-        var w = reg.installing;
-        if (w) w.addEventListener('statechange', function () {
-          if (w.state === 'installed' && navigator.serviceWorker.controller) w.postMessage('SKIP_WAITING');
-        });
-      });
-    }).catch(function () {});
-  });
-}
+(function(){
+  var root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
+  function apply(n){
+    if(n)root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
+    if(meta)meta.setAttribute('content',n?'#0b1020':'#f7efe0');
+    document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=n?'☀ BAN NGÀY':'☾ ĐÊM TRĂNG';b.setAttribute('aria-pressed',String(n))});
+  }
+  var night=root.getAttribute('data-theme')==='night';apply(night);
+  document.querySelectorAll('.themeToggle').forEach(function(b){b.addEventListener('click',function(){
+    night=!night;apply(night);try{localStorage.setItem('ttl-theme',night?'night':'day')}catch(e){}
+  })});
+})();
 </script>
 </body>
 </html>
