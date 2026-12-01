@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="vi" data-theme="night">
+<html lang="vi">
 <head>
-<script>try{if(localStorage.getItem("ttl-theme")==="day")document.documentElement.removeAttribute("data-theme")}catch(e){}</script>
+<script>try{localStorage.removeItem("ttl-theme")}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#f7efe0">
 <title>Trạm Thanh Lọc</title>
 
 <style>
@@ -119,9 +119,15 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
 }
 
 .sound {
+  width: 40px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   border: 1px solid var(--border-strong);
   border-radius: 30px;
-  padding: 9px 14px;
+  padding: 0;
   background: var(--surface-strong);
   color: var(--ink);
   font-size: 10px;
@@ -159,6 +165,8 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
   backdrop-filter: blur(6px);
   transition: opacity 0.4s cubic-bezier(0.22, 0.85, 0.36, 1), transform 0.4s cubic-bezier(0.22, 0.85, 0.36, 1), visibility 0.4s;
 }
+
+.title-screen:not(.hidden-screen) ~ .app { visibility: hidden; pointer-events: none; }
 
 .title-screen.hidden-screen {
   opacity: 0;
@@ -289,12 +297,19 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
   border: 1px solid rgba(132, 90, 44, 0.38);
   background: rgba(255, 253, 247, 0.9);
   color: #3a230e;
-  padding: 13px 16px;
-  border-radius: 6px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(90, 57, 18, 0.12);
 }
 
 .realm-sound-btn.on {
@@ -1028,7 +1043,12 @@ button:focus-visible, textarea:focus-visible, input:focus-visible {
   border-radius: 4px;
   z-index: 3;
 }
-
+.scene-paper.lay {
+  top: 64%;
+  height: 34%;
+  transform: translateX(-50%) perspective(620px) rotateX(58deg) rotate(-1deg);
+  transition: top 0.8s ease, height 0.8s ease, transform 0.8s ease, opacity 1s;
+}
 .igniter-prop {
   position: absolute;
   right: 12%;
@@ -2178,10 +2198,10 @@ button {
 .herb-pile {
   position: absolute;
   left: 50%;
-  bottom: 44px;
+  bottom: calc(13% + 35px);
   transform: translateX(-50%);
   width: 158px;
-  height: 44px;
+  height: 42px;
   z-index: 4;
   display: flex;
   align-items: center;
@@ -2207,7 +2227,7 @@ button {
 .herb-flame {
   position: absolute;
   left: 50%;
-  bottom: 58px;
+  bottom: calc(13% + 50px);
   transform: translateX(-50%) scale(0.4);
   width: 76px;
   height: 98px;
@@ -3162,7 +3182,8 @@ button {
 @media (max-width: 440px) {
   .top { gap: 4px; }
   .top .sigil { font-size: 16px; letter-spacing: 0.14em; white-space: nowrap; }
-  .top .reopen-realm-btn, .top .sound { white-space: nowrap; padding: 8px 9px; letter-spacing: 0.04em; font-size: 9.5px; }
+  .top .reopen-realm-btn { white-space: nowrap; padding: 8px 9px; letter-spacing: 0.04em; font-size: 9.5px; }
+  .top .sound { width: 36px; height: 36px; padding: 0; font-size: 17px; letter-spacing: 0; }
 }
 html[data-theme="night"] #amb{background:radial-gradient(circle at 50% 14%, rgba(255, 252, 244, 0.98), rgba(248, 236, 211, 0.9) 48%, rgba(35,43,72,0.96) 100%);}
 html[data-theme="night"] .sound.on{border-color:#d8a964;}
@@ -3247,10 +3268,8 @@ html[data-theme="night"] .purify-complete-title{color:#e4b895;}
 .cut-scene.burn .cut-candle{animation:cutMelt 14s linear forwards}
 .cut-scene.burn .cut-drop{animation:cutDrop 14s linear forwards}
 @keyframes cutMelt{to{transform:scaleY(.25)}}@keyframes cutDrop{to{transform:translateY(70px)}}
-#cutBurn{stroke-dasharray:100;stroke-dashoffset:100}
-.cut-scene.burn #cutBurn{animation:cutBurn 5s linear forwards}
-@keyframes cutBurn{to{stroke-dashoffset:0}}
-#cutCord,#cutBurn{transition:opacity 1.2s}.cut-scene.cut #cutCord,.cut-scene.cut #cutBurn{opacity:0}
+#cutBurn,#cutBurn2{stroke-dasharray:0 100}
+#cutCord,#cutBurn,#cutBurn2{transition:opacity 1.2s}.cut-scene.cut #cutCord,.cut-scene.cut #cutBurn,.cut-scene.cut #cutBurn2,.cut-scene.cut #cutFrontL,.cut-scene.cut #cutFrontR{opacity:0}
 .cut-puff{fill:rgba(225,228,240,.38);transform-box:fill-box;transform-origin:center;animation:cutRise 4.2s ease-out infinite}
 @keyframes cutRise{from{transform:translate(0,0) scale(.4);opacity:.55}to{transform:translate(var(--dx),-130px) scale(2.6);opacity:0}}
 /* ===== THEME "ĐÊM TRĂNG" — ánh trăng, nến vàng, sương đêm ===== */
@@ -3283,11 +3302,20 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 .oil-tint{position:absolute;inset:0;background:var(--tint,#bfe0c4);opacity:0;mix-blend-mode:multiply;transition:opacity 3s ease,background 3s ease;pointer-events:none}
 .oil-ring{position:absolute;width:10px;height:4px;margin:-2px 0 0 -5px;border-radius:50%;border:1px solid rgba(255,255,255,.95);box-shadow:0 0 4px rgba(255,255,255,.6);opacity:0}
 .oil-sheen{position:absolute;width:46px;height:17px;margin:-8px 0 0 -23px;border-radius:50%;opacity:0;background:radial-gradient(ellipse at 38% 38%,rgba(255,255,255,.8) 0,transparent 34%),radial-gradient(ellipse at 68% 62%,rgba(255,170,225,.4),transparent 52%),radial-gradient(ellipse,var(--oc) 0,transparent 72%)}
-@media (max-width:360px){.top{gap:3px}.top .sigil{display:none}.top .theme-btn,.top .sound,.top .reopen-realm-btn{padding:7px 8px;font-size:9px;letter-spacing:.02em}}
+@media (max-width:440px){.top{gap:3px}.top .sigil{font-size:13px;letter-spacing:.06em}.top .theme-btn,.top .sound,.top .reopen-realm-btn{padding:7px 8px;font-size:9px;letter-spacing:.02em}}
+@media (max-width:440px){.top .sigil{font-size:11px;letter-spacing:.02em}}
+@media (max-width:340px){.top .sigil{display:none}}
+
+/* bản quyền */
+.cr-frame{max-width:640px;margin:0 auto 24px;padding:18px 20px;border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-strong);box-shadow:var(--shadow-soft)}
+.cr-lang{display:none}.cr-lang.on{display:block;animation:appear .4s ease both}
+.cr-lang h3{margin:16px 0 4px;font:700 16px var(--serif);color:var(--gold);letter-spacing:.03em}.cr-lang h3:first-child{margin-top:0}
+.cr-lang p{margin:0;font-size:14px;line-height:1.65;color:var(--ink)}
+@media (max-width:440px){.cr-l{display:none}}
 .theme-btn{border:1px solid var(--border-strong);border-radius:30px;padding:9px 14px;background:var(--surface-strong);color:var(--ink);font-size:10px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
-.theme-btn:hover{border-color:var(--gold)}
+.theme-btn:hover{border-color:var(--gold)}\n.top .theme-btn{width:40px;height:38px;padding:0;display:inline-flex;align-items:center;justify-content:center;font-size:19px;letter-spacing:0}
 .realm-actions .theme-btn{border-radius:6px;padding:13px 18px;font-size:11px}
-@media (max-width:440px){.top .theme-btn{padding:8px 9px;font-size:9.5px;letter-spacing:.04em}}
+@media (max-width:440px){.top .theme-btn{width:36px;height:36px;padding:0;font-size:18px;letter-spacing:0}}
 </style>
 
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -3339,8 +3367,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 
       <div class="realm-actions">
         <button class="enter-realm-btn" id="enterRealmBtn" type="button">✦ VÀO TRẠM</button>
-        <button class="theme-btn themeToggle" type="button" aria-pressed="false">☾ ĐÊM TRĂNG</button>
-        <button class="realm-sound-btn" id="realmSoundBtn" type="button" aria-pressed="false">♫ BẬT ÂM THANH</button>
+        
+        <button class="realm-sound-btn" id="realmSoundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♫</button>
       </div>
     </div>
   </div>
@@ -3350,8 +3378,9 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   <div class="top">
     <button class="reopen-realm-btn" id="reopenRealmBtn" type="button" title="Quay về màn hình giới thiệu">◈ RA VỀ</button>
     <button class="sigil sigil-btn" id="logoHomeBtn" type="button" title="Về trang chủ">ᚦ · ᛉ · ᚱ</button>
-    <button class="theme-btn themeToggle" type="button" aria-pressed="false">☾ ĐÊM TRĂNG</button>
-    <button class="sound" id="soundBtn" type="button" aria-pressed="false">♫ ÂM THANH: TẮT</button>
+    <button class="theme-btn themeToggle" type="button" aria-label="Giao diện sáng" title="Giao diện sáng" aria-pressed="false">☀</button>
+    <button class="sound" id="soundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♫</button>
+    <button class="theme-btn" id="copyrightBtn" type="button" aria-label="Bản quyền">© <span class="cr-l">BẢN QUYỀN</span></button>
   </div>
 
   <header class="mast">
@@ -3840,6 +3869,9 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
         <rect class="cut-candle" x="250" y="110" width="20" height="96" rx="2" fill="#1b1b20" stroke="#4a4a55"/>
         <path id="cutCord" d="M150 152 Q200 178 250 152" fill="none" stroke="#9a1c24" stroke-width="3.5" stroke-linecap="round"/>
         <path id="cutBurn" d="M150 152 Q200 178 250 152" fill="none" stroke="#17100c" stroke-width="4" stroke-linecap="round" pathLength="100"/>
+        <path id="cutBurn2" d="M150 152 Q200 178 250 152" fill="none" stroke="#17100c" stroke-width="4" stroke-linecap="round" pathLength="100"/>
+        <g class="cut-flame" id="cutFrontL" transform="translate(150,152)"><ellipse cy="-6" rx="5.5" ry="9" fill="#ff8f2e"/><ellipse cy="-4" rx="2.6" ry="5.5" fill="#fff0b0"/></g>
+        <g class="cut-flame" id="cutFrontR" transform="translate(250,152)"><ellipse cy="-6" rx="5.5" ry="9" fill="#ff8f2e"/><ellipse cy="-4" rx="2.6" ry="5.5" fill="#fff0b0"/></g>
         <g class="cut-drop"><g class="cut-flame" id="cutFlameW" transform="translate(140,108)"><ellipse cy="-11" rx="7" ry="13" fill="#ffc94d"/><ellipse cy="-8" rx="3.4" ry="7.5" fill="#fff6d2"/></g></g>
         <g class="cut-drop"><g class="cut-flame" id="cutFlameB" transform="translate(260,108)"><ellipse cy="-11" rx="7" ry="13" fill="#ff9a3c"/><ellipse cy="-8" rx="3.4" ry="7.5" fill="#ffe9a8"/></g></g>
         <g id="cutSmoke"></g>
@@ -3854,6 +3886,29 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       <p>Cảm ơn Vũ Trụ đã lắng nghe. Mọi tiêu cực đã được rũ bỏ.</p>
       <p style="font-style:normal;font-size:14px">Tiếp theo, thanh tẩy bản thân:</p>
       <div class="actions"><button type="button" class="primary" id="cutToSmoke">THANH TẨY BẰNG KHÓI</button><button type="button" class="primary" id="cutToBath">TẮM MUỐI</button><button type="button" class="secondary" id="cutAgain">LÀM LẠI NGHI THỨC</button></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-copyright">
+    <h2 class="stage-title">Bản quyền &amp; Quy định · Copyright</h2>
+    <div class="cut-chips" id="crTabs"><button type="button" class="sel" data-l="crVi">Tiếng Việt</button><button type="button" data-l="crEn">English</button></div>
+    <div class="cr-frame">
+      <div class="cr-lang on" id="crVi">
+        <h3>Quyền tác giả — CÁ HỀ DIEU AN · © 2026</h3>
+        <p>Mọi nội dung, hình ảnh, âm thanh và mã nguồn của Trạm Thanh Lọc thuộc về Cá Hề Diệu An. Nghiêm cấm sao chép, chỉnh sửa, phân phối hay khai thác thương mại khi chưa được cho phép bằng văn bản.</p>
+        <h3>Quyền riêng tư</h3>
+        <p>Những gì bạn viết chỉ nằm trên thiết bị của bạn. Trạm không thu thập hay chia sẻ dữ liệu, và mọi nội dung biến mất khi bạn đóng trang.</p>
+        <h3>Lưu ý an toàn</h3>
+        <p>Nghi thức dùng lửa: đặt trên bề mặt chịu nhiệt, tránh vật dễ cháy, luôn có người trông và sẵn nước. Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.</p>
+      </div>
+      <div class="cr-lang" id="crEn">
+        <h3>Copyright — CÁ HỀ DIEU AN · © 2026</h3>
+        <p>All content, images, sounds and source code of Trạm Thanh Lọc belong to Cá Hề Diệu An. Copying, modifying, distributing or commercial use without written permission is strictly prohibited.</p>
+        <h3>Privacy</h3>
+        <p>What you write stays on your device. The site collects and shares no data, and everything disappears when you close the page.</p>
+        <h3>Safety Notice</h3>
+        <p>Rituals use fire: use a heat-proof surface, keep away from flammables, never leave flames unattended, keep water at hand. For relaxation and spirituality only; not medical or psychological advice.</p>
+      </div>
     </div>
   </section>
 
@@ -4047,28 +4102,41 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 
       const sr = 22050;
       const ambLp = createOnePoleLowpass(640, sr);
-      const ambWindLp = createOnePoleLowpass(320, sr);
-      let b0 = 0, b1 = 0, b2 = 0;
-      const ambUrl = renderWavUrl(12.0, (t, p, i, rand) => {
-        if (i === 0) { b0 = 0; b1 = 0; b2 = 0; }
-        const env = smoothEnvelope(p, 0.03, 0.03);
-        const swell = 0.78 + 0.22 * Math.sin(2 * Math.PI * t / 6.0);
-        const d2 = Math.sin(2 * Math.PI * Q(73.42, 12) * t) * 0.22;
-        const a2 = Math.sin(2 * Math.PI * Q(110.0, 12) * t + 0.4) * 0.15;
-        const d3 = Math.sin(2 * Math.PI * Q(146.83, 12) * t + 1.1) * 0.11;
-        const f3 = Math.sin(2 * Math.PI * Q(174.61, 12) * t) * 0.07 * (0.5 + 0.5 * Math.sin(2 * Math.PI * t / 4.0));
-        const e3 = Math.sin(2 * Math.PI * Q(164.81, 12) * t) * 0.06 * (0.5 - 0.5 * Math.sin(2 * Math.PI * t / 4.0));
-        const w = rand();
-        b0 = 0.997 * b0 + w * 0.029;
-        b1 = 0.985 * b1 + w * 0.032;
-        b2 = 0.950 * b2 + w * 0.048;
-        const breeze = ambWindLp((b0 + b1 + b2 + w * 0.05) * 0.35) * (0.65 + 0.35 * Math.sin(2 * Math.PI * t / 3.0));
-        const bell = Math.sin(2 * Math.PI * 440.0 * t) * Math.exp(-((t % 6.0) * 1.35)) * 0.05;
-        return ambLp(d2 + a2 + d3 + f3 + e3 + bell + breeze) * swell * env;
+      const AMB_D = 29.44;
+      const ambChords = [[146.83, 174.61, 220, 261.63, 329.63], [116.54, 146.83, 174.61, 220, 293.66], [196, 233.08, 293.66, 349.23], [110, 164.81, 196, 261.63, 329.63]];
+      const ambRoots = [73.42, 58.27, 98, 55];
+      const ambScale = [293.66, 349.23, 392, 440, 523.25, 587.33, 698.46, 784];
+      const ambNotes = [];
+      {
+        let s = 7, si = 3;
+        const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+        for (let tb = 2.0; tb < AMB_D - 1; tb += 0.92 * (1 + Math.floor(rnd() * 3))) {
+          if (rnd() > 0.35) { si = Math.max(0, Math.min(7, si + Math.floor(rnd() * 5) - 2)); ambNotes.push([tb, ambScale[si]]); }
+        }
+      }
+      const ambSoft = createOnePoleLowpass(2600, sr);
+      const ambUrl = renderWavUrl(AMB_D, (t, p) => {
+        let pad = 0;
+        for (let k = 0; k < 4; k++) {
+          const d = ((p - (k + 0.5) / 4 + 0.5) % 1 + 1) % 1 - 0.5;
+          if (Math.abs(d) >= 0.25) continue;
+          const w = Math.pow(Math.cos(Math.PI * d / 0.5), 2);
+          let v = Math.sin(2 * Math.PI * Q(ambRoots[k], AMB_D) * t) * 0.07;
+          ambChords[k].forEach((f, idx) => { v += Math.sin(2 * Math.PI * Q(f, AMB_D) * t + idx) * (0.045 / (1 + idx * 0.3)); });
+          pad += w * v;
+        }
+        let pl = 0;
+        for (let n = 0; n < ambNotes.length; n++) {
+          let dt = t - ambNotes[n][0];
+          if (dt < 0) dt += AMB_D;
+          if (dt > 2.4) continue;
+          pl += Math.sin(2 * Math.PI * ambNotes[n][1] * dt) * Math.exp(-dt * 2.1) * (1 - Math.exp(-dt * 300)) * 0.07;
+        }
+        return ambSoft(pad + pl);
       }, sr);
       ambientHtmlAudio = new Audio(ambUrl);
       ambientHtmlAudio.loop = true;
-      ambientHtmlAudio.volume = 0.38;
+      ambientHtmlAudio.volume = 0.6;
       ambientHtmlAudio.preload = 'auto';
 
       const coolLp = createOnePoleLowpass(1450, sr);
@@ -4299,8 +4367,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   const CHILL_BEAT = 0.92;
 
   function makeReverbIR(ctx, sec) {
-    const len = Math.floor(ctx.sampleRate * sec), ir = ctx.createBuffer(2, len, ctx.sampleRate);
-    for (let c = 0; c < 2; c++) {
+    const len = Math.floor(ctx.sampleRate * sec), ir = ctx.createBuffer(1, len, ctx.sampleRate);
+    for (let c = 0; c < 1; c++) {
       const d = ir.getChannelData(c);
       for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.2);
     }
@@ -4324,7 +4392,6 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     };
     c.notes.forEach(n => {
       mk('sine', n, -6, 0.016, t, t + dur + 2.4);
-      mk('triangle', n, 7, 0.008, t, t + dur + 2.4);
     });
     mk('sine', c.root, 0, 0.055, t, t + dur + 2.4);
     // chuông xoay (singing bowl) nhẹ lúc đổi hợp âm
@@ -4386,7 +4453,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       out.gain.exponentialRampToValueAtTime(1, now + 4);
       const music = ctx.createGain();
       const dry = ctx.createGain(); dry.gain.value = 0.8;
-      const conv = ctx.createConvolver(); conv.buffer = makeReverbIR(ctx, 3.2);
+      const conv = ctx.createConvolver(); conv.buffer = makeReverbIR(ctx, 2.2);
       const wet = ctx.createGain(); wet.gain.value = 0.5;
       const echo = ctx.createDelay(2); echo.delayTime.value = 0.84;
       const send = ctx.createGain(); send.gain.value = 0.45;
@@ -4498,7 +4565,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       bp.Q.setValueAtTime(0.9, now);
 
       const windGain = audioCtx.createGain();
-      windGain.gain.setValueAtTime(0.055, now);
+      windGain.gain.setValueAtTime(0.012, now);
 
       windSrc.connect(bp);
       bp.connect(windGain);
@@ -4645,15 +4712,18 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   }
 
   function syncSoundButtons() {
-    const label = soundOn ? 'BẬT' : 'TẮT';
     $('#soundBtn').classList.toggle('on', soundOn);
-    $('#soundBtn').textContent = '♫ ÂM THANH: ' + label;
+    $('#soundBtn').textContent = '♫';
+    $('#soundBtn').setAttribute('aria-label', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
+    $('#soundBtn').setAttribute('title', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
     $('#soundBtn').setAttribute('aria-pressed', String(soundOn));
 
     const rBtn = $('#realmSoundBtn');
     if (rBtn) {
       rBtn.classList.toggle('on', soundOn);
-      rBtn.textContent = soundOn ? '♫ ÂM THANH: ĐANG BẬT' : '♫ BẬT ÂM THANH';
+      rBtn.textContent = '♫';
+      rBtn.setAttribute('aria-label', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
+      rBtn.setAttribute('title', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
       rBtn.setAttribute('aria-pressed', String(soundOn));
     }
   }
@@ -4714,17 +4784,25 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     }
   });
 
+  $('#copyrightBtn').addEventListener('click', async () => {
+    await unlockAudio();
+    stopCoolMusic();
+    if (soundOn) startMysticAmbience();
+    $$('.tab').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
+    $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-copyright'));
+    window.scrollTo({ top: 0 });
+  });
+  $$('#crTabs button').forEach(b => b.onclick = () => {
+    $$('#crTabs button').forEach(x => x.classList.toggle('sel', x === b));
+    $$('.cr-lang').forEach(x => x.classList.toggle('on', x.id === b.dataset.l));
+  });
+
   $('#reopenRealmBtn').addEventListener('click', openRealmScreen);
 
   $('#logoHomeBtn').addEventListener('click', () => {
-    stopCoolMusic();
     resetReleaseRitual();
-    $$('.tab').forEach((x, idx) => {
-      x.classList.toggle('active', idx === 0);
-      x.setAttribute('aria-selected', String(idx === 0));
-    });
-    $$('.view').forEach((x, idx) => x.classList.toggle('active', idx === 0));
-    openRealmScreen();
+    $('#titleScreen').classList.add('hidden-screen');
+    $('.tab[data-view="release"]').click();
   });
 
   $$('.tab').forEach(b => {
@@ -5032,7 +5110,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     applyPaperStyleAndWatermark(sp, paperType);
     sp.style.display = 'block';
     sp.style.opacity = '1';
-    sp.classList.remove('burn');
+    sp.classList.remove('burn', 'lay');
 
     requestAnimationFrame(() => {
       const preMarks = populateMessyBlackout(sp, { linesPerBand: 8, includeBlots: true });
@@ -5077,7 +5155,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     const sp = $('#scenePaper');
     const prop = $('#igniterProp');
     sp.style.display = 'none';
-    sp.classList.remove('burn');
+    sp.classList.remove('burn', 'lay');
     prop.className = 'igniter-prop';
     prop.innerHTML = '';
     $('#flames').classList.remove('on');
@@ -5095,6 +5173,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     const sp = $('#scenePaper');
     if (sp.classList.contains('burn')) return;
     releaseDousing = false;
+    sp.classList.add('lay');
     $('#fireActions').classList.add('hidden');
 
     const prop = $('#igniterProp');
@@ -5123,13 +5202,13 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       crackle(6200);
       tone(82.41, 1.1, 'sine', 0.03, -15);
       $('#fireStatus').textContent = 'Ngọn lửa đang thiêu hủy…';
-    }, 650);
+    }, 900);
 
     later(() => {
       prop.classList.add('fade-out');
     }, 2600);
 
-    later(showAshStageInRelease, 8650);
+    later(showAshStageInRelease, 8900);
   }
 
   function finishReleaseRitual() {
@@ -5202,7 +5281,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     $$('.place').forEach(x => x.classList.remove('selected'));
     $('#enterScene').disabled = true;
     const sp = $('#scenePaper');
-    sp.classList.remove('burn');
+    sp.classList.remove('burn', 'lay');
     sp.style.display = 'none';
     sp.style.opacity = '1';
     const prop = $('#igniterProp');
@@ -5729,11 +5808,11 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
     for (let i = 0; i < count; i++) {
       const twig = document.createElement('i');
       twig.className = 'herb-twig';
-      const w = 34 + Math.random() * 44;
-      const h = 6 + Math.random() * 5;
-      const angle = ((i / (count - 1)) * 124 - 62 + (Math.random() - 0.5) * 22).toFixed(1) + 'deg';
-      const tx = ((Math.random() - 0.5) * 56).toFixed(1) + 'px';
-      const ty = ((Math.random() - 0.5) * 18).toFixed(1) + 'px';
+      const w = 26 + Math.random() * 16;
+      const h = 5 + Math.random() * 3;
+      const angle = ((i / (count - 1)) * 70 - 35 + (Math.random() - 0.5) * 14).toFixed(1) + 'deg';
+      const tx = ((Math.random() - 0.5) * 52).toFixed(1) + 'px';
+      const ty = ((Math.random() - 0.5) * 8).toFixed(1) + 'px';
       twig.style.width = w.toFixed(1) + 'px';
       twig.style.height = h.toFixed(1) + 'px';
       const sh = lists[i % lists.length];
@@ -6252,7 +6331,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   /* ===== IV · Cắt dây năng lượng ===== */
   (function () {
     const P = ['cutP1', 'cutP2', 'cutP3'];
-    let ct = [], busy = false;
+    let ct = [], busy = false, cutRaf = null;
     const lat = (fn, ms) => ct.push(later(fn, ms));
     const show = id => { P.forEach(p => $('#' + p).classList.toggle('on', p === id)); window.scrollTo({ top: 0, behavior: 'smooth' }); };
     const status = t => { $('#cutStatus').textContent = t; };
@@ -6261,11 +6340,34 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       $('#cutScene').classList.remove('burn', 'cut');
       ['cutFlameW', 'cutFlameB'].forEach(i => $('#' + i).classList.remove('on'));
       $('#cutSmoke').innerHTML = '';
+      stopBurn();
       $('#cutIgnite').classList.remove('hidden'); $('#cutIgnite').disabled = false;
       $('#cutSkip').classList.add('hidden'); $('#cutBack').classList.remove('hidden');
       activeCrackleEnds = [];
       if (sfxPool.fire) sfxPool.fire.items.forEach(x => { try { x.pause(); x.currentTime = 0; } catch (e) {} });
       status('Thắp nến và đọc lời nguyện.');
+    }
+    function stopBurn() {
+      if (cutRaf) cancelAnimationFrame(cutRaf);
+      cutRaf = null;
+      ['cutFrontL', 'cutFrontR'].forEach(i => $('#' + i).classList.remove('on'));
+      ['cutBurn', 'cutBurn2'].forEach(i => { $('#' + i).style.strokeDasharray = '0 100'; $('#' + i).style.strokeDashoffset = '0'; });
+    }
+    function burnCord() {
+      const cord = $('#cutCord'), L = $('#cutBurn'), R = $('#cutBurn2'), fl = $('#cutFrontL'), fr = $('#cutFrontR');
+      const len = cord.getTotalLength(), t0 = performance.now(), D = 5200;
+      fl.classList.add('on'); fr.classList.add('on');
+      const step = now => {
+        const k = Math.min(1, (now - t0) / D), a = 50 * k;
+        L.style.strokeDasharray = `${a} 100`;
+        R.style.strokeDasharray = `${a} 100`; R.style.strokeDashoffset = String(-(100 - a));
+        const pl = cord.getPointAtLength(len * a / 100), pr = cord.getPointAtLength(len * (1 - a / 100));
+        fl.setAttribute('transform', `translate(${pl.x},${pl.y})`);
+        fr.setAttribute('transform', `translate(${pr.x},${pr.y})`);
+        if (k < 1) cutRaf = requestAnimationFrame(step);
+        else { fl.classList.remove('on'); fr.classList.remove('on'); cutRaf = null; }
+      };
+      cutRaf = requestAnimationFrame(step);
     }
     function smoke() {
       const g = $('#cutSmoke'); g.innerHTML = '';
@@ -6280,7 +6382,7 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       }
     }
     function finish() {
-      ct.forEach(clearTimeout); ct = []; busy = false;
+      ct.forEach(clearTimeout); ct = []; busy = false; stopBurn();
       ['cutFlameW', 'cutFlameB'].forEach(i => $('#' + i).classList.remove('on'));
       $('#cutSmoke').innerHTML = '';
       playPooledSfx('quench', 1.0); playPooledSfx('chime', 0.98); tone(293.66, 1.0, 'sine', 0.045);
@@ -6305,8 +6407,8 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
       $('#cutFlameW').classList.add('on');
       lat(() => { $('#cutFlameB').classList.add('on'); playPooledSfx('lighter', 0.95); status('Nến đen đã được thắp.'); }, 1600);
       lat(() => {
-        $('#cutScene').classList.add('burn'); smoke(); playPooledSfx('fire', 1); crackle(9000);
-        status('Lửa lan từ nến trắng sang nến đen, thiêu sợi dây…');
+        $('#cutScene').classList.add('burn'); smoke(); burnCord(); playPooledSfx('fire', 1); crackle(9000);
+        status('Lửa bắt vào sợi dây, cháy lan từ cả nến đen và nến trắng…');
       }, 3200);
       lat(() => { $('#cutScene').classList.add('cut'); playPooledSfx('stamp', 1); tone(130, 0.5, 'sine', 0.05); status('Dây đã đứt. Đợi nến cháy hết…'); }, 8600);
       lat(finish, 16500);
@@ -6325,11 +6427,11 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
   function apply(n){
     if(n)root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
     if(meta)meta.setAttribute('content',n?'#0b1020':'#f7efe0');
-    document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=n?'☀ BAN NGÀY':'☾ ĐÊM TRĂNG';b.setAttribute('aria-pressed',String(n))});
+    document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=n?'☾':'☀';b.setAttribute('aria-label',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('title',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('aria-pressed',String(n))});
   }
   var night=root.getAttribute('data-theme')==='night';apply(night);
   document.querySelectorAll('.themeToggle').forEach(function(b){b.addEventListener('click',function(){
-    night=!night;apply(night);try{localStorage.setItem('ttl-theme',night?'night':'day')}catch(e){}
+    night=!night;apply(night);
   })});
 })();
 </script>
