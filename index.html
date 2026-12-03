@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<script>try{localStorage.removeItem("ttl-theme")}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#FFF6E3">
@@ -3662,6 +3661,72 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Patrick+Hand&amp;family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+
+<style id="space-clean-styles">
+/* DỌN DẸP – nghi thức làm mới không gian, hoàn toàn không phá huỷ dữ liệu */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.space-clean-btn{
+  width:38px;height:38px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  padding:0;border:1px solid var(--border-strong);border-radius:50%;
+  color:var(--ink);background:var(--surface-strong);font-size:18px;line-height:1;
+  box-shadow:0 4px 12px rgba(96,65,32,.08);transition:transform .22s ease,box-shadow .25s,border-color .25s,background .25s;
+}
+.space-clean-btn:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 0 0 3px rgba(194,142,60,.12),0 6px 16px rgba(96,65,32,.13)}
+.space-clean-btn:active{transform:scale(.94) rotate(-12deg)}
+.space-clean-btn:disabled{cursor:wait;opacity:.8}
+.space-clean-btn.is-sweeping{animation:cleanBtnSweep .72s ease-in-out infinite alternate;box-shadow:0 0 0 4px rgba(194,142,60,.16),0 0 20px rgba(194,142,60,.45)}
+@keyframes cleanBtnSweep{to{transform:rotate(-18deg) scale(1.08)}}
+@media(max-width:600px){.top .space-clean-btn{width:36px;height:36px;font-size:17px}}
+@media(max-width:440px){.top .space-clean-btn{width:32px;height:32px;font-size:16px}}
+#spaceCleanOverlay{
+  position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;
+  background:radial-gradient(ellipse at center,rgba(255,252,241,.84),rgba(244,231,204,.72));
+  backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility .35s ease;
+}
+html[data-theme="night"] #spaceCleanOverlay{background:radial-gradient(ellipse at center,rgba(39,48,75,.82),rgba(18,24,43,.78))}
+#spaceCleanOverlay.active{opacity:1;visibility:visible}
+.space-clean-panel{
+  position:relative;z-index:2;width:min(100%,430px);padding:26px 24px 22px;text-align:center;
+  border:1px solid rgba(158,110,38,.32);border-radius:18px;
+  background:rgba(255,253,247,.9);box-shadow:0 18px 55px rgba(76,54,27,.18);
+}
+html[data-theme="night"] .space-clean-panel{background:rgba(31,39,65,.94);border-color:rgba(220,190,139,.34);color:#f3e8d5}
+.space-clean-symbol{font-size:40px;display:block;margin-bottom:12px;filter:drop-shadow(0 5px 10px rgba(158,110,38,.2))}
+.space-clean-status{margin:0;font:600 18px/1.45 var(--serif);letter-spacing:.035em;color:var(--ink)}
+html[data-theme="night"] .space-clean-status{color:#f3e8d5}
+.space-clean-sub{margin:8px 0 0;font:italic 14px/1.55 var(--serif);color:var(--ink-muted)}
+html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
+.space-clean-track{height:3px;margin:20px auto 0;max-width:260px;border-radius:9px;overflow:hidden;background:rgba(158,110,38,.14)}
+.space-clean-track:after{content:"";display:block;width:35%;height:100%;border-radius:9px;background:linear-gradient(90deg,#b9d8c4,#d9b66f,#b9d8c4);transform:translateX(-110%)}
+#spaceCleanOverlay.active .space-clean-track:after{animation:cleanProgress 2.8s ease-in-out forwards}
+@keyframes cleanProgress{to{transform:translateX(310%)}}
+.space-clean-broom{
+  position:absolute;z-index:3;left:-18%;top:48%;font-size:clamp(44px,8vw,76px);
+  opacity:0;filter:drop-shadow(0 8px 12px rgba(71,54,32,.22));pointer-events:none;
+}
+#spaceCleanOverlay.active .space-clean-broom{animation:broomAcross 2.7s cubic-bezier(.45,0,.2,1) forwards}
+@keyframes broomAcross{
+  0%{left:-18%;top:62%;opacity:0;transform:rotate(-28deg) scale(.8)}
+  12%{opacity:1}
+  35%{top:32%;transform:rotate(18deg) scale(1)}
+  62%{top:66%;transform:rotate(-15deg) scale(1.04)}
+  88%{top:38%;transform:rotate(16deg) scale(1)}
+  100%{left:112%;top:50%;opacity:0;transform:rotate(-18deg) scale(.9)}
+}
+.space-clean-dust{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.space-clean-dust i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:rgba(75,61,54,.36);filter:blur(1px);opacity:0}
+#spaceCleanOverlay.active .space-clean-dust i{animation:dustSweep 2.2s ease-out var(--delay) forwards}
+@keyframes dustSweep{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:.7}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.8)}}
+#spaceCleanOverlay.done .space-clean-symbol{animation:cleanGlow .9s ease both}
+@keyframes cleanGlow{50%{transform:scale(1.18);filter:drop-shadow(0 0 18px rgba(174,196,153,.85))}}
+@media(prefers-reduced-motion:reduce){
+ .space-clean-btn,.space-clean-btn.is-sweeping{animation:none!important}
+ #spaceCleanOverlay.active .space-clean-broom,#spaceCleanOverlay.active .space-clean-dust i,#spaceCleanOverlay.active .space-clean-track:after{animation:none!important}
+ #spaceCleanOverlay.active .space-clean-broom{left:75%;opacity:.6}
+}
+</style>
+
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" class="no-tint"><filter id="nightTint" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.36 0 0 0 0  0 0.44 0 0 0  0 0 0.72 0 0.03  0 0 0 1 0"/></filter></svg>
@@ -3750,7 +3815,9 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
     <button class="sigil sigil-btn" id="logoHomeBtn" type="button" title="Về trang chủ">ᚦ · ᛉ · ᚱ</button>
     <button class="theme-btn themeToggle" type="button" aria-label="Giao diện sáng" title="Giao diện sáng" aria-pressed="false">☀</button>
     <button class="sound" id="soundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♫</button>
-    <button class="theme-btn" id="copyrightBtn" type="button" aria-label="Bản quyền">© <span class="cr-l">BẢN QUYỀN</span></button>
+    <button class="space-clean-btn" id="spaceCleanBtn" type="button" aria-label="Dọn dẹp – Làm sạch không gian" title="DỌN DẸP – LÀM SẠCH KHÔNG GIAN" aria-describedby="spaceCleanHint">🧹</button>
+    <span id="spaceCleanHint" class="sr-only">Chạy nghi thức làm mới không gian, không xóa dữ liệu.</span>
+    <button class="theme-btn" id="copyrightBtn" type="button" aria-label="Mở hoặc đóng Bản quyền" title="Bật/tắt chế độ xem Bản quyền" aria-pressed="false">© <span class="cr-l">BẢN QUYỀN</span></button>
   </div>
 
   <header class="mast">
@@ -4289,6 +4356,7 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
     <div class="cr-frame">
       <div class="cr-lang on" id="crVi">
         <h3>Quyền tác giả — CÁ HỀ DIEU AN · © 2026</h3>
+        <p>Contact: <a href="mailto:cahebien39@gmail.com">cahebien39@gmail.com</a></p>
         <p>Mọi nội dung, hình ảnh, âm thanh và mã nguồn của Trạm Thanh Lọc thuộc về Cá Hề Diệu An. Nghiêm cấm sao chép, chỉnh sửa, phân phối hay khai thác thương mại khi chưa được cho phép bằng văn bản.</p>
         <h3>Quyền riêng tư</h3>
         <p>Những gì bạn viết chỉ nằm trên thiết bị của bạn. Trạm không thu thập hay chia sẻ dữ liệu, và mọi nội dung biến mất khi bạn đóng trang.</p>
@@ -4297,6 +4365,7 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
       </div>
       <div class="cr-lang" id="crEn">
         <h3>Copyright — CÁ HỀ DIEU AN · © 2026</h3>
+        <p><strong>Contact: <a href="mailto:cahebien39@gmail.com">cahebien39@gmail.com</a></strong></p>
         <p>All content, images, sounds and source code of Trạm Thanh Lọc belong to Cá Hề Diệu An. Copying, modifying, distributing or commercial use without written permission is strictly prohibited.</p>
         <h3>Privacy</h3>
         <p>What you write stays on your device. The site collects and shares no data, and everything disappears when you close the page.</p>
@@ -5183,12 +5252,34 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
     }
   });
 
+  let tabBeforeCopyright = null;
   $('#copyrightBtn').addEventListener('click', async () => {
+    const copyrightView = $('#view-copyright');
+    const isOpen = copyrightView.classList.contains('active');
+
+    if (isOpen) {
+      // Tắt chế độ xem Bản quyền và quay lại tab trước đó.
+      copyrightView.classList.remove('active');
+      $('#copyrightBtn').setAttribute('aria-pressed', 'false');
+      const restoreTab = tabBeforeCopyright || $('.tab[data-view="release"]');
+      $$('.tab').forEach(x => {
+        const selected = x === restoreTab;
+        x.classList.toggle('active', selected);
+        x.setAttribute('aria-selected', String(selected));
+      });
+      $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-' + restoreTab.dataset.view));
+      tabBeforeCopyright = null;
+      window.scrollTo({ top: 0 });
+      return;
+    }
+
+    tabBeforeCopyright = $('.tab.active');
     await unlockAudio();
     stopCoolMusic();
     if (soundOn) startMysticAmbience();
     $$('.tab').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
     $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-copyright'));
+    $('#copyrightBtn').setAttribute('aria-pressed', 'true');
     window.scrollTo({ top: 0 });
   });
   $$('#crTabs button').forEach(b => b.onclick = () => {
@@ -6834,12 +6925,41 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
     if(meta)meta.setAttribute('content',n?'#141B3A':'#FFF6E3');
     document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=n?'☾':'☀';b.setAttribute('aria-label',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('title',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('aria-pressed',String(n))});
   }
-  var night=root.getAttribute('data-theme')==='night';apply(night);
+  // Restore the user's preference without allowing storage restrictions to break the page.
+  var night=root.getAttribute('data-theme')==='night';
+  try {
+    var savedTheme=localStorage.getItem('ttl-theme');
+    if(savedTheme==='night') night=true;
+    else if(savedTheme==='day') night=false;
+  } catch(e) {}
+  apply(night);
   document.querySelectorAll('.themeToggle').forEach(function(b){b.addEventListener('click',function(){
-    night=!night;apply(night);
+    night=!night;
+    apply(night);
+    try { localStorage.setItem('ttl-theme',night?'night':'day'); } catch(e) {}
   })});
 })();
 </script>
+
+<div id="spaceCleanOverlay" role="status" aria-live="polite" aria-atomic="true" aria-hidden="true">
+  <div class="space-clean-dust" aria-hidden="true">
+    <i style="--x:8%;--y:24%;--s:9px;--dx:35vw;--dy:-18vh;--delay:.1s"></i>
+    <i style="--x:22%;--y:68%;--s:6px;--dx:24vw;--dy:18vh;--delay:.25s"></i>
+    <i style="--x:42%;--y:18%;--s:11px;--dx:30vw;--dy:22vh;--delay:.4s"></i>
+    <i style="--x:61%;--y:72%;--s:8px;--dx:26vw;--dy:-25vh;--delay:.2s"></i>
+    <i style="--x:82%;--y:32%;--s:7px;--dx:-30vw;--dy:20vh;--delay:.35s"></i>
+    <i style="--x:91%;--y:78%;--s:10px;--dx:-36vw;--dy:-20vh;--delay:.15s"></i>
+    <i style="--x:50%;--y:48%;--s:5px;--dx:38vw;--dy:-12vh;--delay:.5s"></i>
+  </div>
+  <span class="space-clean-broom" aria-hidden="true">🧹</span>
+  <div class="space-clean-panel">
+    <span class="space-clean-symbol" aria-hidden="true">✧</span>
+    <p class="space-clean-status" id="spaceCleanStatus">Đang dọn dẹp không gian...</p>
+    <p class="space-clean-sub" id="spaceCleanSub">Nhẹ nhàng quét đi bụi mờ, đón luồng khí mới.</p>
+    <div class="space-clean-track" aria-hidden="true"></div>
+  </div>
+</div>
+
 <button class="pwa-install" id="pwaInstall" type="button" aria-label="Cài đặt ứng dụng Trạm Thanh Lọc">⤓ Cài ứng dụng <span class="pwa-x" id="pwaX" aria-label="Ẩn">×</span></button>
 <script>
 (function () {
@@ -6857,5 +6977,43 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
   window.addEventListener('appinstalled', function () { deferred = null; btn.classList.remove('show'); });
 })();
 </script>
+
+<script id="space-clean-script">
+(function(){
+  'use strict';
+  var button=document.getElementById('spaceCleanBtn');
+  var overlay=document.getElementById('spaceCleanOverlay');
+  var status=document.getElementById('spaceCleanStatus');
+  var sub=document.getElementById('spaceCleanSub');
+  if(!button||!overlay||!status||!sub)return;
+  var running=false, timers=[];
+  function later(fn,ms){timers.push(window.setTimeout(fn,ms));}
+  button.addEventListener('click',function(){
+    if(running)return;
+    running=true;
+    timers.forEach(window.clearTimeout);timers=[];
+    overlay.classList.remove('done');
+    overlay.classList.add('active');
+    overlay.setAttribute('aria-hidden','false');
+    button.classList.add('is-sweeping');
+    button.disabled=true;
+    status.textContent='Đang dọn dẹp không gian...';
+    sub.textContent='Nhẹ nhàng quét đi bụi mờ, đón luồng khí mới.';
+    later(function(){
+      overlay.classList.add('done');
+      status.textContent='Không gian đã được làm sạch và làm mới.';
+      sub.textContent='Sẵn sàng đón tiếp vị khách tiếp theo!';
+    },2850);
+    later(function(){
+      overlay.classList.remove('active');
+      overlay.setAttribute('aria-hidden','true');
+      button.classList.remove('is-sweeping');
+      button.disabled=false;
+      running=false;
+    },4400);
+  });
+})();
+</script>
+
 </body>
 </html>
