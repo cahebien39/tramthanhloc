@@ -19,7 +19,7 @@ Trạm hướng đến sự đơn giản. Bạn không cần tài khoản, khôn
 | | Nghi thức | Nội dung |
 |---|---|---|
 | **I** | Xả bỏ | Viết điều muốn buông, niêm phong, chọn nơi gửi, đốt và dội nước rửa tro. |
-| **II** | Gửi thư tâm linh | Viết thư gửi Vũ Trụ, người nhận tâm linh, gia tiên hoặc vô thức tập thể. Có thêm Đơn tố cáo ẩn danh để nói điều bạn giận. |
+| **II** | Gửi thư tâm linh | Viết thư gửi Vũ Trụ, người nhận tâm linh, gia tiên hoặc vô thức tập thể. Có thêm Đơn tố cáo ẩn danh để nói điều bạn bức xúc. |
 | **III** | Thanh tẩy | Xông khói thảo mộc, rồi tắm nước ấm với muối Epsom và tinh dầu. |
 | **IV** | Cắt dây năng lượng | Chọn trăng và dây, viết lời nguyện, xem sợi dây cháy đứt. |
 | **V** | Nạp năng lượng | Viết lời biết ơn, chọn cách nạp đầy mà bạn thích và gửi lời cam kết với chính mình. |
