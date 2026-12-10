@@ -3823,6 +3823,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
       <button class="nt-ico" id="ntOpen" type="button" aria-haspopup="dialog" aria-label="Mở Hướng dẫn sử dụng Nghi Thức" title="Hướng dẫn sử dụng Nghi Thức">?</button>
       <button class="sound" id="soundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♪</button>
       <button class="theme-btn themeToggle" type="button" aria-label="Giao diện sáng" title="Giao diện sáng" aria-pressed="false">☀︎</button>
+      <button class="theme-btn darkToggle" id="darkBtn" type="button" aria-label="Bật chế độ tối" title="Chế độ tối" aria-pressed="false">☾︎</button>
       <button class="space-clean-btn" id="spaceCleanBtn" type="button" aria-label="Dọn dẹp – Làm sạch không gian" title="DỌN DẸP – LÀM SẠCH KHÔNG GIAN" aria-describedby="spaceCleanHint"><svg class="clean-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4L12.1 12.9"/><g transform="translate(10 15) rotate(45)"><rect x="-5.5" y="-3" width="11" height="6" rx="1.4"/><path d="M-2.5 .6V3M0 .6V3M2.5 .6V3" stroke-width="1.4"/></g><path d="M5 3v3.6M3.2 4.8h3.6" stroke-width="1.5"/></svg></button>
       <span id="spaceCleanHint" class="sr-only">Chạy nghi thức làm mới không gian, không xóa dữ liệu.</span>
     </div>
@@ -7280,25 +7281,48 @@ html[data-aura-guide] #nt .chk input{accent-color:#8d63d6}
 html[data-aura-guide] #nt a{color:#7a4fc0}
 html[data-aura-guide] #nt .orb{background:radial-gradient(circle,#fff1c2,#c9a6ff);box-shadow:0 0 30px rgba(170,130,240,.55)}
 @media (prefers-reduced-motion:reduce){html[data-aura-guide] #nt:before,html[data-aura-guide] #nt h1{animation:none}}
+
+/* Linh Quang tối: tím thạch anh về đêm, cực quang, vàng trăng */
+html[data-theme="night"][data-skin="aura"]{color-scheme:dark;--bg-top:#150c2e;--bg-mid:#1f1342;--bg-low:#2c1a5a;--surface:rgba(40,25,82,.82);--surface-strong:#2a1a58;--surface-soft:#34216c;
+--ink:#f4edff;--ink-muted:#d4c7f4;--ink-faint:#aa9bd6;--gold:#ecc884;--gold-bright:#ffe2a6;--gold-soft:rgba(236,200,132,.18);
+--border:rgba(214,190,255,.28);--border-strong:rgba(236,200,132,.5);--shadow-soft:0 12px 32px rgba(8,2,30,.55);--shadow-card:0 18px 48px rgba(8,2,30,.6),0 0 36px rgba(167,120,255,.14)}
+html[data-theme="night"][data-skin="aura"] body#appBody #amb{background:radial-gradient(circle,rgba(255,240,200,.7) 0 1px,transparent 1.5px) 0 0/90px 90px,radial-gradient(circle,rgba(200,170,255,.6) 0 1px,transparent 1.5px) 45px 30px/130px 130px,radial-gradient(ellipse 85% 42% at 18% 0%,rgba(110,236,214,.26),transparent 62%),radial-gradient(ellipse 75% 46% at 88% 6%,rgba(240,132,255,.28),transparent 62%),radial-gradient(circle at 50% 112%,rgba(236,200,132,.22),transparent 52%),linear-gradient(#120a2a,#25154f 55%,#3b2068)}
+html[data-theme="night"][data-skin="aura"] #amb:before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%23f0cf8f' stroke-width='.6'%3E%3Ccircle cx='120' cy='120' r='112'/%3E%3Ccircle cx='120' cy='120' r='104' stroke-dasharray='2 4'/%3E%3Ccircle cx='120' cy='120' r='36'/%3E%3Ccircle cx='156' cy='120' r='36'/%3E%3Ccircle cx='138' cy='151.2' r='36'/%3E%3Ccircle cx='102' cy='151.2' r='36'/%3E%3Ccircle cx='84' cy='120' r='36'/%3E%3Ccircle cx='102' cy='88.8' r='36'/%3E%3Ccircle cx='138' cy='88.8' r='36'/%3E%3Ccircle cx='192' cy='120' r='36'/%3E%3Ccircle cx='156' cy='182.4' r='36'/%3E%3Ccircle cx='84' cy='182.4' r='36'/%3E%3Ccircle cx='48' cy='120' r='36'/%3E%3Ccircle cx='84' cy='57.6' r='36'/%3E%3Ccircle cx='156' cy='57.6' r='36'/%3E%3Cpath d='M120 20L206.6 170H33.4ZM120 220L33.4 70H206.6Z'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.26}
+html[data-theme="night"][data-skin="aura"] .title-screen{background:radial-gradient(circle at 50% 24%,rgba(64,38,122,.96),rgba(26,14,60,.97) 62%,rgba(12,6,32,.98))}
+html[data-theme="night"][data-skin="aura"] .realm-card{background:radial-gradient(ellipse at 18% 12%,#3a2274,#241447 58%,#150b30 100%);border-color:rgba(236,200,132,.5);box-shadow:0 0 44px rgba(167,120,255,.25)}
+html[data-theme="night"][data-skin="aura"] .mast h1,html[data-theme="night"][data-skin="aura"] .stage-title{background:linear-gradient(90deg,#ffe2a6,#f6b8ff 35%,#9ff0e2 65%,#ffe2a6);background-size:200% auto;-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 12px rgba(236,200,132,.4))}
+html[data-theme="night"][data-skin="aura"] .mast p,html[data-theme="night"][data-skin="aura"] .about-foot{color:#d4c7f4}
+html[data-theme="night"][data-skin="aura"] .mast:after{color:#ecc884}
+html[data-theme="night"][data-skin="aura"] .sigil{color:#ecc884;text-shadow:0 0 14px rgba(236,200,132,.65)}
+html[data-theme="night"][data-skin="aura"] .tab{background:rgba(255,255,255,.05);border-color:rgba(214,190,255,.34);color:#d4c7f4}
+html[data-theme="night"][data-skin="aura"] .tab:hover{border-color:#ffe2a6;color:#fff}
+html[data-theme="night"][data-skin="aura"] .tab.active{background:linear-gradient(135deg,rgba(236,200,132,.34),rgba(167,120,255,.4));color:#fff;border-color:#ffe2a6;box-shadow:0 0 20px rgba(236,200,132,.4),inset 0 0 12px rgba(255,255,255,.1)}
+html[data-theme="night"][data-skin="aura"] button.primary:not(:disabled){background:linear-gradient(135deg,#f3d899,#c59cff);color:#1c1040;border-color:#f6dca3;box-shadow:0 0 22px rgba(197,156,255,.4)}
+html[data-theme="night"][data-skin="aura"] .about-foot{text-shadow:0 0 10px rgba(236,200,132,.4)}
+.darkToggle[aria-pressed="true"]{background:linear-gradient(135deg,#3a6a78,#10304a);color:#f6e0a6;border-color:#8fe0c0;box-shadow:0 0 14px rgba(120,220,190,.4)}
 </style>
 <script>
 (function(){
   var root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
-  var pref='day',inCut=false,C={day:'#EEF3DF',dark:'#10304A',aura:'#EFE6FD'};
+  var pref='day',dark=false,inCut=false,C={day:'#EEF3DF',dark:'#10304A',aura:'#EFE6FD',aurad:'#25154F'};
   function apply(){
-    var eff=inCut?'dark':pref;
-    if(eff==='dark')root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
-    if(eff==='aura')root.setAttribute('data-skin','aura');else root.removeAttribute('data-skin');
+    var eff=inCut?'dark':(dark?(pref==='aura'?'aurad':'dark'):pref);
+    if(eff==='dark'||eff==='aurad')root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
+    if(eff==='aura'||eff==='aurad')root.setAttribute('data-skin','aura');else root.removeAttribute('data-skin');
     if(pref==='aura')root.setAttribute('data-aura-guide','1');else root.removeAttribute('data-aura-guide');
     if(meta)meta.setAttribute('content',C[eff]);
-    var g=inCut?'☾':(pref==='aura'?'✧':'☀');
+    var g=pref==='aura'?'✧':'☀';
     var lb=inCut?'Tab IV dùng giao diện tối riêng':(pref==='aura'?'Giao diện Linh Quang (bấm để chuyển sang giao diện sáng)':'Giao diện sáng (bấm để chuyển sang Linh Quang)');
     document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=g+'\ufe0e';b.setAttribute('aria-label',lb);b.setAttribute('title',lb);b.setAttribute('aria-pressed',String(pref==='aura'));b.disabled=inCut});
+    var on=inCut||dark;
+    var dl=inCut?'Tab IV dùng giao diện tối riêng':(dark?'Tắt chế độ tối':'Bật chế độ tối');
+    document.querySelectorAll('.darkToggle').forEach(function(b){b.textContent='☾\ufe0e';b.setAttribute('aria-label',dl);b.setAttribute('title',dl);b.setAttribute('aria-pressed',String(on));b.disabled=inCut});
   }
   // Restore the user's preference without allowing storage restrictions to break the page.
   try{
     var t=localStorage.getItem('ttl-theme');
     pref=(t==='aura'||(t==='night'&&localStorage.getItem('ttl-aura')==='1'))?'aura':'day';
+    dark=localStorage.getItem('ttl-dark')==='1';
   }catch(e){}
   var cutView=document.getElementById('view-cut');
   if(cutView){
@@ -7310,6 +7334,11 @@ html[data-aura-guide] #nt .orb{background:radial-gradient(circle,#fff1c2,#c9a6ff
     if(inCut)return;
     pref=pref==='aura'?'day':'aura';apply();
     try{localStorage.setItem('ttl-theme',pref)}catch(e){}
+  })});
+  document.querySelectorAll('.darkToggle').forEach(function(b){b.addEventListener('click',function(){
+    if(inCut)return;
+    dark=!dark;apply();
+    try{localStorage.setItem('ttl-dark',dark?'1':'0')}catch(e){}
   })});
 })();
 </script>
@@ -7487,7 +7516,7 @@ var D=[
 '<h3>Năm nghi thức</h3>'+
 '<ul><li><b>I · Xả bỏ:</b> viết điều cũ rồi để lửa và nước mang đi.</li><li><b>II · Thư tâm linh:</b> viết thư gửi lên cao, hoặc đơn ẩn danh nói điều bạn giận.</li><li><b>III · Thanh tẩy:</b> xông thảo mộc, rồi tắm nước ấm với muối.</li><li><b>IV · Cắt dây:</b> cắt sợi dây năng lượng đang làm bạn nặng lòng.</li><li><b>V · Nạp năng lượng:</b> biết ơn, nạp đầy và cam kết yêu quý bản thân.</li></ul>'+
 '<h3>Cách dùng</h3>'+
-'<p>Làm lần lượt từ I đến V, hoặc chọn nghi thức bạn cần. Nút <b>?</b> mở hướng dẫn, <b>♪</b> bật nhạc, <b>☀</b> đổi giao diện sáng hoặc Linh Quang, <b>chổi</b> dọn dẹp không gian. Riêng nghi thức IV · Cắt dây tự dùng giao diện tối.</p>'+
+'<p>Làm lần lượt từ I đến V, hoặc chọn nghi thức bạn cần. Nút <b>?</b> mở hướng dẫn, <b>♪</b> bật nhạc, <b>☀</b> đổi giao diện sáng hoặc Linh Quang, <b>☾</b> bật hoặc tắt chế độ tối cho cả hai, <b>chổi</b> dọn dẹp không gian. Riêng nghi thức IV · Cắt dây luôn dùng giao diện tối.</p>'+
 '<h3>Riêng tư &amp; an toàn</h3>'+
 '<p>Những gì bạn viết chỉ nằm trên thiết bị của bạn. Trạm không thu thập hay chia sẻ dữ liệu, và nội dung biến mất khi bạn đóng trang.</p>'+
 '<div class="note">Nghi thức dùng lửa: đặt trên bề mặt chịu nhiệt, tránh vật dễ cháy, luôn có người trông và sẵn nước. Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.</div>'+
