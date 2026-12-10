@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#FFF6E3">
+<meta name="theme-color" content="#EEF3DF">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -16,22 +16,22 @@
 
 <style>
 :root {
-  --bg-top: #fdf9f0;
-  --bg-mid: #f5ebd6;
-  --bg-low: #ead8b7;
-  --surface: rgba(255, 252, 245, 0.92);
-  --surface-strong: #fffefa;
-  --surface-soft: #f8eedb;
-  --ink: #24180f;
-  --ink-muted: #5f462d;
-  --ink-faint: #7c5f41;
-  --gold: #9e6e26;
-  --gold-bright: #c28e3c;
-  --gold-soft: rgba(158, 110, 38, 0.16);
-  --border: rgba(126, 89, 48, 0.28);
-  --border-strong: rgba(108, 74, 36, 0.45);
-  --shadow-soft: 0 12px 30px rgba(86, 56, 26, 0.11);
-  --shadow-card: 0 18px 44px rgba(74, 46, 20, 0.15);
+  --bg-top: #f8f9ee;
+  --bg-mid: #eaf0da;
+  --bg-low: #d4e0bd;
+  --surface: rgba(252, 253, 246, 0.93);
+  --surface-strong: #fdfef8;
+  --surface-soft: #edf3dd;
+  --ink: #1f2d1a;
+  --ink-muted: #43563a;
+  --ink-faint: #64785a;
+  --gold: #8c7524;
+  --gold-bright: #b79a3a;
+  --gold-soft: rgba(140, 117, 36, 0.16);
+  --border: rgba(86, 120, 64, 0.3);
+  --border-strong: rgba(70, 102, 52, 0.5);
+  --shadow-soft: 0 12px 30px rgba(40, 64, 30, 0.12);
+  --shadow-card: 0 18px 44px rgba(36, 58, 26, 0.16);
   --serif: 'Cormorant Garamond', Georgia, serif;
   --hand: 'Patrick Hand', 'Segoe Print', cursive;
   --sans: 'Be Vietnam Pro', system-ui, sans-serif;
@@ -3315,13 +3315,6 @@ html[data-theme="night"] #view-purify,html[data-theme="night"] #view-letter{back
 @media (max-width:440px){.top .sigil{font-size:11px;letter-spacing:.02em}}
 @media (max-width:340px){.top .sigil{display:none}}
 
-/* bản quyền */
-.cr-frame{max-width:640px;margin:0 auto 24px;padding:18px 20px;border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-strong);box-shadow:var(--shadow-soft)}
-.cr-lang{display:none}.cr-lang.on{display:block;animation:appear .4s ease both}
-.cr-lang h3{margin:16px 0 4px;font:700 16px var(--serif);color:var(--gold);letter-spacing:.03em}.cr-lang h3:first-child{margin-top:0}
-.cr-lang p{margin:0;font-size:14px;line-height:1.65;color:var(--ink)}
-/* Nút © chỉ hiện biểu tượng (như các nút khác), không để chữ tràn đè lên nút bên cạnh */
-.cr-l{display:none}
 .top .theme-btn{overflow:hidden;flex:0 0 auto}
 .theme-btn{border:1px solid var(--border-strong);border-radius:30px;padding:9px 14px;background:var(--surface-strong);color:var(--ink);font-size:10px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
 .theme-btn:hover{border-color:var(--gold)}
@@ -3631,7 +3624,6 @@ body#appBody.vw-release .page-petals { --pet: #F7A8BE; }
 body#appBody.vw-letter .page-petals { --pet: #F2C14E; }
 body#appBody.vw-purify .page-petals { --pet: #8DB5A2; }
 body#appBody.vw-cut .page-petals { --pet: #B7A0E8; }
-body#appBody.vw-copyright .page-petals { --pet: #F6C9B6; }
 body#appBody.vw-title .page-petals { display: none; }
 
 /* Chừa chỗ cho hoa lá ở bốn góc mỗi tab */
@@ -3684,6 +3676,7 @@ html[data-theme="night"] .pwa-install { background: linear-gradient(135deg, #F5D
   color:var(--ink);background:var(--surface-strong);font-size:18px;line-height:1;
   box-shadow:0 4px 12px rgba(96,65,32,.08);transition:transform .22s ease,box-shadow .25s,border-color .25s,background .25s;
 }
+.clean-ico{width:1.45em;height:1.45em;display:block;margin:auto;pointer-events:none}
 .space-clean-btn:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 0 0 3px rgba(194,142,60,.12),0 6px 16px rgba(96,65,32,.13)}
 .space-clean-btn:active{transform:scale(.94) rotate(-12deg)}
 .space-clean-btn:disabled{cursor:wait;opacity:.8}
@@ -3777,7 +3770,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     <svg class="realm-deco bl" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
     <svg class="realm-deco br" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
         <div class="realm-inner">
-      <div class="realm-runes" aria-hidden="true">ᚦ · ᛉ · ᚱ</div>
+      <div class="realm-runes" aria-hidden="true">ᚺ · ᛉ · ᚱ</div>
       <h2 class="realm-title" id="realmHeading">Trạm Thanh Lọc</h2>
       <p class="realm-sub">Trạm là không gian thanh tẩy, rũ bỏ những mỏi mệt đường xa</p>
 
@@ -3816,7 +3809,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
       <div class="realm-actions">
         <button class="enter-realm-btn" id="enterRealmBtn" type="button">✦ VÀO TRẠM</button>
         
-        <button class="realm-sound-btn" id="realmSoundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♫</button>
+        <button class="realm-sound-btn" id="realmSoundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♪</button>
       </div>
     </div>
   </div>
@@ -3825,14 +3818,13 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
 <main class="app">
   <div class="top">
     <button class="reopen-realm-btn" id="reopenRealmBtn" type="button" title="Quay về màn hình giới thiệu">◈ RA VỀ</button>
-    <button class="sigil sigil-btn" id="logoHomeBtn" type="button" title="Về trang chủ">ᚦ · ᛉ · ᚱ</button>
+    <button class="sigil sigil-btn" id="logoHomeBtn" type="button" title="Về trang chủ">ᚺ · ᛉ · ᚱ</button>
     <div class="top-tools">
-      <button class="nt-ico" id="ntOpen" type="button" aria-haspopup="dialog" aria-label="Mở Hướng dẫn sử dụng Nghi Thức" title="Hướng dẫn sử dụng Nghi Thức">📓</button>
-      <button class="sound" id="soundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♫</button>
-      <button class="theme-btn themeToggle" type="button" aria-label="Giao diện sáng" title="Giao diện sáng" aria-pressed="false">☀</button>
-      <button class="space-clean-btn" id="spaceCleanBtn" type="button" aria-label="Dọn dẹp – Làm sạch không gian" title="DỌN DẸP – LÀM SẠCH KHÔNG GIAN" aria-describedby="spaceCleanHint">🧹</button>
+      <button class="nt-ico" id="ntOpen" type="button" aria-haspopup="dialog" aria-label="Mở Hướng dẫn sử dụng Nghi Thức" title="Hướng dẫn sử dụng Nghi Thức">?</button>
+      <button class="sound" id="soundBtn" type="button" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">♪</button>
+      <button class="theme-btn themeToggle" type="button" aria-label="Giao diện sáng" title="Giao diện sáng" aria-pressed="false">☀︎</button>
+      <button class="space-clean-btn" id="spaceCleanBtn" type="button" aria-label="Dọn dẹp – Làm sạch không gian" title="DỌN DẸP – LÀM SẠCH KHÔNG GIAN" aria-describedby="spaceCleanHint"><svg class="clean-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4L12.1 12.9"/><g transform="translate(10 15) rotate(45)"><rect x="-5.5" y="-3" width="11" height="6" rx="1.4"/><path d="M-2.5 .6V3M0 .6V3M2.5 .6V3" stroke-width="1.4"/></g><path d="M5 3v3.6M3.2 4.8h3.6" stroke-width="1.5"/></svg></button>
       <span id="spaceCleanHint" class="sr-only">Chạy nghi thức làm mới không gian, không xóa dữ liệu.</span>
-      <button class="theme-btn" id="copyrightBtn" type="button" aria-label="Mở hoặc đóng Bản quyền" title="Bật/tắt chế độ xem Bản quyền" aria-pressed="false">© <span class="cr-l">BẢN QUYỀN</span></button>
     </div>
   </div>
 
@@ -4017,7 +4009,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     <div id="mailCompose">
       <div class="recipient-grid" id="recipients">
         <button type="button" class="recipient selected" data-recipient="universe">✧ VŨ TRỤ<small>Gửi lời nguyện vào khoảng không</small></button>
-        <button type="button" class="recipient" data-recipient="rival">ᚦ NGƯỜI NHẬN TÂM LINH<small>Lá thư đối diện điều vướng mắc</small></button>
+        <button type="button" class="recipient" data-recipient="rival">ᚺ NGƯỜI NHẬN TÂM LINH<small>Lá thư đối diện điều vướng mắc</small></button>
         <button type="button" class="recipient" data-recipient="ancestors">⌂ GIA TIÊN, THẦY TÂM LINH<small>Lời thưa gửi mang tính biểu tượng</small></button>
         <button type="button" class="recipient" data-recipient="collective">✦ VÔ THỨC TẬP THỂ<small>Trả lại những tầng cảm xúc chung</small></button>
       </div>
@@ -4052,7 +4044,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
         <div class="paper cosmic-latte" id="sealedLetterCard" style="min-height:310px">
           <div class="paper-head">SEALED · <span id="sealedRecipient">Vũ Trụ</span></div>
           <div id="sealedWords" class="sealed-ink-text" style="position:relative;z-index:1;font:21px/1.55 var(--hand);white-space:pre-wrap;max-height:250px;overflow:hidden;padding:6px 4px"></div>
-          <div class="mail-seal">ᚦ</div>
+          <div class="mail-seal">ᚺ</div>
         </div>
       </div>
       <div class="actions">
@@ -4066,13 +4058,13 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
       <div class="env-stage" id="envStage">
         <div class="envelope" id="envelope">
           <div class="env-back kraft"></div>
-          <div class="env-letter">ᚦᚦᚦ</div>
+          <div class="env-letter">ᚺᚺᚺ</div>
           <div class="env-front kraft"><div class="env-stamp">✧</div></div>
           <div class="env-addr"><small>Kính gửi,</small><b id="envName" contenteditable="true" spellcheck="false" data-ph="Ghi tên người nhận…"></b></div>
           <div class="env-flap kraft"></div>
           <svg class="ink-seal" viewBox="0 0 340 220" preserveAspectRatio="none"><defs><filter id="rough"><feTurbulence baseFrequency=".05" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter></defs>
             <g filter="url(#rough)"><path pathLength="1" stroke-width="5" d="M4 4C45 30 95 70 168 118"/><path pathLength="1" stroke-width="5" d="M336 4C295 30 245 70 172 118"/><path pathLength="1" stroke-width="3" d="M26 198q60 8 140-2t100 4"/>
-            <g class="stamp"><circle cx="170" cy="118" r="30" fill="none" stroke="#9c1410" stroke-width="4" style="stroke-dasharray:none;stroke-dashoffset:0"/><circle cx="170" cy="118" r="23" fill="none" stroke="#9c1410" stroke-width="1.5" style="stroke-dasharray:none;stroke-dashoffset:0"/><text x="170" y="130" text-anchor="middle" font-size="34" fill="#9c1410" font-family="serif">ᚦ</text><circle cx="205" cy="150" r="3" fill="#9c1410"/><circle cx="138" cy="146" r="2" fill="#9c1410"/></g></g></svg>
+            <g class="stamp"><circle cx="170" cy="118" r="30" fill="none" stroke="#9c1410" stroke-width="4" style="stroke-dasharray:none;stroke-dashoffset:0"/><circle cx="170" cy="118" r="23" fill="none" stroke="#9c1410" stroke-width="1.5" style="stroke-dasharray:none;stroke-dashoffset:0"/><text x="170" y="130" text-anchor="middle" font-size="34" fill="#9c1410" font-family="serif">ᚺ</text><circle cx="205" cy="150" r="3" fill="#9c1410"/><circle cx="138" cy="146" r="2" fill="#9c1410"/></g></g></svg>
         </div>
         <div class="env-ash-pile" id="envAshPile"></div>
         <div class="env-embers" id="envEmbers"></div>
@@ -4297,7 +4289,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     </div>
 
     <div class="purify-complete-box" id="purifyCompleteBox">
-      <div class="sigil" style="margin-bottom:8px">ᚦ · ᛉ · ᚱ</div>
+      <div class="sigil" style="margin-bottom:8px">ᚺ · ᛉ · ᚱ</div>
       <h2 class="purify-complete-title">Thanh tẩy hoàn tất</h2>
       <p class="end-copy" style="margin-bottom:22px">Tinh thần nhẹ nhàng, an yên.</p>
       <div class="actions" style="margin:0">
@@ -4320,7 +4312,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
         <li>Bàn gỗ ngoài hiên: nến trắng bên trái, nến đen bên phải.</li>
         <li>Buộc hai nến bằng dây đen hoặc đỏ.</li>
         <li>Phủ chân nến bằng muối, sage, juniper, đinh hương, đá núi lửa đen.</li>
-        <li>Đặt nến trên mâm bạc khắc Rune Thurisaz (ᚦ) xếp tròn.</li>
+        <li>Đặt nến trên mâm bạc khắc Rune Hagalaz (ᚺ) xếp tròn.</li>
       </ol>
       <h3 class="stage-title" style="font-size:18px;margin:10px 0 8px">Chọn trăng</h3>
       <div class="cut-chips" id="cutMoonChips"><button type="button" data-m="scorpio" data-c="#e7b9a8">☾ Trăng Bọ Cạp</button><button type="button" data-m="pisces" data-c="#c9d8f2">☾ Trăng Song Ngư</button></div>
@@ -4335,7 +4327,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
         <rect y="212" width="400" height="58" fill="#4f351d"/><path d="M0 232H400M0 252H400" stroke="#3a2614" stroke-width="2"/>
         <ellipse cx="200" cy="208" rx="148" ry="27" fill="#c9ced9" stroke="#8b93a5" stroke-width="2"/>
         <ellipse cx="200" cy="208" rx="116" ry="19" fill="#aeb5c4"/>
-        <text font-size="12" fill="#4a5163" letter-spacing="3"><textPath href="#cutRing">ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ ᚦ</textPath></text>
+        <text font-size="12" fill="#4a5163" letter-spacing="3"><textPath href="#cutRing">ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ ᚺ</textPath></text>
         <g><ellipse cx="140" cy="205" rx="48" ry="10" fill="#f3f1ea"/><ellipse cx="260" cy="205" rx="48" ry="10" fill="#f3f1ea"/>
         <g fill="#5c8a52"><circle cx="118" cy="203" r="3"/><circle cx="132" cy="207" r="3"/><circle cx="152" cy="204" r="3"/><circle cx="246" cy="203" r="3"/><circle cx="268" cy="207" r="3"/><circle cx="282" cy="204" r="3"/></g>
         <g fill="#6b3b1e"><circle cx="124" cy="206" r="2.4"/><circle cx="160" cy="207" r="2.4"/><circle cx="240" cy="207" r="2.4"/><circle cx="276" cy="203" r="2.4"/></g>
@@ -4378,37 +4370,12 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
       <label class="nx-pledge"><input type="checkbox" id="nxPledge"><span>Tôi yêu quý và chăm sóc bản thân tích cực, mỗi ngày.</span></label>
       <div class="actions"><button type="button" class="primary" id="nxDone" disabled>HOÀN TẤT</button></div>
     </div>
-    <div class="nx-card" id="nxEnd" hidden><div class="sigil">ᚦ · ᛉ · ᚱ</div><h3>Đã hoàn tất</h3><p class="cut-intro">Hãy giữ lời cam kết với chính mình.</p>
+    <div class="nx-card" id="nxEnd" hidden><div class="sigil">ᚺ · ᛉ · ᚱ</div><h3>Đã hoàn tất</h3><p class="cut-intro">Hãy giữ lời cam kết với chính mình.</p>
       <div class="actions"><button type="button" class="primary" data-nxgo="release">VIẾT XẢ BỎ MỚI</button><button type="button" class="secondary" id="nxAgain">LÀM LẠI</button></div></div>
   </section>
-  <section class="view" id="view-copyright">
-    <svg class="view-deco tl" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
-    <svg class="view-deco tr" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
-    <svg class="view-deco bl" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
-    <svg class="view-deco br" viewBox="0 0 130 130" aria-hidden="true"><use href="#rd-spray"/></svg>
-    <h2 class="stage-title">Bản quyền &amp; Quy định · Copyright</h2>
-    <div class="cut-chips" id="crTabs"><button type="button" class="sel" data-l="crVi">Tiếng Việt</button><button type="button" data-l="crEn">English</button></div>
-    <div class="cr-frame">
-      <div class="cr-lang on" id="crVi">
-        <h3>Quyền tác giả — CÁ HỀ DIEU AN · © 2026</h3>
-        <p>Contact: <a href="mailto:cahebien39@gmail.com">cahebien39@gmail.com</a></p>
-        <p>Mọi nội dung, hình ảnh, âm thanh và mã nguồn của Trạm Thanh Lọc thuộc về Cá Hề Diệu An. Nghiêm cấm sao chép, chỉnh sửa, phân phối hay khai thác thương mại khi chưa được cho phép bằng văn bản.</p>
-        <h3>Quyền riêng tư</h3>
-        <p>Những gì bạn viết chỉ nằm trên thiết bị của bạn. Trạm không thu thập hay chia sẻ dữ liệu, và mọi nội dung biến mất khi bạn đóng trang.</p>
-        <h3>Lưu ý an toàn</h3>
-        <p>Nghi thức dùng lửa: đặt trên bề mặt chịu nhiệt, tránh vật dễ cháy, luôn có người trông và sẵn nước. Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.</p>
-      </div>
-      <div class="cr-lang" id="crEn">
-        <h3>Copyright — CÁ HỀ DIEU AN · © 2026</h3>
-        <p><strong>Contact: <a href="mailto:cahebien39@gmail.com">cahebien39@gmail.com</a></strong></p>
-        <p>All content, images, sounds and source code of Trạm Thanh Lọc belong to Cá Hề Diệu An. Copying, modifying, distributing or commercial use without written permission is strictly prohibited.</p>
-        <h3>Privacy</h3>
-        <p>What you write stays on your device. The site collects and shares no data, and everything disappears when you close the page.</p>
-        <h3>Safety Notice</h3>
-        <p>Rituals use fire: use a heat-proof surface, keep away from flammables, never leave flames unattended, keep water at hand. For relaxation and spirituality only; not medical or psychological advice.</p>
-      </div>
-    </div>
-  </section>
+  <footer class="about" id="about">
+    <p class="about-foot">Cá Hề Diệu An · © 2026</p>
+  </footer>
 
 </main>
 
@@ -4483,54 +4450,169 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     pat: [0, 2, 1, 3, 2, 4, 3, 5, 4, 2, 3, 1, 2, 0, 1, 3],
     chime: [1318.51, 1567.98, 2093.0, 1760.0, 2637.02, 1567.98, 2093.0, 1174.66]
   };
+  // ===== "Sương Sớm" — sáng tác riêng: Sol trưởng, ~75 BPM, chill – healing: đàn Rhodes ấm, kalimba, suối và chim sớm =====
+  // Lớp nhạc: Rhodes (hợp âm maj9/min9) bấm lệch nhịp, bass tròn, trống chổi quét rất khẽ, kalimba hỏi–đáp, pad mờ, suối + tiếng chim
   function startFreshMusic() {
     const ctx = audioCtx, now = ctx.currentTime;
+    const BEAT = 0.8, CH = BEAT * 4;
+    const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+    const sw = b => (b % 1 === 0.5 ? b + 0.09 : b);
     const master = ctx.createGain();
     master.gain.setValueAtTime(0.0001, now);
-    master.gain.exponentialRampToValueAtTime(0.9, now + 0.8);
+    master.gain.exponentialRampToValueAtTime(1.6, now + 2.2);
     const music = ctx.createGain(); music.gain.value = 1;
-    const conv = ctx.createConvolver(); conv.buffer = makeReverbIR(ctx, 2.8);
-    const wet = ctx.createGain(); wet.gain.value = 0.55;
-    const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 220; hp.Q.value = 0.7;
+    const dry = ctx.createGain(); dry.gain.value = 1;
+    const conv = ctx.createConvolver(); conv.buffer = makeReverbIR(ctx, 2.6);
+    const wet = ctx.createGain(); wet.gain.value = 0.4;
+    const echo = ctx.createDelay(1); echo.delayTime.value = BEAT * 0.75;
+    const esend = ctx.createGain(); esend.gain.value = 0.2;
+    const efb = ctx.createGain(); efb.gain.value = 0.34;
+    const elp = ctx.createBiquadFilter(); elp.type = 'lowpass'; elp.frequency.value = 2400;
+    const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 40; hp.Q.value = 0.7;
+    const warm = ctx.createBiquadFilter(); warm.type = 'lowpass'; warm.frequency.value = 5600; warm.Q.value = 0.4;
     music.connect(master); music.connect(conv); conv.connect(wet); wet.connect(master);
-    master.connect(hp); hp.connect(bus);
-    // (đã bỏ pad và gió nền: không còn tiếng ù tăng giảm)
-    const pluck = (f, t, vel) => {
-      const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain(), g2 = ctx.createGain();
-      o1.type = 'sine'; o2.type = 'sine'; o1.frequency.value = f; o2.frequency.value = f * 2;
-      g2.gain.value = 0.26;
+    music.connect(esend); esend.connect(echo); echo.connect(elp); elp.connect(efb); efb.connect(echo); elp.connect(master);
+    dry.connect(master);
+    const lim = ctx.createDynamicsCompressor(); lim.threshold.value = -9; lim.knee.value = 8; lim.ratio.value = 8; lim.attack.value = 0.004; lim.release.value = 0.25;
+    master.connect(hp); hp.connect(warm); warm.connect(lim); lim.connect(bus);
+
+    // Suối
+    const nlen = ctx.sampleRate * 2, nb = ctx.createBuffer(1, nlen, ctx.sampleRate), nd = nb.getChannelData(0);
+    let b0 = 0, b1 = 0;
+    for (let i = 0; i < nlen; i++) { const w = Math.random() * 2 - 1; b0 = 0.96 * b0 + w * 0.04; b1 = 0.8 * b1 + w * 0.2; nd[i] = (b0 * 2.2 + b1 * 0.7); }
+    const xf = Math.floor(ctx.sampleRate * 0.1);
+    for (let i = 0; i < xf; i++) { const x = i / xf; nd[i] = nd[i] * x + nd[nlen - xf + i] * (1 - x); }
+    const stream = ctx.createBufferSource(); stream.buffer = nb; stream.loop = true; stream.loopEnd = (nlen - xf) / ctx.sampleRate;
+    const sbp = ctx.createBiquadFilter(); sbp.type = 'bandpass'; sbp.frequency.value = 1800; sbp.Q.value = 0.6;
+    const slp = ctx.createBiquadFilter(); slp.type = 'lowpass'; slp.frequency.value = 3200;
+    const sg = ctx.createGain(); sg.gain.value = 0.016;
+    const l1 = ctx.createOscillator(), l1g = ctx.createGain(); l1.frequency.value = 0.31; l1g.gain.value = 0.006;
+    const l2 = ctx.createOscillator(), l2g = ctx.createGain(); l2.frequency.value = 0.09; l2g.gain.value = 500;
+    l1.connect(l1g); l1g.connect(sg.gain); l2.connect(l2g); l2g.connect(sbp.frequency);
+    stream.connect(sbp); sbp.connect(slp); slp.connect(sg); sg.connect(music);
+    stream.start(now); l1.start(now); l2.start(now);
+
+    // Nhiễu dùng chung cho trống chổi / shaker
+    const hlen = ctx.sampleRate, hb = ctx.createBuffer(1, hlen, ctx.sampleRate), hd = hb.getChannelData(0);
+    for (let i = 0; i < hlen; i++) hd[i] = Math.random() * 2 - 1;
+
+    // Rhodes có tremolo chậm
+    const rbus = ctx.createGain(); rbus.gain.value = 0.9;
+    const rlp = ctx.createBiquadFilter(); rlp.type = 'lowpass'; rlp.frequency.value = 2500; rlp.Q.value = 0.4;
+    const trem = ctx.createOscillator(), tremg = ctx.createGain(); trem.frequency.value = 4.2; tremg.gain.value = 0.08;
+    trem.connect(tremg); tremg.connect(rbus.gain); rbus.connect(rlp); rlp.connect(music); trem.start(now);
+
+    const G = (bass, rh, mel, extra) => ({ bass, rh, mel, extra });
+    // Đoạn A: Gmaj9 – Bm7 – Cmaj9 – D6/9 – Em9 – Am9 – Cmaj7#11 – D7sus4 | Đoạn B: Gmaj9 – Em7 – Cmaj9 – Am9 – Bm7 – Em9 – Am7 – D9
+    const SONG = [
+      G(43, [59, 62, 66, 69], [[.5,79,1],[1.5,83,.5],[2,86,1.5]]),
+      G(47, [57, 62, 66, 71], [[0,83,1],[1,81,.5],[1.5,79,1],[3,81,1]]),
+      G(48, [59, 64, 67, 74], [[.5,76,1],[1.5,79,.5],[2,83,2]]),
+      G(50, [54, 59, 64, 69], [[0,81,1.5],[2,79,.5],[2.5,76,1],[3.5,74,.5]]),
+      G(40, [55, 59, 62, 66], [[.5,79,1],[1.5,83,1],[2.5,86,1.5]]),
+      G(45, [55, 60, 64, 71], [[0,88,1.5],[1.5,86,.5],[2,83,1],[3,81,1]]),
+      G(48, [59, 64, 66, 71], [[.5,79,1],[1.5,78,.5],[2,76,1],[3,79,1]]),
+      G(50, [57, 60, 62, 67], [[0,81,1],[1,79,.5],[2,74,2]], [93, 91, 88, 86, 83]),
+      G(43, [62, 66, 69, 74], [[0,86,1],[1,83,.5],[1.5,79,.5],[2,83,1],[3,86,1]]),
+      G(40, [55, 59, 62, 67], [[0,88,1],[1,86,.5],[1.5,83,.5],[2,79,1.5],[3.5,81,.5]]),
+      G(48, [59, 64, 67, 74], [[0,83,1],[1,86,1],[2,88,1.5],[3.5,86,.5]]),
+      G(45, [55, 60, 64, 71], [[0,88,1],[1,83,1],[2,81,1],[3,79,1]]),
+      G(47, [57, 62, 66, 71], [[.5,83,.5],[1,86,1],[2,81,1.5],[3.5,79,.5]]),
+      G(40, [55, 59, 62, 66], [[0,83,1],[1,79,1],[2,76,1],[3,79,1]]),
+      G(45, [55, 60, 64, 67], [[0,81,1],[1,79,.5],[1.5,76,.5],[2,74,2]]),
+      G(50, [54, 60, 64, 71], [[0,78,1],[1,81,1],[2,86,2]], [95, 93, 91, 88, 86])
+    ];
+
+    const env = (g, t, peak, att, dec) => {
       g.gain.setValueAtTime(0.0001, t);
-      g.gain.linearRampToValueAtTime(vel, t + 0.006);
-      g.gain.exponentialRampToValueAtTime(0.0006, t + 2.6);
-      o1.connect(g); o2.connect(g2); g2.connect(g); g.connect(music);
-      o1.start(t); o2.start(t); o1.stop(t + 2.7); o2.stop(t + 2.7);
+      g.gain.linearRampToValueAtTime(peak, t + att);
+      g.gain.exponentialRampToValueAtTime(0.0005, t + att + dec);
     };
-    const chimeAt = (f, t) => {
+    const osc = (t, f, type, peak, att, dec, dest) => {
       const o = ctx.createOscillator(), g = ctx.createGain();
-      o.type = 'sine'; o.frequency.value = f;
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.linearRampToValueAtTime(0.05, t + 0.01);
-      g.gain.exponentialRampToValueAtTime(0.0005, t + 3.2);
-      o.connect(g); g.connect(music); o.start(t); o.stop(t + 3.3);
+      o.type = type; o.frequency.value = f; env(g, t, peak, att, dec);
+      o.connect(g); g.connect(dest); o.start(t); o.stop(t + att + dec + 0.05);
     };
-    const BEAT = 0.8;
-    let beat = 0, nextT = now + 0.05;
-    const tick = () => {
-      if (!audioCtx || audioCtx !== ctx) return;
-      while (nextT < ctx.currentTime + 0.7) {
-        const ci = Math.floor(beat / 10) % 4;
-        pluck(FM.arp[ci][FM.pat[beat % FM.pat.length]], nextT, 0.16 * (0.82 + 0.18 * Math.sin(beat * 1.7)));
-        if (beat % 5 === 1) chimeAt(FM.chime[Math.floor(beat / 5) % 8], nextT + 0.45);
-        beat = (beat + 1) % 40;
-        nextT += BEAT;
+    const tine = (t, m, len, vel) => {
+      const f = hz(m), dec = Math.min(3, len * BEAT * 1.1 + 1.2);
+      osc(t, f, 'sine', vel, 0.006, dec, rbus);
+      osc(t, f * 2, 'sine', vel * 0.22, 0.004, dec * 0.35, rbus);
+      osc(t, f * 5, 'sine', vel * 0.05, 0.003, 0.14, rbus);
+    };
+    const kalimba = (t, m, len, vel) => {
+      const f = hz(m), dec = Math.min(2.8, 1 + len * BEAT);
+      osc(t, f, 'sine', vel, 0.004, dec, music);
+      osc(t, f * 2, 'sine', vel * 0.18, 0.003, dec * 0.4, music);
+      osc(t, f * 5.4, 'sine', vel * 0.06, 0.002, 0.18, music);
+    };
+    const bass = (t, m, len, vel) => {
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 320; lp.connect(dry);
+      osc(t, hz(m), 'sine', vel, 0.012, len * BEAT + 0.4, lp);
+      osc(t, hz(m) * 2, 'triangle', vel * 0.12, 0.012, len * BEAT * 0.6, lp);
+    };
+    const pad = (t, notes, k) => {
+      const g = ctx.createGain(), lp = ctx.createBiquadFilter();
+      lp.type = 'lowpass'; lp.frequency.value = 1400; lp.connect(g); g.connect(music);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.02 * k, t + 0.8);
+      g.gain.setValueAtTime(0.02 * k, t + CH - 0.2);
+      g.gain.linearRampToValueAtTime(0.0001, t + CH + 1.2);
+      notes.forEach((m, i) => {
+        const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = hz(m); o.detune.value = i % 2 ? 4 : -4;
+        o.connect(lp); o.start(t); o.stop(t + CH + 1.3);
+      });
+    };
+    const kick = (t, vel) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(110, t); o.frequency.exponentialRampToValueAtTime(48, t + 0.14);
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(vel, t + 0.005); g.gain.exponentialRampToValueAtTime(0.0005, t + 0.26);
+      o.connect(g); g.connect(dry); o.start(t); o.stop(t + 0.3);
+    };
+    const noise = (t, freq, type, q, vel, dec) => {
+      const src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
+      src.buffer = hb; f.type = type; f.frequency.value = freq; f.Q.value = q;
+      env(g, t, vel, 0.004, dec);
+      src.connect(f); f.connect(g); g.connect(dry); src.start(t, Math.random() * 0.5); src.stop(t + dec + 0.05);
+    };
+    const chirp = (t, pan) => {
+      const o = ctx.createOscillator(), g = ctx.createGain(), f0 = 2700 + Math.random() * 1500;
+      o.type = 'sine'; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f0 * 1.28, t + 0.07);
+      env(g, t, 0.011, 0.012, 0.08);
+      o.connect(g);
+      if (ctx.createStereoPanner) { const pn = ctx.createStereoPanner(); pn.pan.value = pan; g.connect(pn); pn.connect(music); } else g.connect(music);
+      o.start(t); o.stop(t + 0.12);
+    };
+
+    const playChord = (i, T) => {
+      const c = SONG[i % SONG.length], k = 0.92 + 0.08 * Math.sin(i * 0.8);
+      pad(T, c.rh.slice(1), k);
+      // Rhodes: rải nhẹ, một nhịp đầu dài, một nhịp lệch (syncopation)
+      c.rh.forEach((m, n) => tine(T + n * 0.022, m, 3.2, 0.06 * k * (1 - n * 0.06)));
+      c.rh.slice(1).forEach((m, n) => tine(T + sw(2.5) * BEAT + n * 0.02, m, 1.2, 0.04 * k));
+      bass(T, c.bass, 1.6, 0.17 * k);
+      bass(T + sw(2.5) * BEAT, c.bass + 7, 1, 0.1 * k);
+      // Trống chổi quét rất khẽ
+      kick(T, 0.1 * k); kick(T + sw(2.5) * BEAT, 0.06 * k);
+      noise(T + BEAT, 2200, 'bandpass', 1, 0.03, 0.16); noise(T + 3 * BEAT, 2200, 'bandpass', 1, 0.03, 0.16);
+      for (let n = 0; n < 8; n++) noise(T + sw(n * 0.5) * BEAT, 7800, 'highpass', 0.7, n % 2 ? 0.006 : 0.011, 0.03);
+      c.mel.forEach(([b, m, len]) => kalimba(T + sw(b) * BEAT + (Math.random() - 0.5) * 0.01, m, len, 0.085 * k * (0.9 + Math.random() * 0.2)));
+      if (c.extra) c.extra.forEach((m, j) => osc(T + sw(2.5) * BEAT + j * 0.1, hz(m), 'sine', 0.02, 0.004, 1.4, music));
+      if (Math.random() < 0.3) {
+        const n = 2 + Math.floor(Math.random() * 3), t0 = T + (0.3 + Math.random() * 2.4) * BEAT, pan = Math.random() * 1.2 - 0.6;
+        for (let j = 0; j < n; j++) chirp(t0 + j * 0.12, pan);
       }
     };
+    let idx = 0, nextT = now + 0.2;
+    const tick = () => {
+      if (!audioCtx || audioCtx !== ctx) return;
+      while (nextT < ctx.currentTime + 1.2) { playChord(idx, nextT); idx++; nextT += CH; }
+    };
     tick();
-    const timer = setInterval(tick, 200);
+    const timer = setInterval(tick, 250);
     return {
       master, oscs: [],
-      lfo: { stop() { clearInterval(timer); } },
-      windSrc: { stop() {} }
+      lfo: { stop() { clearInterval(timer); try { l1.stop(); l2.stop(); trem.stop(); } catch (e) {} } },
+      windSrc: { stop() { try { stream.stop(); } catch (e) {} } }
     };
   }
   let coolHtmlAudio = null;
@@ -5384,7 +5466,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
 
   function syncSoundButtons() {
     $('#soundBtn').classList.toggle('on', soundOn);
-    $('#soundBtn').textContent = '♫';
+    $('#soundBtn').textContent = '♪';
     $('#soundBtn').setAttribute('aria-label', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
     $('#soundBtn').setAttribute('title', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
     $('#soundBtn').setAttribute('aria-pressed', String(soundOn));
@@ -5392,7 +5474,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     const rBtn = $('#realmSoundBtn');
     if (rBtn) {
       rBtn.classList.toggle('on', soundOn);
-      rBtn.textContent = '♫';
+      rBtn.textContent = '♪';
       rBtn.setAttribute('aria-label', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
       rBtn.setAttribute('title', soundOn ? 'Tắt âm thanh' : 'Bật âm thanh');
       rBtn.setAttribute('aria-pressed', String(soundOn));
@@ -5451,41 +5533,6 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
       await unlockAudio();
       if (!coolMusicOn) startMysticAmbience();
     }
-  });
-
-  let tabBeforeCopyright = null;
-  $('#copyrightBtn').addEventListener('click', async () => {
-    const copyrightView = $('#view-copyright');
-    const isOpen = copyrightView.classList.contains('active');
-
-    if (isOpen) {
-      // Tắt chế độ xem Bản quyền và quay lại tab trước đó.
-      copyrightView.classList.remove('active');
-      $('#copyrightBtn').setAttribute('aria-pressed', 'false');
-      const restoreTab = tabBeforeCopyright || $('.tab[data-view="release"]');
-      $$('.tab').forEach(x => {
-        const selected = x === restoreTab;
-        x.classList.toggle('active', selected);
-        x.setAttribute('aria-selected', String(selected));
-      });
-      $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-' + restoreTab.dataset.view));
-      tabBeforeCopyright = null;
-      window.scrollTo({ top: 0 });
-      return;
-    }
-
-    tabBeforeCopyright = $('.tab.active');
-    await unlockAudio();
-    stopCoolMusic();
-    if (soundOn) startMysticAmbience();
-    $$('.tab').forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
-    $$('.view').forEach(x => x.classList.toggle('active', x.id === 'view-copyright'));
-    $('#copyrightBtn').setAttribute('aria-pressed', 'true');
-    window.scrollTo({ top: 0 });
-  });
-  $$('#crTabs button').forEach(b => b.onclick = () => {
-    $$('#crTabs button').forEach(x => x.classList.toggle('sel', x === b));
-    $$('.cr-lang').forEach(x => x.classList.toggle('on', x.id === b.dataset.l));
   });
 
   $('#reopenRealmBtn').addEventListener('click', openRealmScreen);
@@ -5670,7 +5717,7 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
     for (let i = 0; i < 3; i++) {
       const r = document.createElement('span');
       r.className = 'rune';
-      r.textContent = 'ᚦ';
+      r.textContent = 'ᚺ';
       r.style.left = runeCoords[i].left;
       r.style.top = runeCoords[i].top;
       r.style.setProperty('--r', ((i - 1) * -6) + 'deg');
@@ -7107,26 +7154,162 @@ html[data-theme="night"] .space-clean-sub{color:#d6c6ac}
   })();
 })();
 </script>
+
+<style id="herbal-skin">
+/* Giao diện sáng — Thảo mộc tâm linh: xanh xô thơm, kem lá, vòng hoa thảo dược, hương trầm */
+html:not([data-theme="night"]):not([data-skin="aura"]) #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 50% 16%,rgba(255,254,244,.98),rgba(238,244,222,.9) 46%,rgba(206,222,176,.96) 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) #amb:before{content:"";position:absolute;left:50%;top:40%;width:min(125vw,860px);aspect-ratio:1;margin-left:calc(min(125vw,860px)/-2);margin-top:calc(min(125vw,860px)/-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%234f7a3d' stroke-width='.8'%3E%3Ccircle cx='120' cy='120' r='114'/%3E%3Ccircle cx='120' cy='120' r='106' stroke-dasharray='1.5 4'/%3E%3Ccircle cx='120' cy='120' r='34'/%3E%3Ccircle cx='120' cy='120' r='5'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(0 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(15 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(30 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(45 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(60 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(75 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(90 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(105 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(120 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(135 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(150 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(165 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(180 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(195 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(210 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(225 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(240 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(255 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(270 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(285 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(300 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(315 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(330 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(345 120 120)'/%3E%3Ccircle cx='154.0' cy='120.0' r='7'/%3E%3Ccircle cx='137.0' cy='149.4' r='7'/%3E%3Ccircle cx='103.0' cy='149.4' r='7'/%3E%3Ccircle cx='86.0' cy='120.0' r='7'/%3E%3Ccircle cx='103.0' cy='90.6' r='7'/%3E%3Ccircle cx='137.0' cy='90.6' r='7'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.3;animation:herbSpin 260s linear infinite}
+html:not([data-theme="night"]):not([data-skin="aura"]) .title-screen{background:radial-gradient(circle at 50% 24%,rgba(255,254,246,.96),rgba(228,238,206,.95) 62%,rgba(196,214,160,.98))}
+html:not([data-theme="night"]):not([data-skin="aura"]) .realm-card{border-color:rgba(86,120,64,.45);background:radial-gradient(ellipse at 18% 12%,#fefff8,#eef4dc 58%,#d5e2b8 100%),repeating-linear-gradient(14deg,transparent 0 24px,rgba(70,105,50,.05) 24px 25px)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .mast h1,html:not([data-theme="night"]):not([data-skin="aura"]) .stage-title{background:linear-gradient(90deg,#3f5f2e,#8c7524 50%,#3f5f2e);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:auraShine 12s linear infinite}
+html:not([data-theme="night"]):not([data-skin="aura"]) .mast:after{content:"❦  ✿  ❦";display:block;margin-top:10px;font-size:13px;letter-spacing:.5em;text-indent:.5em;color:#6b8a4c;opacity:.9}
+html:not([data-theme="night"]):not([data-skin="aura"]) .sigil{color:#6b7f2a}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab.active,html:not([data-theme="night"]):not([data-skin="aura"]) .sound.on,html:not([data-theme="night"]):not([data-skin="aura"]) .paper-options button.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .choice.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .recipient.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .target-chip.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .oil-chip.selected{background:linear-gradient(135deg,#7d9a5e,#4e6c3a);color:#fffef8;border-color:#42602f;box-shadow:0 8px 20px rgba(60,90,40,.28)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab,html:not([data-theme="night"]):not([data-skin="aura"]) .theme-btn{border-color:rgba(70,102,52,.4)}
+@keyframes herbSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html:not([data-theme="night"]):not([data-skin="aura"]) #amb:before,html:not([data-theme="night"]):not([data-skin="aura"]) .mast h1,html:not([data-theme="night"]):not([data-skin="aura"]) .stage-title{animation:none}}
+
+/* Trang Hướng dẫn — thảo mộc */
+html:not([data-aura-guide]) #nt{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 50% 8%,#fcfdf5,#eaf0da 50%,#cfdcb9);color:#1f2d1a}
+html:not([data-aura-guide]) #nt .bar{color:#43563a}
+html:not([data-aura-guide]) #nt .x{border-color:rgba(70,102,52,.4);background:#fdfef8;color:#4e6c3a}
+html:not([data-aura-guide]) #nt h1{background:linear-gradient(90deg,#3f5f2e,#8c7524 50%,#3f5f2e);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:auraShine 12s linear infinite}
+html:not([data-aura-guide]) #nt .ru{color:#6b7f2a}
+html:not([data-aura-guide]) #nt .ru:after{content:"❦  ✿  ❦";display:block;margin-top:6px;font:400 13px 'Be Vietnam Pro',system-ui,sans-serif;letter-spacing:.5em;text-indent:.5em;color:#6b8a4c}
+html:not([data-aura-guide]) #nt .lead,html:not([data-aura-guide]) #nt .breath small,html:not([data-aura-guide]) #nt .ft,html:not([data-aura-guide]) #nt .note{color:#43563a}
+html:not([data-aura-guide]) #nt .tb button{border-color:rgba(70,102,52,.35);background:#fdfef8;color:#43563a}
+html:not([data-aura-guide]) #nt .tb button.on{background:linear-gradient(135deg,#7d9a5e,#4e6c3a);color:#fffef8;border-color:#42602f}
+html:not([data-aura-guide]) #nt .cd{background:#fdfef8;border-color:rgba(70,102,52,.3);box-shadow:0 12px 30px rgba(40,64,30,.12)}
+html:not([data-aura-guide]) #nt h2,html:not([data-aura-guide]) #nt p,html:not([data-aura-guide]) #nt li{color:#1f2d1a}
+html:not([data-aura-guide]) #nt .when,html:not([data-aura-guide]) #nt h3{color:#5b7a3a}
+html:not([data-aura-guide]) #nt .vow{border-left-color:#7d9a5e;background:#edf3dd}
+html:not([data-aura-guide]) #nt .note{background:#edf3dd;border-color:rgba(70,102,52,.35)}
+html:not([data-aura-guide]) #nt .chk input{accent-color:#4e6c3a}
+html:not([data-aura-guide]) #nt a{color:#4e6c3a}
+html:not([data-aura-guide]) #nt .orb{background:radial-gradient(circle,#e8f3cf,#7d9a5e);box-shadow:0 0 30px rgba(100,140,70,.5)}
+@media (prefers-reduced-motion:reduce){html:not([data-aura-guide]) #nt h1{animation:none}}
+
+html:not([data-theme="night"]):not([data-skin="aura"]){--bg-top:#f8f9ee;--bg-mid:#eaf0da;--bg-low:#d4e0bd;--surface-strong:#fdfef8;--surface-soft:#edf3dd;--ink:#1f2d1a;--ink-muted:#43563a;
+--gold:#8c7524;--gold-bright:#b79a3a;--gold-soft:rgba(140,117,36,.16)}
+html:not([data-theme="night"]):not([data-skin="aura"]) #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.92),transparent 55%),linear-gradient(180deg,#F8F9EE 0%,#E9F0D8 55%,#D1DFB8 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-release #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.9),transparent 55%),linear-gradient(180deg,#F8F6E6 0%,#E6EACB 55%,#CAD8A6 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-letter #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.9),transparent 55%),linear-gradient(180deg,#FBF9E2 0%,#EDEBB6 55%,#D3D98E 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-purify #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.9),transparent 55%),linear-gradient(180deg,#EAF6EF 0%,#C5E2D5 55%,#9DC1A2 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-cut #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.9),transparent 55%),linear-gradient(180deg,#F2F1F8 0%,#D7D8E8 55%,#C3CFC1 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-recharge #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(ellipse at 50% 0%,rgba(255,255,250,.9),transparent 55%),linear-gradient(180deg,#E4EBD3 0%,#B9CC9C 55%,#8FAA70 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab.active,html:not([data-theme="night"]):not([data-skin="aura"]) .primary{background:linear-gradient(135deg,#7d9a5e,#4e6c3a);color:#fffef8;border-color:#42602f;box-shadow:0 8px 20px rgba(60,90,40,.28)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab:not(.active),html:not([data-theme="night"]):not([data-skin="aura"]) .secondary,html:not([data-theme="night"]):not([data-skin="aura"]) .subtab:not(.active),html:not([data-theme="night"]):not([data-skin="aura"]) .recipient:not(.selected),html:not([data-theme="night"]):not([data-skin="aura"]) .paper-options button:not(.selected),html:not([data-theme="night"]):not([data-skin="aura"]) .choice:not(.selected){border:1px solid transparent;background:linear-gradient(#FFFFFF,#FFFFFF) padding-box,linear-gradient(135deg,#9bb67a,#dfe8c8 55%,#6f8f55) border-box}
+html:not([data-theme="night"]):not([data-skin="aura"]) .title-screen{background:radial-gradient(circle at 50% 24%,rgba(255,254,246,.96),rgba(228,238,206,.95) 62%,rgba(196,214,160,.98))}
+
+/* ===== Thảo mộc — phong cảnh thiên nhiên: nắng ban mai, sương mát, đồi cây ===== */
+html:not([data-theme="night"]):not([data-skin="aura"]) #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 18% -4%,rgba(255,238,170,.75),transparent 46%),radial-gradient(ellipse at 88% 2%,rgba(190,238,222,.6),transparent 52%),linear-gradient(180deg,#F3F8DE 0%,#DDEBB4 52%,#B5D58C 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-release #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 18% -4%,rgba(255,238,170,.75),transparent 46%),radial-gradient(ellipse at 88% 2%,rgba(190,238,222,.6),transparent 52%),linear-gradient(180deg,#F3F8DE 0%,#DDEBB4 52%,#B5D58C 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-letter #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 50% -6%,rgba(255,240,160,.85),transparent 50%),radial-gradient(ellipse at 88% 2%,rgba(190,238,222,.6),transparent 52%),linear-gradient(180deg,#FFF9DD 0%,#F0EFA6 52%,#C9DC83 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-purify #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 18% -4%,rgba(255,250,215,.6),transparent 44%),radial-gradient(ellipse at 86% 4%,rgba(120,210,225,.5),transparent 55%),linear-gradient(180deg,#E6F7F1 0%,#BFE6DA 52%,#8FCFB5 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-cut #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 16% -4%,rgba(255,244,214,.55),transparent 44%),radial-gradient(ellipse at 86% 4%,rgba(196,170,235,.5),transparent 55%),linear-gradient(180deg,#F0EEF8 0%,#CFD3E8 52%,#A9C4B5 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) body#appBody.vw-recharge #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 18% -4%,rgba(255,238,170,.75),transparent 46%),radial-gradient(ellipse at 88% 2%,rgba(170,230,190,.5),transparent 52%),linear-gradient(180deg,#E2F0CE 0%,#A9CF8A 52%,#6FA860 100%)}
+html:not([data-theme="night"]):not([data-skin="aura"]) #amb:after{content:"";position:absolute;left:0;right:0;top:auto;bottom:0;height:36vh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='none'%3E%3Cpath d='M0 120C60 80 110 100 170 85C240 66 300 100 400 70V200H0Z' fill='rgba(150,190,120,.38)'/%3E%3Cpath d='M0 150C70 118 130 140 200 124C270 108 330 138 400 118V200H0Z' fill='rgba(104,160,86,.4)'/%3E%3Cg fill='rgba(46,108,66,.34)'%3E%3Cpath d='M44 140l8-26 8 26zM60 142l7-22 7 22zM322 128l8-26 8 26zM338 130l6-20 6 20z'/%3E%3C/g%3E%3Cpath d='M0 178C80 156 150 172 230 160C300 150 350 170 400 158V200H0Z' fill='rgba(58,120,66,.4)'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;opacity:1;mix-blend-mode:normal;pointer-events:none;animation:none}
+html:not([data-theme="night"]):not([data-skin="aura"]) .mast h1,html:not([data-theme="night"]):not([data-skin="aura"]) .stage-title{background:linear-gradient(90deg,#2f6b3a,#7aa63a 28%,#d1a93a 52%,#3a9a8a 78%,#2f6b3a);background-size:220% auto;-webkit-background-clip:text;background-clip:text}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab.active,html:not([data-theme="night"]):not([data-skin="aura"]) .primary,html:not([data-theme="night"]):not([data-skin="aura"]) .sound.on,html:not([data-theme="night"]):not([data-skin="aura"]) .paper-options button.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .choice.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .recipient.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .target-chip.selected,html:not([data-theme="night"]):not([data-skin="aura"]) .oil-chip.selected{background:linear-gradient(135deg,#a4cb6e,#4f8a3f 55%,#2f6b3a);color:#fffef6;border-color:#2f6b3a;box-shadow:0 8px 20px rgba(47,107,58,.3)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .tab:not(.active),html:not([data-theme="night"]):not([data-skin="aura"]) .secondary,html:not([data-theme="night"]):not([data-skin="aura"]) .subtab:not(.active),html:not([data-theme="night"]):not([data-skin="aura"]) .recipient:not(.selected),html:not([data-theme="night"]):not([data-skin="aura"]) .paper-options button:not(.selected),html:not([data-theme="night"]):not([data-skin="aura"]) .choice:not(.selected){background:linear-gradient(#FFFFFF,#FCFFF6) padding-box,linear-gradient(135deg,#b6d77c,#f1e9a8 50%,#7fc4a8) border-box}
+html:not([data-theme="night"]):not([data-skin="aura"]) .realm-card{background:radial-gradient(ellipse at 18% 12%,#fffff6,#eef6d4 58%,#cfe4a8 100%),repeating-linear-gradient(14deg,transparent 0 24px,rgba(70,125,50,.05) 24px 25px)}
+html:not([data-theme="night"]):not([data-skin="aura"]) .title-screen{background:radial-gradient(circle at 18% 0%,rgba(255,240,176,.8),transparent 46%),radial-gradient(circle at 50% 24%,rgba(255,254,246,.96),rgba(222,238,196,.95) 62%,rgba(174,208,140,.98))}
+html:not([data-aura-guide]) #nt{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170' viewBox='0 0 170 170' fill='rgba(120,160,95,.12)' stroke='rgba(80,120,60,.2)' stroke-width='1' stroke-linecap='round'%3E%3Cpath d='M22 150C40 112 62 78 104 30' fill='none'/%3E%3Cellipse cx='27' cy='126' rx='3.6' ry='8' transform='rotate(-35 27 126)'/%3E%3Cellipse cx='41' cy='131' rx='3.6' ry='8' transform='rotate(50 41 131)'/%3E%3Cellipse cx='41' cy='104' rx='3.6' ry='8' transform='rotate(-35 41 104)'/%3E%3Cellipse cx='55' cy='109' rx='3.6' ry='8' transform='rotate(50 55 109)'/%3E%3Cellipse cx='55' cy='84' rx='3.6' ry='8' transform='rotate(-35 55 84)'/%3E%3Cellipse cx='69' cy='89' rx='3.6' ry='8' transform='rotate(50 69 89)'/%3E%3Cellipse cx='71' cy='62' rx='3.6' ry='8' transform='rotate(-35 71 62)'/%3E%3Cellipse cx='85' cy='67' rx='3.6' ry='8' transform='rotate(50 85 67)'/%3E%3Cellipse cx='87' cy='42' rx='3.6' ry='8' transform='rotate(-35 87 42)'/%3E%3Cellipse cx='101' cy='47' rx='3.6' ry='8' transform='rotate(50 101 47)'/%3E%3Cellipse cx='107' cy='24' rx='3.4' ry='8' transform='rotate(35 107 24)'/%3E%3Cpath d='M120 160C132 142 144 128 160 112' fill='none'/%3E%3Cellipse cx='132' cy='146' rx='3' ry='6.5' transform='rotate(-30 132 146)'/%3E%3Cellipse cx='146' cy='132' rx='3' ry='6.5' transform='rotate(-30 146 132)'/%3E%3Ccircle cx='160' cy='112' r='3'/%3E%3C/svg%3E") 0 0/170px 170px,radial-gradient(circle at 18% -4%,rgba(255,238,170,.75),transparent 46%),radial-gradient(ellipse at 88% 2%,rgba(190,238,222,.6),transparent 52%),linear-gradient(180deg,#F3F8DE 0%,#DDEBB4 52%,#B5D58C 100%)}
+html:not([data-aura-guide]) #nt:after{content:"";position:fixed;left:0;right:0;bottom:0;height:30vh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='none'%3E%3Cpath d='M0 120C60 80 110 100 170 85C240 66 300 100 400 70V200H0Z' fill='rgba(150,190,120,.38)'/%3E%3Cpath d='M0 150C70 118 130 140 200 124C270 108 330 138 400 118V200H0Z' fill='rgba(104,160,86,.4)'/%3E%3Cg fill='rgba(46,108,66,.34)'%3E%3Cpath d='M44 140l8-26 8 26zM60 142l7-22 7 22zM322 128l8-26 8 26zM338 130l6-20 6 20z'/%3E%3C/g%3E%3Cpath d='M0 178C80 156 150 172 230 160C300 150 350 170 400 158V200H0Z' fill='rgba(58,120,66,.4)'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
+html:not([data-aura-guide]) #nt .w{position:relative;z-index:1}
+html:not([data-aura-guide]) #nt h1{background:linear-gradient(90deg,#2f6b3a,#7aa63a 28%,#d1a93a 52%,#3a9a8a 78%,#2f6b3a);background-size:220% auto;-webkit-background-clip:text;background-clip:text}
+html:not([data-aura-guide]) #nt .tb button.on{background:linear-gradient(135deg,#a4cb6e,#4f8a3f 55%,#2f6b3a);border-color:#2f6b3a}
+</style>
+<style id="night-forest-skin">
+/* Giao diện tối của tab IV — Rừng đêm: gradient lục bảo, chàm, ánh trăng */
+html[data-theme="night"]:not([data-skin="aura"]){color-scheme:dark;--bg-top:#0f1b38;--bg-mid:#10304a;--bg-low:#10332c;--surface:rgba(20,44,66,.84);--surface-strong:#16304a;--surface-soft:#1c3b52;
+--ink:#eaf6ef;--ink-muted:#bcd6cc;--ink-faint:#90b3a8;--gold:#e8cf8f;--gold-bright:#f6e0a6;--gold-soft:rgba(232,207,143,.18);
+--border:rgba(160,215,195,.28);--border-strong:rgba(232,207,143,.5);--shadow-soft:0 12px 30px rgba(2,10,20,.5);--shadow-card:0 18px 46px rgba(2,10,20,.58),0 0 34px rgba(80,190,160,.1)}
+html[data-theme="night"]:not([data-skin="aura"]) #amb{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='none'%3E%3Cpath d='M0 120C60 80 110 100 170 85C240 66 300 100 400 70V200H0Z' fill='rgba(40,110,110,.34)'/%3E%3Cpath d='M0 150C70 118 130 140 200 124C270 108 330 138 400 118V200H0Z' fill='rgba(24,84,86,.5)'/%3E%3Cg fill='rgba(8,40,48,.55)'%3E%3Cpath d='M44 140l8-26 8 26zM60 142l7-22 7 22zM322 128l8-26 8 26zM338 130l6-20 6 20z'/%3E%3C/g%3E%3Cpath d='M0 178C80 156 150 172 230 160C300 150 350 170 400 158V200H0Z' fill='rgba(10,48,52,.7)'/%3E%3C/svg%3E") bottom/100% 36vh no-repeat,radial-gradient(circle at 82% 7%,rgba(214,230,255,.4),transparent 22%),radial-gradient(ellipse at 14% 0%,rgba(70,200,170,.3),transparent 55%),radial-gradient(ellipse at 50% 42%,rgba(130,100,210,.2),transparent 60%),linear-gradient(180deg,#101a3c 0%,#10304a 50%,#0f3a33 100%)}
+html[data-theme="night"]:not([data-skin="aura"]) #amb:before{content:"";position:absolute;left:50%;top:40%;width:min(125vw,860px);aspect-ratio:1;margin-left:calc(min(125vw,860px)/-2);margin-top:calc(min(125vw,860px)/-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%23a9e0cc' stroke-width='.8'%3E%3Ccircle cx='120' cy='120' r='114'/%3E%3Ccircle cx='120' cy='120' r='106' stroke-dasharray='1.5 4'/%3E%3Ccircle cx='120' cy='120' r='34'/%3E%3Ccircle cx='120' cy='120' r='5'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(0 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(15 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(30 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(45 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(60 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(75 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(90 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(105 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(120 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(135 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(150 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(165 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(180 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(195 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(210 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(225 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(240 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(255 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(270 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(285 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(300 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(315 120 120)'/%3E%3Cellipse cx='120' cy='58' rx='9' ry='22' transform='rotate(330 120 120)'/%3E%3Cellipse cx='120' cy='40' rx='4.5' ry='11' transform='rotate(345 120 120)'/%3E%3Ccircle cx='154.0' cy='120.0' r='7'/%3E%3Ccircle cx='137.0' cy='149.4' r='7'/%3E%3Ccircle cx='103.0' cy='149.4' r='7'/%3E%3Ccircle cx='86.0' cy='120.0' r='7'/%3E%3Ccircle cx='103.0' cy='90.6' r='7'/%3E%3Ccircle cx='137.0' cy='90.6' r='7'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.2;animation:herbSpin 260s linear infinite}
+html[data-theme="night"]:not([data-skin="aura"]) .mast h1,html[data-theme="night"]:not([data-skin="aura"]) .stage-title{background:linear-gradient(90deg,#f6e0a6,#a9e8d2 35%,#bcd0ff 65%,#f6e0a6);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 12px rgba(120,220,190,.35));animation:auraShine 12s linear infinite}
+html[data-theme="night"]:not([data-skin="aura"]) .mast:after{content:"❦  ✿  ❦";display:block;margin-top:10px;font-size:13px;letter-spacing:.5em;text-indent:.5em;color:#a9e0cc;opacity:.9}
+html[data-theme="night"]:not([data-skin="aura"]) .sigil{color:#e8cf8f;text-shadow:0 0 12px rgba(232,207,143,.5)}
+html[data-theme="night"]:not([data-skin="aura"]) .tab:not(.active),html[data-theme="night"]:not([data-skin="aura"]) .secondary{background:rgba(22,48,70,.72);border:1px solid rgba(160,215,195,.36);color:#bcd6cc}
+html[data-theme="night"]:not([data-skin="aura"]) .tab.active,html[data-theme="night"]:not([data-skin="aura"]) .primary,html[data-theme="night"]:not([data-skin="aura"]) .sound.on,html[data-theme="night"]:not([data-skin="aura"]) .choice.selected,html[data-theme="night"]:not([data-skin="aura"]) .recipient.selected,html[data-theme="night"]:not([data-skin="aura"]) .target-chip.selected,html[data-theme="night"]:not([data-skin="aura"]) .oil-chip.selected,html[data-theme="night"]:not([data-skin="aura"]) .paper-options button.selected{background:linear-gradient(135deg,#6fd0a8,#2f9a82 55%,#1f6e68);color:#f4fff8;border:1px solid #8fe0c0;box-shadow:0 8px 22px rgba(40,160,130,.32)}
+html[data-theme="night"]:not([data-skin="aura"]) .top .top-tools>button,html[data-theme="night"]:not([data-skin="aura"]) .top .sound,html[data-theme="night"]:not([data-skin="aura"]) .top .space-clean-btn{box-shadow:0 0 12px rgba(80,200,170,.22)}
+html[data-theme="night"]:not([data-skin="aura"]) .about-foot{color:#bcd6cc;text-shadow:0 0 10px rgba(120,220,190,.35)}
+@media (prefers-reduced-motion:reduce){html[data-theme="night"]:not([data-skin="aura"]) #amb:before,html[data-theme="night"]:not([data-skin="aura"]) .mast h1,html[data-theme="night"]:not([data-skin="aura"]) .stage-title{animation:none}}
+</style>
+<style id="aura-skin">
+/* Giao diện Linh Quang (sáng): ngọc trai – oải hương, cực quang pastel, hình học thiêng liêng */
+html[data-skin="aura"]{--bg-top:#fbf8ff;--bg-mid:#f1eafd;--bg-low:#e3d9f8;--surface:rgba(255,253,255,.92);--surface-strong:#fffeff;--surface-soft:#f3ecff;
+--ink:#2a1a48;--ink-muted:#58437f;--ink-faint:#7a66a3;--gold:#9a6a1e;--gold-bright:#c9953a;--gold-soft:rgba(168,120,40,.16);
+--border:rgba(120,90,180,.28);--border-strong:rgba(110,76,170,.45);--shadow-soft:0 12px 30px rgba(80,50,140,.12);--shadow-card:0 18px 44px rgba(70,40,130,.16)}
+html[data-skin="aura"] #amb{background:radial-gradient(circle,rgba(201,149,58,.5) 0 1.2px,transparent 1.7px) 0 0/90px 90px,radial-gradient(circle,rgba(140,100,210,.4) 0 1px,transparent 1.5px) 45px 30px/130px 130px,radial-gradient(circle at 50% 30%,rgba(255,255,255,.95),transparent 42%),radial-gradient(ellipse 85% 42% at 15% 0%,rgba(150,236,222,.5),transparent 62%),radial-gradient(ellipse 80% 46% at 90% 6%,rgba(255,176,226,.45),transparent 62%),radial-gradient(circle at 50% 108%,rgba(255,222,150,.55),transparent 55%),linear-gradient(#fbf8ff,#efe6fd 55%,#e2d4f8)}
+html[data-skin="aura"] #amb:before{content:"";position:absolute;left:50%;top:40%;width:min(125vw,860px);aspect-ratio:1;margin-left:calc(min(125vw,860px)/-2);margin-top:calc(min(125vw,860px)/-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%237f5bc8' stroke-width='.6'%3E%3Ccircle cx='120' cy='120' r='112'/%3E%3Ccircle cx='120' cy='120' r='104' stroke-dasharray='2 4'/%3E%3Ccircle cx='120' cy='120' r='36'/%3E%3Ccircle cx='156' cy='120' r='36'/%3E%3Ccircle cx='138' cy='151.2' r='36'/%3E%3Ccircle cx='102' cy='151.2' r='36'/%3E%3Ccircle cx='84' cy='120' r='36'/%3E%3Ccircle cx='102' cy='88.8' r='36'/%3E%3Ccircle cx='138' cy='88.8' r='36'/%3E%3Ccircle cx='192' cy='120' r='36'/%3E%3Ccircle cx='156' cy='182.4' r='36'/%3E%3Ccircle cx='84' cy='182.4' r='36'/%3E%3Ccircle cx='48' cy='120' r='36'/%3E%3Ccircle cx='84' cy='57.6' r='36'/%3E%3Ccircle cx='156' cy='57.6' r='36'/%3E%3Cpath d='M120 20L206.6 170H33.4ZM120 220L33.4 70H206.6Z'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.24;animation:auraSpin 220s linear infinite}
+html[data-skin="aura"] .title-screen{background:radial-gradient(circle at 50% 24%,rgba(255,255,255,.97),rgba(238,228,252,.96) 62%,rgba(224,210,248,.98))}
+html[data-skin="aura"] .realm-card{background:radial-gradient(ellipse at 18% 12%,#ffffff,#f5eeff 58%,#e8dcfa 100%);border-color:rgba(150,110,210,.45);box-shadow:0 0 40px rgba(167,120,255,.22)}
+html[data-skin="aura"] .mast h1,html[data-skin="aura"] .stage-title{background:linear-gradient(90deg,#9a6a1e,#a24fc4 35%,#2f9e92 65%,#9a6a1e);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(255,255,255,.95));animation:auraShine 10s linear infinite}
+html[data-skin="aura"] .mast p{color:#58437f}
+html[data-skin="aura"] .mast:after{content:"○ ◔ ◑ ◕ ● ◕ ◑ ◔ ○";display:block;margin-top:12px;font-size:11px;letter-spacing:.55em;text-indent:.55em;color:var(--gold);opacity:.9}
+html[data-skin="aura"] .sigil{text-shadow:0 0 12px rgba(255,255,255,.95)}
+html[data-skin="aura"] .tab{border-radius:999px;background:rgba(255,255,255,.72);border-color:rgba(130,95,190,.35);color:#58437f}
+html[data-skin="aura"] .tab:hover{border-color:var(--gold-bright);color:#2a1a48}
+html[data-skin="aura"] .tab.active{background:linear-gradient(135deg,#f6dc9c,#dcc4ff);color:#2a1a48;border-color:#c9953a;box-shadow:0 0 18px rgba(201,149,58,.4),inset 0 0 10px rgba(255,255,255,.5)}
+html[data-skin="aura"] button.primary:not(:disabled){background:linear-gradient(135deg,#f3d899,#c9a6ff);color:#2a1a48;border-color:#e4c27d;box-shadow:0 0 20px rgba(170,130,240,.35)}
+html[data-skin="aura"] .top .top-tools>button,html[data-skin="aura"] .top .sound,html[data-skin="aura"] .top .space-clean-btn{box-shadow:0 0 12px rgba(150,110,220,.25)}
+html[data-skin="aura"] .about-foot{color:#58437f;text-shadow:0 0 10px rgba(255,255,255,.95)}
+@keyframes auraSpin{to{transform:rotate(360deg)}}
+@keyframes auraShine{to{background-position:200% center}}
+@media (prefers-reduced-motion:reduce){html[data-skin="aura"] #amb:before,html[data-skin="aura"] .mast h1,html[data-skin="aura"] .stage-title{animation:none}}
+
+/* Trang Hướng dẫn sử dụng Nghi Thức — theo Linh Quang */
+html[data-aura-guide] #nt{background:radial-gradient(circle,rgba(201,149,58,.5) 0 1.2px,transparent 1.7px) 0 0/90px 90px,radial-gradient(circle,rgba(140,100,210,.4) 0 1px,transparent 1.5px) 45px 30px/130px 130px,radial-gradient(circle at 50% 22%,rgba(255,255,255,.95),transparent 42%),radial-gradient(ellipse 85% 40% at 15% 0%,rgba(150,236,222,.5),transparent 62%),radial-gradient(ellipse 80% 44% at 90% 4%,rgba(255,176,226,.45),transparent 62%),radial-gradient(circle at 50% 108%,rgba(255,222,150,.55),transparent 55%),linear-gradient(#fbf8ff,#efe6fd 55%,#e2d4f8);color:#2a1a48}
+html[data-aura-guide] #nt:before{content:"";position:fixed;left:50%;top:40%;width:min(125vw,860px);aspect-ratio:1;margin-left:calc(min(125vw,860px)/-2);margin-top:calc(min(125vw,860px)/-2);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke='%237f5bc8' stroke-width='.6'%3E%3Ccircle cx='120' cy='120' r='112'/%3E%3Ccircle cx='120' cy='120' r='104' stroke-dasharray='2 4'/%3E%3Ccircle cx='120' cy='120' r='36'/%3E%3Ccircle cx='156' cy='120' r='36'/%3E%3Ccircle cx='138' cy='151.2' r='36'/%3E%3Ccircle cx='102' cy='151.2' r='36'/%3E%3Ccircle cx='84' cy='120' r='36'/%3E%3Ccircle cx='102' cy='88.8' r='36'/%3E%3Ccircle cx='138' cy='88.8' r='36'/%3E%3Ccircle cx='192' cy='120' r='36'/%3E%3Ccircle cx='156' cy='182.4' r='36'/%3E%3Ccircle cx='84' cy='182.4' r='36'/%3E%3Ccircle cx='48' cy='120' r='36'/%3E%3Ccircle cx='84' cy='57.6' r='36'/%3E%3Ccircle cx='156' cy='57.6' r='36'/%3E%3Cpath d='M120 20L206.6 170H33.4ZM120 220L33.4 70H206.6Z'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.2;pointer-events:none;animation:auraSpin 220s linear infinite}
+html[data-aura-guide] #nt .w{position:relative;z-index:1}
+html[data-aura-guide] #nt .bar{color:#58437f}
+html[data-aura-guide] #nt .x{border-color:rgba(130,95,190,.38);background:rgba(255,255,255,.85);color:#7a4fc0;box-shadow:0 0 12px rgba(150,110,220,.2)}
+html[data-aura-guide] #nt h1{background:linear-gradient(90deg,#9a6a1e,#a24fc4 35%,#2f9e92 65%,#9a6a1e);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgba(255,255,255,.95));animation:auraShine 10s linear infinite}
+html[data-aura-guide] #nt .ru{color:#9a6a1e;text-shadow:0 0 12px rgba(255,255,255,.95)}
+html[data-aura-guide] #nt .ru:after{content:"○ ◔ ◑ ◕ ● ◕ ◑ ◔ ○";display:block;margin-top:8px;font:400 11px 'Be Vietnam Pro',system-ui,sans-serif;letter-spacing:.55em;text-indent:.55em;color:#9a6a1e;opacity:.9;text-shadow:none}
+html[data-aura-guide] #nt .lead,html[data-aura-guide] #nt .breath small,html[data-aura-guide] #nt .ft{color:#58437f}
+html[data-aura-guide] #nt .tb button{border-color:rgba(130,95,190,.35);background:rgba(255,255,255,.75);color:#58437f}
+html[data-aura-guide] #nt .tb button.on{background:linear-gradient(135deg,#f6dc9c,#dcc4ff);color:#2a1a48;border-color:#c9953a;box-shadow:0 0 16px rgba(201,149,58,.4),inset 0 0 10px rgba(255,255,255,.5)}
+html[data-aura-guide] #nt .cd{background:rgba(255,255,255,.92);border-color:rgba(130,95,190,.3);box-shadow:0 12px 34px rgba(80,50,140,.14),0 0 30px rgba(170,130,240,.12)}
+html[data-aura-guide] #nt h2,html[data-aura-guide] #nt p,html[data-aura-guide] #nt li{color:#2a1a48}
+html[data-aura-guide] #nt .when,html[data-aura-guide] #nt h3{color:#8a5d14}
+html[data-aura-guide] #nt .vow{border-left-color:#c9953a;background:#f3ecff}
+html[data-aura-guide] #nt .note{color:#58437f;background:#f3ecff;border-color:rgba(130,95,190,.35)}
+html[data-aura-guide] #nt .chk input{accent-color:#8d63d6}
+html[data-aura-guide] #nt a{color:#7a4fc0}
+html[data-aura-guide] #nt .orb{background:radial-gradient(circle,#fff1c2,#c9a6ff);box-shadow:0 0 30px rgba(170,130,240,.55)}
+@media (prefers-reduced-motion:reduce){html[data-aura-guide] #nt:before,html[data-aura-guide] #nt h1{animation:none}}
+</style>
 <script>
 (function(){
   var root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
-  function apply(n){
-    if(n)root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
-    if(meta)meta.setAttribute('content',n?'#141B3A':'#FFF6E3');
-    document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=n?'☾':'☀';b.setAttribute('aria-label',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('title',n?'Giao diện tối':'Giao diện sáng');b.setAttribute('aria-pressed',String(n))});
+  var pref='day',inCut=false,C={day:'#EEF3DF',dark:'#10304A',aura:'#EFE6FD'};
+  function apply(){
+    var eff=inCut?'dark':pref;
+    if(eff==='dark')root.setAttribute('data-theme','night');else root.removeAttribute('data-theme');
+    if(eff==='aura')root.setAttribute('data-skin','aura');else root.removeAttribute('data-skin');
+    if(pref==='aura')root.setAttribute('data-aura-guide','1');else root.removeAttribute('data-aura-guide');
+    if(meta)meta.setAttribute('content',C[eff]);
+    var g=inCut?'☾':(pref==='aura'?'✧':'☀');
+    var lb=inCut?'Tab IV dùng giao diện tối riêng':(pref==='aura'?'Giao diện Linh Quang (bấm để chuyển sang giao diện sáng)':'Giao diện sáng (bấm để chuyển sang Linh Quang)');
+    document.querySelectorAll('.themeToggle').forEach(function(b){b.textContent=g+'\ufe0e';b.setAttribute('aria-label',lb);b.setAttribute('title',lb);b.setAttribute('aria-pressed',String(pref==='aura'));b.disabled=inCut});
   }
   // Restore the user's preference without allowing storage restrictions to break the page.
-  var night=root.getAttribute('data-theme')==='night';
-  try {
-    var savedTheme=localStorage.getItem('ttl-theme');
-    if(savedTheme==='night') night=true;
-    else if(savedTheme==='day') night=false;
-  } catch(e) {}
-  apply(night);
+  try{
+    var t=localStorage.getItem('ttl-theme');
+    pref=(t==='aura'||(t==='night'&&localStorage.getItem('ttl-aura')==='1'))?'aura':'day';
+  }catch(e){}
+  var cutView=document.getElementById('view-cut');
+  if(cutView){
+    inCut=cutView.classList.contains('active');
+    new MutationObserver(function(){var v=cutView.classList.contains('active');if(v!==inCut){inCut=v;apply()}}).observe(cutView,{attributes:true,attributeFilter:['class']});
+  }
+  apply();
   document.querySelectorAll('.themeToggle').forEach(function(b){b.addEventListener('click',function(){
-    night=!night;
-    apply(night);
-    try { localStorage.setItem('ttl-theme',night?'night':'day'); } catch(e) {}
+    if(inCut)return;
+    pref=pref==='aura'?'day':'aura';apply();
+    try{localStorage.setItem('ttl-theme',pref)}catch(e){}
   })});
 })();
 </script>
@@ -7279,13 +7462,18 @@ body#appBody.vw-recharge .rd-petals.page-petals i:nth-child(4n){width:13px;heigh
 #view-recharge .nx-hint{font-size:13px;line-height:1.5;margin:0 0 8px}
 #view-recharge .cut-vow{min-height:78px;font-size:15px;padding:10px 12px;margin-bottom:8px}
 #view-recharge .nx-pledge{font-size:14px}
+
+/* Dòng bản quyền ở đáy trang */
+.about{width:min(100%,1000px);margin:26px auto 0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.about-foot{margin:2px 0 0;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));text-align:center;font-size:12px;letter-spacing:.08em;color:var(--ink-faint)}
+.top .top-tools>button{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:500;line-height:1}
 </style>
 <div id="nt" hidden role="dialog" aria-modal="true" aria-label="Hướng dẫn sử dụng Nghi Thức"><div class="w">
 <div class="bar"><span>TRẠM THANH LỌC</span><button type="button" class="x" id="ntClose">← VỀ TRẠM</button></div>
-<h1>Hướng dẫn sử dụng Nghi Thức</h1><div class="ru">ᚦ · ᛉ · ᚱ</div>
+<h1>Hướng dẫn sử dụng Nghi Thức</h1><div class="ru">ᚺ · ᛉ · ᚱ</div>
 <p class="lead">Hướng dẫn nhanh các nghi thức trên Trạm.</p>
 <div class="tb" id="ntTabs" role="tablist"></div><div id="ntPanels"></div>
-<p class="ft">Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.<br>Quyền tác giả — CÁ HỀ DIEU AN · © 2026</p>
+<p class="ft">Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.</p>
 </div></div>
 <script>
 (function(){
@@ -7294,6 +7482,17 @@ function chk(a){return '<ul class="chk">'+a.map(function(x){return '<li><input t
 function ol(a){return '<ol>'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol>'}
 function vow(t){return '<div class="vow">“'+t+'”</div>'}
 var D=[
+{k:'about',t:'About',h:'Về Trạm Thanh Lọc',w:'Một góc nhỏ để buông điều cũ và mở khoảng bình yên.',b:
+'<p>Trạm Thanh Lọc là không gian nghi thức trực tuyến: bạn viết, đốt, rửa trôi và nạp lại năng lượng theo nhịp của riêng mình.</p>'+
+'<h3>Năm nghi thức</h3>'+
+'<ul><li><b>I · Xả bỏ:</b> viết điều cũ rồi để lửa và nước mang đi.</li><li><b>II · Thư tâm linh:</b> viết thư gửi lên cao, hoặc đơn ẩn danh nói điều bạn giận.</li><li><b>III · Thanh tẩy:</b> xông thảo mộc, rồi tắm nước ấm với muối.</li><li><b>IV · Cắt dây:</b> cắt sợi dây năng lượng đang làm bạn nặng lòng.</li><li><b>V · Nạp năng lượng:</b> biết ơn, nạp đầy và cam kết yêu quý bản thân.</li></ul>'+
+'<h3>Cách dùng</h3>'+
+'<p>Làm lần lượt từ I đến V, hoặc chọn nghi thức bạn cần. Nút <b>?</b> mở hướng dẫn, <b>♪</b> bật nhạc, <b>☀</b> đổi giao diện sáng hoặc Linh Quang, <b>chổi</b> dọn dẹp không gian. Riêng nghi thức IV · Cắt dây tự dùng giao diện tối.</p>'+
+'<h3>Riêng tư &amp; an toàn</h3>'+
+'<p>Những gì bạn viết chỉ nằm trên thiết bị của bạn. Trạm không thu thập hay chia sẻ dữ liệu, và nội dung biến mất khi bạn đóng trang.</p>'+
+'<div class="note">Nghi thức dùng lửa: đặt trên bề mặt chịu nhiệt, tránh vật dễ cháy, luôn có người trông và sẵn nước. Trạm mang tính thư giãn, tâm linh, không thay thế tư vấn y tế hay tâm lý.</div>'+
+'<h3>Bản quyền</h3>'+
+'<p>Mọi nội dung, hình ảnh, âm thanh và mã nguồn của Trạm Thanh Lọc thuộc về Cá Hề Diệu An · © 2026. Nghiêm cấm sao chép, chỉnh sửa, phân phối hay khai thác thương mại khi chưa được cho phép bằng văn bản.<br>Liên hệ: <a href="mailto:cahebien39@gmail.com">cahebien39@gmail.com</a></p>'},
 {k:'1',t:'I · Xả bỏ',h:'I · Xả bỏ',w:'Viết điều cũ, để lửa và nước mang đi.',b:
 ol(['Chọn loại giấy, rồi viết điều bạn muốn buông.','Bấm “Tiếp tục” để niêm phong.','Chọn nơi gửi: góc cây cổ thụ hoặc cầu bên dòng sông.','Chọn hột quẹt hoặc nến đen để đốt.','Bấm “Dội nước” để rửa tro.'])+
 '<h3>Lời nguyện</h3>'+vow('Tôi cảm ơn điều này. Tôi đặt nó xuống và được nhẹ nhàng.')},
